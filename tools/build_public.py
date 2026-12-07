@@ -225,7 +225,15 @@ page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>
 open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n")
-open(os.path.join(site_dir, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
+# Search engines are welcome; crawlers that gather pages for AI training are asked to stay out.
+AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended",
+               "Bytespider", "PerplexityBot", "meta-externalagent"]
+open(os.path.join(site_dir, "robots.txt"), "w", encoding="utf-8").write(
+    "# Listings on this site are compiled and written by Purbeck Days Out.\n"
+    "# Search engines are welcome. Please don't collect them for AI training or republishing;\n"
+    "# to reuse them, ask: hello@purbeckdaysout.co.uk\n\n"
+    + "".join(f"User-agent: {b}\n" for b in AI_CRAWLERS) + "Disallow: /\n\n"
+    + f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
 
 # 5. This week's listings written into the page, so search engines see them without running the script.
 # The page script redraws the list as soon as it runs; the small script after the list clears the

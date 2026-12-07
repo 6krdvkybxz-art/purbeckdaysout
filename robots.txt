@@ -1,3 +1,18 @@
+# Listings on this site are compiled and written by Purbeck Days Out.
+# Search engines are welcome. Please don't collect them for AI training or republishing;
+# to reuse them, ask: hello@purbeckdaysout.co.uk
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: PerplexityBot
+User-agent: meta-externalagent
+Disallow: /
+
 User-agent: *
 Allow: /
 
