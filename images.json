@@ -1,0 +1,218 @@
+{
+ "swanage-pier": {
+  "file": "img/swanage-pier.webp",
+  "large": "img/swanage-pier-lg.webp",
+  "credit": "Daniel Schmidt",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swanage_Pier.jpg"
+ },
+ "swanage-railway": {
+  "file": "img/swanage-railway.webp",
+  "large": "img/swanage-railway-lg.webp",
+  "credit": "Twosugars47040",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corfe_castle_with_Steam_locomotive_approaching_station.jpg"
+ },
+ "swanage-bay": {
+  "file": "img/swanage-bay.webp",
+  "credit": "David Dixon",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swanage_Bay_and_Beach_-_geograph.org.uk_-_2024392.jpg"
+ },
+ "durlston": {
+  "file": "img/durlston.webp",
+  "credit": "Stevekraken",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Durlston_Head_Castle.jpg"
+ },
+ "corfe-castle": {
+  "file": "img/corfe-castle.webp",
+  "credit": "Peter Jeffery",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ruins_of_Corfe_Castle_-_geograph.org.uk_-_6103720.jpg"
+ },
+ "studland": {
+  "file": "img/studland.webp",
+  "credit": "Michael Garlick",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Studland,_Old_Harry_Rocks_-_geograph.org.uk_-_8051329.jpg"
+ },
+ "wareham": {
+  "file": "img/wareham.webp",
+  "credit": "Colin Park",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wareham_Quay_and_the_River_Frome_-_geograph.org.uk_-_6441022.jpg"
+ },
+ "blue-pool": {
+  "file": "img/blue-pool.webp",
+  "credit": "Andrew Hackney",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Pool,_Furzebrook_-_geograph.org.uk_-_1504305.jpg"
+ },
+ "tyneham": {
+  "file": "img/tyneham.webp",
+  "credit": "Graham Horn",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyneham_village_-_geograph.org.uk_-_2043640.jpg"
+ },
+ "kimmeridge": {
+  "file": "img/kimmeridge.webp",
+  "credit": "Philip Halling",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kimmeridge_Bay_-_geograph.org.uk_-_2895575.jpg"
+ },
+ "etches": {
+  "file": "img/etches.webp",
+  "credit": "Jpbowen",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Etches_Collection_building,_Kimmeridge,_Dorset.jpg"
+ },
+ "monkey-world": {
+  "file": "img/monkey-world.webp",
+  "credit": "Lewis Clarke",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Monkey_World_,_Playpark_-_geograph.org.uk_-_1992647.jpg"
+ },
+ "mowlem": {
+  "file": "img/mowlem.webp",
+  "credit": "Phil Champion",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mowlem_Theatre,_Swanage_-_geograph.org.uk_-_3311403.jpg"
+ },
+ "st-marys-swanage": {
+  "file": "img/st-marys-swanage.webp",
+  "credit": "Daniel Schmidt",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church,_Swanage.jpg"
+ },
+ "rex-wareham": {
+  "file": "img/rex-wareham.webp",
+  "credit": "muffinn from Worcester, UK",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wareham_-_The_Rex_Cinema.jpg"
+ },
+ "langton-church": {
+  "file": "img/langton-church.webp",
+  "credit": "David Smith",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_St_George,_Langton_Matravers_-_geograph.org.uk_-_5668929.jpg"
+ },
+ "harmans-cross": {
+  "file": "img/harmans-cross.webp",
+  "credit": "Huligan0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2012-07-24_Harman%27s_Cross_Village_Hall.JPG"
+ },
+ "herston-church": {
+  "file": "img/herston-church.webp",
+  "credit": "Ian Rob",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Herston-_St._Mark%27s_Church_-_geograph.org.uk_-_5026022.jpg"
+ },
+ "swanage-town": {
+  "file": "img/swanage-town.webp",
+  "credit": "Tiia Monto",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swanage_-_Institute_Road.jpg"
+ },
+ "emmanuel-swanage": {
+  "file": "img/emmanuel-swanage.webp",
+  "credit": "David Smith",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Baptist_Church,_Swanage_-_geograph.org.uk_-_5347646.jpg"
+ },
+ "lulworth-castle": {
+  "file": "img/lulworth-castle.webp",
+  "credit": "Hadrianus1959",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lulworth_Castle,_East_Lulworth.jpg"
+ },
+ "gen-santa": {
+  "file": "img/gen-santa.webp",
+  "credit": "DocChewbacca",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/49462908@N00/324165038",
+  "generic": true,
+  "title": "Father Christmas // Santa Claus // Père Noël"
+ },
+ "gen-lights": {
+  "file": "img/gen-lights.webp",
+  "credit": "wit",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/85265584@N00/27404125189",
+  "generic": true,
+  "title": "Christmas light trail"
+ },
+ "gen-carols": {
+  "file": "img/gen-carols.webp",
+  "credit": "roland",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/35034347371@N01/330363581",
+  "generic": true,
+  "title": "Christmast Carol Singers at Harbour Centre - Roland N80i in Vancouver 031"
+ },
+ "gen-market": {
+  "file": "img/gen-market.webp",
+  "credit": "GreyHobbit",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/15883181@N00/2119125240",
+  "generic": true,
+  "title": "Christmas Market stall"
+ },
+ "gen-wassail": {
+  "file": "img/gen-wassail.webp",
+  "credit": "LearningLark",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/44282411@N04/8479693880",
+  "generic": true,
+  "title": "Hot Wassail 1"
+ },
+ "gen-horse": {
+  "file": "img/gen-horse.webp",
+  "credit": "Bernard Spragg",
+  "license": "CC0 1.0",
+  "page": "https://www.flickr.com/photos/88123769@N02/13968374684",
+  "generic": true,
+  "title": "Team work."
+ },
+ "gen-stars": {
+  "file": "img/gen-stars.webp",
+  "credit": "naturenps",
+  "license": "Public domain mark 1.0",
+  "page": "https://www.flickr.com/photos/130826934@N07/26972689115",
+  "generic": true,
+  "title": "Milky Way and starry night sky"
+ },
+ "gen-disco": {
+  "file": "img/gen-disco.webp",
+  "credit": "DanBrady",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/11853009@N07/2068433063",
+  "generic": true,
+  "title": "Stage lights 3"
+ },
+ "gen-christmas": {
+  "file": "img/gen-christmas.webp",
+  "credit": "waferboard",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/60944931@N00/4332639858",
+  "generic": true,
+  "title": "christmas tree lights"
+ },
+ "gen-woodland": {
+  "file": "img/gen-woodland.webp",
+  "credit": "Dominic's pics",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/64097751@N00/3288486709",
+  "generic": true,
+  "title": "Woodland Path"
+ },
+ "gen-stage": {
+  "file": "img/gen-stage.webp",
+  "credit": "Alan Cleaver",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/11121568@N06/3405608142",
+  "generic": true,
+  "title": "Theater"
+ }
+}
