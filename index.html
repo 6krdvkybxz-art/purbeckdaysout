@@ -257,6 +257,13 @@ main { padding-block: 18px 48px; }
 
 /* Sections below the list */
 section.block { margin-top: 40px; }
+/* Suggest form: opens over the page from the Suggest button */
+.suggest-dlg { width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow: auto; padding: clamp(16px, 4vw, 24px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); box-shadow: 0 18px 50px rgba(10, 20, 25, .35); }
+.suggest-dlg::backdrop { background: rgba(10, 20, 25, .5); }
+.suggest-dlg .dlg-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.suggest-dlg h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.4rem, 4vw, 1.7rem); line-height: 1.1; margin: 0; }
+.dlg-x { flex: none; width: 40px; height: 40px; margin: -6px -6px 0 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 28px; line-height: 1; cursor: pointer; }
+.dlg-x:hover { background: var(--bg); color: var(--ink); }
 section.block h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3.4vw, 1.9rem); line-height: 1.1; margin: 0 0 10px; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(16px, 3vw, 22px); }
 .form { display: grid; gap: 14px; }
@@ -373,9 +380,9 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     </div>
   </section>
 
-  <section class="block" id="suggest">
-    <h2>Suggest an event</h2>
-    <div class="panel">
+  <dialog class="suggest-dlg" id="suggest" aria-labelledby="s-head">
+    <div class="dlg-top"><h2 id="s-head">Suggest an event</h2><button class="dlg-x" type="button" id="s-close" aria-label="Close">&times;</button></div>
+    <div>
       <p style="margin-top:0">Know about something families would enjoy? Send it in: this opens an email to us with the details filled in. Suggestions are checked before they appear on the guide.</p>
       <form class="form" id="s-form" novalidate>
         <label for="s-title">Event name<input id="s-title" required maxlength="140" placeholder="e.g. Lantern parade"></label>
@@ -393,7 +400,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
         <div id="s-status" role="status" aria-live="polite" hidden></div>
       </form>
     </div>
-  </section>
+  </dialog>
 
   <section class="block" id="prop-block" hidden>
     <h2>New events found</h2>
@@ -1158,6 +1165,22 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     userP = userP || window.claude.use("user");
     return Promise.all([dbP, userP]).catch(() => [null, null]);
   }
+
+  // The Suggest button (and the empty-list button) open the form over the page
+  const sDlg = el("suggest");
+  function openSuggest() {
+    if (sDlg.open) return;
+    try { sDlg.showModal(); } catch (err) { sDlg.setAttribute("open", ""); }
+    el("s-title").focus();
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest('a[href="#suggest"]');
+    if (!a) return;
+    e.preventDefault(); openSuggest();
+  });
+  el("s-close").addEventListener("click", () => sDlg.close());
+  sDlg.addEventListener("click", e => { if (e.target === sDlg) { const r = sDlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) sDlg.close(); } });
+  if (location.hash === "#suggest") openSuggest();
 
   el("s-form").addEventListener("submit", async e => {
     e.preventDefault();

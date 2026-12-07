@@ -89,7 +89,6 @@ if email:
     page = once('id="s-submit">Send suggestion</button>', 'id="s-submit">Email suggestion</button>', page)
     page = once('btn.textContent = "Send suggestion";', 'btn.textContent = "Email suggestion";', page)
 else:
-    page = once('<section class="block" id="suggest">', '<section class="block" id="suggest" hidden>', page)
     page = once('<a class="suggest-chip" href="#suggest" id="suggest-top"', '<a class="suggest-chip" href="#suggest" id="suggest-top" hidden', page)
     page = once(' Know of something on? Tell us about it."),', '"),', page)
     page = once('h("a", { class: "btn btn-gorse", href: "#suggest", style: "text-decoration:none;display:inline-block" }, "Suggest an event")',
