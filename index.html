@@ -501,9 +501,11 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   function pickScene() {
     if (!SCENES.length) return;
     let i;
-    try { const v = localStorage.getItem("pdo-scene"); i = v === null ? 0 : (Number(v) + 1) % SCENES.length; if (!Number.isFinite(i)) throw 0; }
-    catch (e) { i = Math.floor(Date.now() / 86400000) % SCENES.length; }
-    try { localStorage.setItem("pdo-scene", String(i)); } catch (e) { /* private mode: falls back to one view a day */ }
+    // First visit (or no storage): a random view; after that, the next one in turn on each visit
+    const rnd = () => Math.floor(Math.random() * SCENES.length);
+    try { const v = localStorage.getItem("pdo-scene"); i = v === null ? rnd() : (Number(v) + 1) % SCENES.length; if (!Number.isFinite(i)) throw 0; }
+    catch (e) { i = rnd(); }
+    try { localStorage.setItem("pdo-scene", String(i)); } catch (e) { /* private mode: a random view each time */ }
     SCENE = SCENES[i];
     document.getElementById("caption").textContent = SCENE.cap;
     layoutHeader();
