@@ -96,6 +96,13 @@ else:
                 'null', page)
 
 
+# 3b. Visitor counts: Cloudflare Web Analytics site token from site.json (public by design; it sits in the page)
+cf = (cfg.get("cfToken") or "").strip()
+if cf:
+    if not re.fullmatch(r"[0-9a-f]{32}", cf):
+        sys.exit("build_public: cfToken should be the 32-character token from Cloudflare Web Analytics")
+    page = once('const ANALYTICS = { cfToken: "", clickEndpoint: "" };', f'const ANALYTICS = {{ cfToken: "{cf}", clickEndpoint: "" }};', page)
+
 # 4. Search engines: event details (schema.org JSON-LD), sitemap.xml, robots.txt
 site_dir = os.path.dirname(os.path.abspath(out))
 base = f"https://{domain}/"
