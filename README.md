@@ -8,7 +8,8 @@ The guide is kept up to date in a private claude.ai artifact (the back office, w
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The public page, built from the private page by `tools/build_public.py` |
+| `index.html` | The public page, built from the private page by `tools/build_public.py`, with event details for search engines and this week's listings written in |
+| `sitemap.xml`, `robots.txt` | For search engines; rebuilt with the page |
 | `events.json`, `holidays.json`, `images.json` | Listings, school holidays and photo credits |
 | `hero/`, `img/` | Header photos and event photos (openly licensed, credited on the page) |
 | `site.json` | Domain and the address suggestions are emailed to (blank hides the suggestion form) |
@@ -16,8 +17,12 @@ The guide is kept up to date in a private claude.ai artifact (the back office, w
 
 ## Rebuilding the page
 
+Copy the latest `events.json`, `images.json`, `holidays.json` and photos in first, then:
+
 ```sh
 python3 -I tools/build_public.py <private index.html> index.html site.json
 ```
+
+`tools/prerender.js` (Node with Playwright) writes this week's listings into the page; without it the page still works and loads them as before.
 
 The script stops with an error, rather than publishing, if the private page has changed in a way it doesn't recognise.

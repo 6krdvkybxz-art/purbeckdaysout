@@ -2,13 +2,19 @@
 
 Usage: python3 -I tools/build_public.py <artifact index.html> <out index.html> <site.json>
 
+Run it AFTER events.json, images.json, holidays.json and the photos have been copied into the
+site folder (the folder of <out index.html>): it reads them to add the event details search
+engines read, builds sitemap.xml and robots.txt, and puts this week's listings into the page
+itself (with tools/prerender.js, if node and Playwright are available).
+
 The owner-only parts (review list, inbox, subscribers) already stay hidden without
 the claude.ai runtime, so the changes here are: a proper <head>, sharing tags, and the
 suggestion form sent by email (or hidden while no address is set in site.json).
 Every replacement is checked, so a change to the source page stops the build instead
 of quietly publishing something broken.
 """
-import json, re, sys, html
+import json, re, sys, html, os, subprocess, datetime
+from zoneinfo import ZoneInfo
 
 src, out, cfg_path = sys.argv[1:4]
 page = open(src, encoding="utf-8").read()
@@ -38,6 +44,7 @@ links = re.findall(r"<link [^>]*>\n", body.split("<style>", 1)[0])
 for l in links:
     body = body.replace(l, "", 1)
 
+page_title = "Purbeck Days Out | Family things to do in Swanage, Wareham & Purbeck"
 desc = ("Family days out across Swanage, Wareham, Corfe Castle, Studland and the Isle of Purbeck: "
         "Santa visits, steam trains, shows, walks and markets, checked every morning.")
 icon = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
@@ -47,18 +54,18 @@ icon = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewB
 head = (
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
-    f"<title>{title.group(1)}</title>\n"
+    f"<title>{html.escape(page_title)}</title>\n"
     f'<meta name="description" content="{html.escape(desc)}">\n'
     f'<link rel="canonical" href="https://{domain}/">\n'
     f'<link rel="icon" href="{icon}">\n'
     '<meta name="theme-color" content="#0b5a73">\n'
     '<meta property="og:type" content="website">\n'
-    f'<meta property="og:title" content="{title.group(1)}">\n'
+    f'<meta property="og:title" content="{html.escape(page_title)}">\n'
     f'<meta property="og:description" content="{html.escape(desc)}">\n'
     f'<meta property="og:url" content="https://{domain}/">\n'
     f'<meta property="og:image" content="https://{domain}/hero/corfe.webp">\n'
     '<meta name="twitter:card" content="summary_large_image">\n'
-    + "".join(links) + reset + "\n</head>\n<body>\n"
+    + "".join(links) + reset + "\n@@JSONLD@@</head>\n<body>\n"
 )
 page = head + body
 if not page.rstrip().endswith("</html>"):
@@ -88,5 +95,157 @@ else:
     page = once('h("a", { class: "btn btn-gorse", href: "#suggest", style: "text-decoration:none;display:inline-block" }, "Suggest an event")',
                 'null', page)
 
+
+# 4. Search engines: event details (schema.org JSON-LD), sitemap.xml, robots.txt
+site_dir = os.path.dirname(os.path.abspath(out))
+base = f"https://{domain}/"
+LONDON = ZoneInfo("Europe/London")
+today = datetime.datetime.now(LONDON).date()
+
+def load(name, default):
+    try:
+        return json.load(open(os.path.join(site_dir, name), encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+events, photos = load("events.json", []), load("images.json", {})
+TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
+         "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
+         "Ulwell", "Herston", "Bovington", "Wool", "Lulworth", "Arne", "Norden"]
+AREA_TOWN = {"swanage": "Swanage", "corfe": "Corfe Castle", "kimmeridge": "Kimmeridge", "studland": "Studland",
+             "villages": "Isle of Purbeck", "wareham": "Wareham"}
+T = r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)"
+TIME_ONLY = re.compile(rf"^\s*{T}(?:\s*[–-]\s*{T})?\s*$", re.I)
+
+def hm(h, m, ap):
+    h = int(h) % 12 + (12 if ap.lower() == "pm" else 0)
+    return datetime.time(h, int(m or 0))
+
+def stamp(day, t):
+    return datetime.datetime.combine(day, t, LONDON).isoformat(timespec="minutes")
+
+def place(ev):
+    venue = str(ev.get("venue", "")).strip()
+    town = next((t for t in TOWNS if t.lower() in venue.lower()), AREA_TOWN.get(ev.get("area"), "Isle of Purbeck"))
+    addr = {"@type": "PostalAddress", "addressLocality": town, "addressRegion": "Dorset", "addressCountry": "GB"}
+    pc = re.search(r"\b(BH\d{1,2}\s*\d[A-Z]{2})\b", venue, re.I)
+    if pc:
+        addr["postalCode"] = pc.group(1).upper()
+    street = re.sub(r"\s*\(BH[^)]*\)", "", venue).strip()
+    if street and street.lower() != town.lower():
+        addr["streetAddress"] = street
+    return {"@type": "Place", "name": venue or town, "address": addr}
+
+def price_of(ev):
+    if ev.get("tier") == "free":
+        return "0"
+    m = re.search(r"£\s?(\d+(?:\.\d{2})?)", str(ev.get("price", "")))
+    return m.group(1) if m else None
+
+def status_on(ev, d):
+    a = ev.get("availability") or {}
+    if d in (a.get("soldOut") or []): return "https://schema.org/SoldOut"
+    if d in (a.get("limited") or []): return "https://schema.org/LimitedAvailability"
+    if d in (a.get("onSale") or []): return "https://schema.org/InStock"
+    return {"soldout": "https://schema.org/SoldOut", "limited": "https://schema.org/LimitedAvailability",
+            "onsale": "https://schema.org/InStock"}.get(a.get("default"))
+
+def iso_days(ev):
+    """Upcoming days (YYYY-MM-DD) for one-per-date entries, or None for a continuous range."""
+    if ev.get("dates"):
+        return sorted(d for d in ev["dates"] if isinstance(d, str) and d >= today.isoformat())
+    w = ev.get("weekly")
+    if w:
+        d, end, out = max(today, datetime.date.fromisoformat(w["from"])), datetime.date.fromisoformat(w["to"]), []
+        closed = set(ev.get("closed") or [])
+        while d <= end and len(out) < 8:
+            if (d.weekday() + 1) % 7 == w.get("day") and d.isoformat() not in closed:
+                out.append(d.isoformat())
+            d += datetime.timedelta(days=1)
+        return out
+    return None
+
+def https(u):
+    return u if isinstance(u, str) and u.startswith("https://") else None
+
+graph = []
+for ev in events:
+    if not isinstance(ev, dict) or not ev.get("id") or not ev.get("title"):
+        continue
+    common = {"@type": "Event", "name": ev["title"], "eventStatus": "https://schema.org/EventScheduled",
+              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": place(ev),
+              "url": f"{base}#ev-{ev['id']}"}
+    if ev.get("desc"):
+        common["description"] = ev["desc"]
+    ph = photos.get(ev.get("img")) if isinstance(ev.get("img"), str) else None
+    if ph and not ph.get("generic"):
+        common["image"] = base + (ph.get("large") or ph["file"])
+    pr = price_of(ev)
+    tm = TIME_ONLY.match(str(ev.get("time", "")))
+    days = iso_days(ev)
+    if days is None:
+        r = ev.get("range") or {}
+        if not r.get("to") or r["to"] < today.isoformat():
+            continue
+        entries = [(r["from"], r["to"], None)]
+    else:
+        entries = [(d, d, d) for d in days[:12]]
+    for start, end, one in entries:
+        e = dict(common)
+        sd, ed = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+        if tm and one:
+            e["startDate"] = stamp(sd, hm(*tm.group(1, 2, 3)))
+            if tm.group(4):
+                e["endDate"] = stamp(ed, hm(*tm.group(4, 5, 6)))
+        else:
+            e["startDate"], e["endDate"] = start, end
+        offer = {"@type": "Offer", "priceCurrency": "GBP",
+                 "url": https((ev.get("dateLinks") or {}).get(one)) or https(ev.get("booking")) or https(ev.get("site")) or https(ev.get("url")) or e["url"]}
+        if pr is not None:
+            offer["price"] = pr
+        st = status_on(ev, one) if one else None
+        if st:
+            offer["availability"] = st
+        if pr is not None or st:
+            e["offers"] = offer
+        graph.append(e)
+
+jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
+    {"@type": "WebSite", "name": "Purbeck Days Out", "url": base, "description": desc}] + graph},
+    ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>\n', page)
+
+open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n")
+open(os.path.join(site_dir, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
+
+# 5. This week's listings written into the page, so search engines see them without running the script.
+# The page script redraws the list as soon as it runs; the small script after the list clears the
+# written-in copy first if this visitor would see something else (another day, saved filters).
 open(out, "w", encoding="utf-8").write(page)
-print(f"build_public: wrote {out} ({len(page)} bytes, suggestions {'by email to ' + email if email else 'hidden'})")
+pre_note = "no listings written in"
+try:
+    r = subprocess.run(["node", os.path.join(os.path.dirname(os.path.abspath(__file__)), "prerender.js"), site_dir],
+                       capture_output=True, text=True, timeout=120)
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr.strip()[:300])
+    pre = json.loads(r.stdout)
+    if pre.get("errors"):
+        raise RuntimeError("page errors: " + "; ".join(pre["errors"])[:300])
+    if pre.get("today") != today.isoformat() or "class=\"card" not in pre.get("list", ""):
+        raise RuntimeError("unexpected render")
+    guard = ('<script>(function(){try{var l=document.getElementById("list"),d=new Date(),p=function(n){return(n<10?"0":"")+n},'
+             't=d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate()),s=null;try{s=JSON.parse(localStorage.getItem("pdo-filters")||"null")}catch(e){}'
+             'if(t!==l.getAttribute("data-built")||(s&&(s.when!=="week"||s.area!=="all"||s.cat!=="all"||s.price!=="any"||s.indoor))){'
+             'l.textContent="";document.getElementById("sum-count").textContent=""}}catch(e){}})();</script>')
+    page = once('<div class="list" id="list"></div>',
+                f'<div class="list" id="list" data-built="{today.isoformat()}">{pre["list"]}</div>\n{guard}', page)
+    page = once('<span id="sum-count" class="count"></span>', f'<span id="sum-count" class="count">{html.escape(pre["count"])}</span>', page)
+    pre_note = "this week's listings written in"
+except Exception as e:  # the page still works without it: listings load as before
+    print(f"build_public: warning, listings not written into the page ({e})", file=sys.stderr)
+
+open(out, "w", encoding="utf-8").write(page)
+print(f"build_public: wrote {out} ({len(page)} bytes, {len(graph)} event dates for search engines, {pre_note}, "
+      f"suggestions {'by email to ' + email if email else 'hidden'})")
