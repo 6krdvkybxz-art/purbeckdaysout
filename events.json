@@ -3772,5 +3772,59 @@
   "title": "The Hub grand opening",
   "url": "https://www.swanage.events/the-hub-grand-opening/",
   "venue": "The Hub, Tilly Mead (off Commercial Road), Swanage"
+ },
+ {
+  "id": "arne-solstice-sunrise",
+  "title": "Winter Solstice Sunrise Walk at RSPB Arne",
+  "area": "wareham",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-21"
+  ],
+  "time": "7:30am – 9:30am",
+  "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
+  "price": "See listing · booking essential",
+  "tier": "unknown",
+  "indoor": false,
+  "pick": false,
+  "ages": "Best for older children",
+  "desc": "A guided early walk through Arne's woods and heath to watch the sun rise over Poole Harbour on the shortest day of the year.",
+  "about": "A guided walk to mark the winter solstice at RSPB Arne. It sets off at 7:30am, in the half-light, through the old oak woodland and across the heath, timed to reach the shore as the sun comes up over Poole Harbour.\n\nThe guide talks about the reserve's wildlife and landscape along the way, and it's a quiet, still way to start the shortest day before the Christmas rush.",
+  "greatFor": [
+   "Older children happy with an early start",
+   "Families who like nature walks",
+   "Marking the shortest day"
+  ],
+  "goodToKnow": [
+   "Booking is essential, through the RSPB",
+   "Dress for a cold, dark start and muddy paths",
+   "It may be cancelled if bad weather is forecast"
+  ],
+  "booking": "https://events.rspb.org.uk/arne",
+  "availability": {
+   "checked": "2026-12-07",
+   "from": "RSPB Arne",
+   "url": "https://events.rspb.org.uk/arne",
+   "default": "soldout",
+   "soldOut": [
+    "2026-12-21"
+   ]
+  },
+  "url": "https://loveitlocalevents.co.uk/event/winter-solstice-sunrise-guided-walk-at-rspb-arne/",
+  "src": "Love It Local Events",
+  "sources": [
+   {
+    "name": "Love It Local Events",
+    "url": "https://loveitlocalevents.co.uk/event/winter-solstice-sunrise-guided-walk-at-rspb-arne/",
+    "kind": "listing",
+    "seen": "2026-12-07"
+   },
+   {
+    "name": "Visit Purbeck",
+    "url": "https://visitpurbeckdorset.co.uk/whats-on/",
+    "kind": "listing",
+    "seen": "2026-12-07"
+   }
+  ]
  }
 ]
