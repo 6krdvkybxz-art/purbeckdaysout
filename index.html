@@ -302,7 +302,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       <button class="chip" data-when="all" id="w-all">Everything coming up</button>
       <button class="chip" data-when="custom" id="w-custom">Pick dates</button>
     </div>
-    <a class="suggest-chip" href="#suggest" id="suggest-top" hidden aria-label="Suggest an event">Suggest<span class="long"> an event</span></a>
+    <a class="suggest-chip" href="#suggest" id="suggest-top" aria-label="Suggest an event">Suggest<span class="long"> an event</span></a>
     </div>
     <div class="custom" id="custom-row" hidden>
       <label for="d-from">From</label><input type="date" id="d-from">
@@ -370,10 +370,10 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     </div>
   </section>
 
-  <section class="block" id="suggest" hidden>
+  <section class="block" id="suggest">
     <h2>Suggest an event</h2>
     <div class="panel">
-      <p style="margin-top:0">Know about something families would enjoy? Send it in. Suggestions are checked before they appear on the guide.</p>
+      <p style="margin-top:0">Know about something families would enjoy? Send it in: this opens an email to us with the details filled in. Suggestions are checked before they appear on the guide.</p>
       <form class="form" id="s-form" novalidate>
         <label for="s-title">Event name<input id="s-title" required maxlength="140" placeholder="e.g. Lantern parade"></label>
         <div class="two">
@@ -386,7 +386,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
         </div>
         <label for="s-link">Link for details <span class="hint">(optional)</span><input id="s-link" type="url" maxlength="300" placeholder="https://"></label>
         <label for="s-details">Details <span class="hint">(cost, ages, booking)</span><textarea id="s-details" maxlength="1200"></textarea></label>
-        <div><button class="btn btn-gorse" type="submit" id="s-submit">Send suggestion</button></div>
+        <div><button class="btn btn-gorse" type="submit" id="s-submit">Email suggestion</button></div>
         <div id="s-status" role="status" aria-live="polite" hidden></div>
       </form>
     </div>
@@ -684,8 +684,8 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     if (!rows.length) {
       list.append(h("div", { class: "empty" },
         h("h3", {}, "Nothing listed for these dates yet"),
-        h("p", { style: "margin:0 0 12px;color:var(--muted)" }, "Try another date range or clear a filter."),
-        null));
+        h("p", { style: "margin:0 0 12px;color:var(--muted)" }, "Try another date range or clear a filter. Know of something on? Tell us about it."),
+        h("a", { class: "btn btn-gorse", href: "#suggest", style: "text-decoration:none;display:inline-block" }, "Suggest an event")));
       return;
     }
     // A heading for every day with something on (in time order), then one for the longer runs (trails, exhibitions).
@@ -1162,7 +1162,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     try {
       const [db, user] = await caps();
       const uid = user ? await user.id() : null;
-      if (!db || !uid) { say("Suggestions can't be sent from this view. Sign in to Claude with access to this guide, then try again.", "warn"); return; }
+      if (!db || !uid) { const to = "hello@purbeckdaysout.co.uk"; const lines = ["Event: " + item.title, "Date(s): " + item.dates, item.time ? "Time: " + item.time : "", "Venue: " + item.venue, "Area: " + (el("s-area").selectedOptions[0] ? el("s-area").selectedOptions[0].textContent : item.area), item.link ? "Link: " + item.link : "", item.details ? "\nDetails:\n" + item.details : ""].filter(Boolean); location.href = "mailto:" + to + "?subject=" + encodeURIComponent("Event suggestion: " + item.title) + "&body=" + encodeURIComponent(lines.join("\n")); say("Your email app should open with the suggestion filled in. Press send there. If nothing opens, email it to " + to + ".", "ok"); return; }
       const ref = db.doc("suggestions/" + uid);
       const snap = await ref.get();
       const items = (snap.exists && Array.isArray(snap.data().items)) ? snap.data().items.slice() : [];
@@ -1174,7 +1174,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       say(err && err.code === "invalid_argument"
         ? "Your access to this guide doesn't allow sending suggestions. Ask the guide's owner for contributor access."
         : "That didn't send. Check your connection and try again.", "warn");
-    } finally { btn.disabled = false; btn.textContent = "Send suggestion"; }
+    } finally { btn.disabled = false; btn.textContent = "Email suggestion"; }
   });
 
   // ---------- Newsletter (db) ----------
