@@ -177,7 +177,30 @@ def iso_days(ev):
 def https(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
-graph = []
+import importlib.util
+_spec = importlib.util.spec_from_file_location("event_pages", os.path.join(os.path.dirname(os.path.abspath(__file__)), "event_pages.py"))
+event_pages = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(event_pages)
+
+def organizer(ev):
+    """The organiser named in the event's sources, or else the venue hosting it."""
+    srcs = [x for x in ev.get("sources") or [] if isinstance(x, dict) and x.get("kind") == "organiser" and str(x.get("name") or "").strip()]
+    o = next((x for x in srcs if x.get("url") == ev.get("site")), srcs[0] if srcs else None)
+    if o:
+        out = {"@type": "Organization", "name": o["name"].strip()}
+        if https(o.get("url")):
+            out["url"] = o["url"]
+        return out
+    return {"@type": "Organization", "name": str(ev.get("venue", "")).split(",")[0].strip() or "Purbeck Days Out"}
+
+def listed_since(ev):
+    """The first day we saw the event listed (so its tickets were available from then at the latest)."""
+    seen = sorted(x["seen"] for x in ev.get("sources") or [] if isinstance(x, dict) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(x.get("seen") or "")))
+    if seen:
+        return seen[0]
+    c = str((ev.get("availability") or {}).get("checked") or "")
+    return c if re.fullmatch(r"\d{4}-\d{2}-\d{2}", c) else None
+
+graph, ld_by_id = [], {}
 for ev in events:
     if not isinstance(ev, dict) or not ev.get("id") or not ev.get("title"):
         continue
@@ -186,10 +209,11 @@ for ev in events:
               "url": f"{base}events/{ev['id']}/" if re.match(r"^[a-z0-9][a-z0-9-]{0,80}$", str(ev["id"])) else base}
     if ev.get("desc"):
         common["description"] = ev["desc"]
-    ph = photos.get(ev.get("img")) if isinstance(ev.get("img"), str) else None
-    if ph and not ph.get("generic"):
-        common["image"] = base + (ph.get("large") or ph["file"])
+    key = event_pages.photo_key(ev, photos)
+    common["image"] = [base + (photos[key].get("large") or photos[key]["file"])] if key else [f"{base}og/default.jpg"]
+    common["organizer"] = organizer(ev)
     pr = price_of(ev)
+    since = listed_since(ev)
     tm = TIME_ONLY.match(str(ev.get("time", "")))
     days = iso_days(ev)
     if days is None:
@@ -213,11 +237,16 @@ for ev in events:
         if pr is not None:
             offer["price"] = pr
         st = status_on(ev, one) if one else None
+        if not st and ev.get("tier") == "free" and not ev.get("availability"):
+            st = "https://schema.org/InStock"  # free entry, nothing to book
         if st:
             offer["availability"] = st
+        if since:
+            offer["validFrom"] = since
         if pr is not None or st:
             e["offers"] = offer
         graph.append(e)
+        ld_by_id.setdefault(ev["id"], []).append(e)
 
 jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "name": "Purbeck Days Out", "url": base, "description": desc}] + graph},
@@ -225,13 +254,10 @@ jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
 page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>\n', page)
 
 # 4b. A page for each event (shared links and search results land on it); finished ones say so
-import importlib.util
-_spec = importlib.util.spec_from_file_location("event_pages", os.path.join(os.path.dirname(os.path.abspath(__file__)), "event_pages.py"))
-event_pages = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(event_pages)
 if cf:
     event_pages.ANALYTICS_JS = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                                 f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>")
-live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, today, os.path.dirname(os.path.abspath(__file__)))
+live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, today, os.path.dirname(os.path.abspath(__file__)), ld_by_id)
 open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'

@@ -39,7 +39,20 @@ def https(u):
     return u if isinstance(u, str) and re.match(r"^https://\S+$", u) else ""
 
 
-def build(site_dir, domain, events, photos, today, tools_dir):
+def photo_key(ev, photos):
+    """The event's own venue photo, else an illustrative one by what it is, then by type (as on the main page)."""
+    if isinstance(ev.get("img"), str) and ev["img"] in photos:
+        return ev["img"]
+    text = f"{ev.get('title', '')} {ev.get('desc', '')}"
+    for pat, key in GENERIC_BY_WORD:
+        if re.search(pat, text, re.I) and key in photos:
+            return key
+    key = GENERIC_BY_CAT.get(ev.get("cat"))
+    return key if key in photos else None
+
+
+def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
+    ld_by_id = ld_by_id or {}
     base = f"https://{domain}/"
     T = today.isoformat()
     D = datetime.date.fromisoformat
@@ -83,14 +96,7 @@ def build(site_dir, domain, events, photos, today, tools_dir):
         return (ev.get("availability") or {}).get("from") or organiser(ev)
 
     def photo_for(ev):
-        if isinstance(ev.get("img"), str) and ev["img"] in photos:
-            return ev["img"]
-        text = f"{ev.get('title', '')} {ev.get('desc', '')}"
-        for pat, key in GENERIC_BY_WORD:
-            if re.search(pat, text, re.I) and key in photos:
-                return key
-        key = GENERIC_BY_CAT.get(ev.get("cat"))
-        return key if key in photos else None
+        return photo_key(ev, photos)
 
     # Preview images: JPEG copies, made once per photo
     og_dir = os.path.join(site_dir, "og")
@@ -338,24 +344,12 @@ def build(site_dir, domain, events, photos, today, tools_dir):
             if links:
                 more.append(f'<p class="more">{"".join(links)}</p>')
 
+        # Search engines: the same event details as the main page (one entry per upcoming date)
         ld = ""
-        if not finished:
-            ld_ev = {"@context": "https://schema.org", "@type": "Event", "name": title, "url": url,
-                     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                     "eventStatus": "https://schema.org/EventScheduled",
-                     "location": {"@type": "Place", "name": ev.get("venue") or "Isle of Purbeck",
-                                  "address": {"@type": "PostalAddress", "addressRegion": "Dorset", "addressCountry": "GB"}}}
-            if ev.get("desc"):
-                ld_ev["description"] = ev["desc"]
-            if ev.get("range"):
-                ld_ev["startDate"], ld_ev["endDate"] = ev["range"]["from"], ev["range"]["to"]
-            elif upcoming:
-                ld_ev["startDate"] = upcoming[0]
-                if len(upcoming) == 1:
-                    ld_ev["endDate"] = upcoming[0]
-            if key and not photos[key].get("generic"):
-                ld_ev["image"] = base + (photos[key].get("large") or photos[key]["file"])
-            ld = '<script type="application/ld+json">' + json.dumps(ld_ev, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+        if not finished and ld_by_id.get(eid):
+            ld = ('<script type="application/ld+json">'
+                  + json.dumps({"@context": "https://schema.org", "@graph": ld_by_id[eid]}, ensure_ascii=False).replace("</", "<\\/")
+                  + "</script>\n")
 
         page_title = f"{title} | Purbeck Days Out"
         robots = '<meta name="robots" content="noindex">\n' if finished else ""

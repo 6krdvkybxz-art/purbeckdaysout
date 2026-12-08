@@ -62,11 +62,11 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "limited",
-   "note": "7 of the 12 Father Christmas slots are fully booked: only 10am, 3pm, 3:30pm, 4pm and 4:30pm were left."
+   "note": "8 of the 12 Father Christmas slots are fully booked: only 10am, 3:30pm, 4pm and 4:30pm were left."
   },
   "dateInfo": {
    "2026-12-12": "Christmas donkeys 11am – 4pm · magic shows 10:30am – 4:30pm · Pier Christmas Choir"
@@ -135,11 +135,11 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale",
-   "note": "The 10:30am, 11am and 11:30am Father Christmas slots are fully booked; the other 9 had places."
+   "note": "The 10:30am, 11am, 11:30am, 12pm and 3pm Father Christmas slots are fully booked; the other 7 had places."
   },
   "booking": "https://www.swanagepiertrust.com/father-christmas-bookings"
  },
@@ -202,14 +202,14 @@
    }
   ],
   "dateInfo": {
-   "2026-12-13": "Visits 10am – 5pm",
+   "2026-12-13": "Visits 10am – 5pm · the 4:30pm slot is fully booked",
    "2026-12-19": "Visits 10am – 5pm · the 11am and 4:30pm slots are fully booked",
    "2026-12-21": "Visits 10:30am – 4pm",
    "2026-12-22": "Visits 10:30am – 4pm",
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -281,7 +281,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -369,7 +369,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -773,6 +773,12 @@
     "url": "https://www.visit-dorset.com/whats-on/winter-lights-p2368313",
     "kind": "listing",
     "seen": "2026-12-05"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/festive-lights-switch-on-for-very-merry-corfe-christmas/",
+    "kind": "news",
+    "seen": "2026-12-08"
    }
   ],
   "img": "corfe-castle"
@@ -828,6 +834,18 @@
     "url": "https://www.swanage.events/winter-solstice-at-corfe-castle/",
     "kind": "listing",
     "seen": "2026-12-04"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/festive-lights-switch-on-for-very-merry-corfe-christmas/",
+    "kind": "news",
+    "seen": "2026-12-08"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/event/winter-solstice-at-corfe-castle/404441301/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
   "img": "corfe-castle"
@@ -1190,20 +1208,26 @@
     "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
     "kind": "news",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Love It Local Events",
+    "url": "https://loveitlocalevents.co.uk/event/enchanted-gardens-light-trail/2026-12-10/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-10"
    ],
    "limited": [
+    "2026-12-11",
     "2026-12-12"
    ],
-   "note": "Only a place or two was left on 12 Dec, and the booking calendar had no slots left on 17 Dec.",
+   "note": "Only one place was left on 12 Dec and only a few on 11 Dec; the booking calendar had no slots left on 17 Dec.",
    "soldOut": [
     "2026-12-17"
    ]
@@ -1291,7 +1315,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1521,49 +1545,64 @@
   "img": "durlston"
  },
  {
+  "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
+  "booking": "https://bluepooltearooms.co.uk/illuminations/",
   "cat": "outdoors",
   "desc": "Follow lit-up trails through the woods around the Blue Pool after dark, then toast marshmallows by the fire pit at the tearoom. Bring torches and warm clothes.",
-  "id": "blue-pool-illuminations",
-  "indoor": false,
-  "pick": false,
-  "price": "See listing",
-  "range": {
-   "from": "2027-01-08",
-   "to": "2027-02-14"
-  },
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "Evenings",
-  "title": "Blue Pool Illuminations",
-  "url": "https://www.swanage.events/illuminate/",
-  "venue": "The Blue Pool, Furzebrook, near Wareham",
-  "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
+  "goodToKnow": [
+   "Runs on selected nights only, so pick a night on the Blue Pool booking page",
+   "Book online in advance: tickets on the night cost more, and parking is for ticket holders first",
+   "Bring a torch and warm layers",
+   "Paths can be soft underfoot, so wellies help"
+  ],
   "greatFor": [
    "Families with young children",
    "Winter evenings out",
    "February half term"
   ],
-  "goodToKnow": [
-   "Bring a torch and warm layers",
-   "Paths can be soft underfoot, so wellies help"
-  ],
+  "id": "blue-pool-illuminations",
+  "img": "blue-pool",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-01-08",
+   "to": "2027-02-21"
+  },
+  "site": "https://bluepooltearooms.co.uk/illuminations/",
   "sources": [
    {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/illuminate/",
     "kind": "listing",
-    "seen": "2026-12-03"
+    "name": "Swanage Events",
+    "seen": "2026-12-03",
+    "url": "https://www.swanage.events/illuminate/"
    },
    {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
     "kind": "news",
-    "seen": "2026-12-03"
+    "name": "Swanage News",
+    "seen": "2026-12-03",
+    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Blue Pool",
+    "seen": "2026-12-06",
+    "url": "https://bluepooltearooms.co.uk/illuminations/"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/listing/the-blue-pool-nature-reserve-and-tearooms/12728301/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
-  "img": "blue-pool",
-  "booking": "https://bluepooltearooms.co.uk/illuminations/"
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "Evenings, with 3 entry times each night",
+  "title": "Blue Pool Illuminations",
+  "url": "https://www.swanage.events/illuminate/",
+  "venue": "The Blue Pool, Furzebrook, near Wareham"
  },
  {
   "area": "swanage",
@@ -1616,7 +1655,7 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
@@ -1712,7 +1751,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
    "default": "onsale",
@@ -1725,10 +1764,20 @@
   "booking": "https://themowlem.com/events/bcb-a-christmas-singalong/"
  },
  {
+  "about": "Model railway layouts are set up at stations along the Swanage Railway and in the Purbeck Mining Museum at Norden, while the real steam trains run alongside. You can hop between stations and see a different layout at each.\n\nIdeal for children who like trains at any scale.",
   "area": "swanage",
   "cat": "trains",
   "desc": "Model railway layouts on show at stations along the line and in the Purbeck Mining Museum, with the real steam trains running alongside.",
+  "goodToKnow": [
+   "Tickets through Swanage Railway",
+   "The Purbeck Mining Museum is at Norden station"
+  ],
+  "greatFor": [
+   "Train-loving children",
+   "A rainy-day fallback"
+  ],
   "id": "railway-model-weekend",
+  "img": "swanage-railway",
   "indoor": true,
   "pick": false,
   "price": "See listing",
@@ -1736,30 +1785,27 @@
    "from": "2027-04-17",
    "to": "2027-04-18"
   },
+  "site": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-03",
+    "url": "https://www.swanage.events/swanage-railway-model-railway-weekend/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-06",
+    "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend"
+   }
+  ],
   "src": "Swanage Events",
   "tier": "unknown",
   "time": "See listing",
   "title": "Swanage Railway Model Railway Weekend",
   "url": "https://www.swanage.events/swanage-railway-model-railway-weekend/",
-  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations",
-  "about": "Model railway layouts are set up at stations along the Swanage Railway and in the Purbeck Mining Museum at Norden, while the real steam trains run alongside. You can hop between stations and see a different layout at each.\n\nIdeal for children who like trains at any scale.",
-  "greatFor": [
-   "Train-loving children",
-   "A rainy-day fallback"
-  ],
-  "goodToKnow": [
-   "Tickets through Swanage Railway",
-   "The Purbeck Mining Museum is at Norden station"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/swanage-railway-model-railway-weekend/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   }
-  ],
-  "img": "swanage-railway"
+  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations"
  },
  {
   "area": "swanage",
@@ -1809,6 +1855,12 @@
     "url": "https://themowlem.com/events/robinson-crusoe/",
     "kind": "organiser",
     "seen": "2026-12-05"
+   },
+   {
+    "name": "Love It Local Events",
+    "url": "https://loveitlocalevents.co.uk/event/robinson-crusoe-pantomime/2027-01-15/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
   "img": "mowlem",
@@ -1819,7 +1871,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1881,6 +1933,12 @@
     "url": "https://themowlem.com/events/scrooge/",
     "kind": "organiser",
     "seen": "2026-12-05"
+   },
+   {
+    "name": "The Mowlem",
+    "url": "https://themowlem.com/events/scrooge-accessible-performance/",
+    "kind": "organiser",
+    "seen": "2026-12-08"
    }
   ],
   "img": "mowlem",
@@ -1890,7 +1948,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1950,7 +2008,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2132,7 +2190,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2186,7 +2244,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2409,6 +2467,12 @@
     "url": "https://www.swanage.events/sandy-hill-arts-winter-wassail/",
     "kind": "listing",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Love It Local Events",
+    "url": "https://loveitlocalevents.co.uk/event/winter-wassail/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ]
  },
@@ -2548,25 +2612,30 @@
     "url": "https://www.careyssecretgarden.co.uk/pages/events",
     "kind": "organiser",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Love It Local Events",
+    "url": "https://loveitlocalevents.co.uk/event/father-christmas-experience-at-careys-secret-garden/2026-12-18/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
+    "2026-12-21",
     "2026-12-22"
    ],
-   "onSale": [
-    "2026-12-21"
-   ],
+   "onSale": [],
    "soldOut": [
     "2026-12-23"
    ],
-   "note": "The booking calendar had no sessions left on 23 Dec and only a few places on most other evenings."
+   "note": "The booking calendar had no sessions left on 23 Dec and only a few places on each of the other evenings."
   },
   "dateInfo": {
    "2026-12-18": "The 5pm session is fully booked",
@@ -2614,7 +2683,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -2703,11 +2772,17 @@
     "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
     "kind": "organiser",
     "seen": "2026-12-06"
+   },
+   {
+    "name": "Swanage Events",
+    "url": "https://www.swanage.events/festive-fun-with-peppa-pig-at-the-mowlem/",
+    "kind": "listing",
+    "seen": "2026-12-08"
    }
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -3011,7 +3086,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3084,7 +3159,7 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
    "default": "onsale",
@@ -3157,49 +3232,6 @@
   ]
  },
  {
-  "id": "studland-nature-tots-dec",
-  "title": "Nature Tots at Studland",
-  "area": "studland",
-  "cat": "outdoors",
-  "dates": [
-   "2026-12-07"
-  ],
-  "time": "10am – 11:30am",
-  "venue": "Outside the Discovery Centre, Knoll Beach, Studland",
-  "price": "Free",
-  "tier": "free",
-  "indoor": false,
-  "pick": false,
-  "ages": "5 and under",
-  "desc": "An outdoor nature group for under-5s with the National Trust rangers, in the woods, dunes and on the beach at Studland.",
-  "about": "Nature Tots is the National Trust's outdoor group for little ones at Studland. Sessions get toddlers and pre-schoolers exploring the woodland, the dunes and the beach, with nature activities led by the team.\n\nIt's a relaxed way to meet other families and get small children outside in winter.",
-  "greatFor": [
-   "Toddlers and pre-schoolers",
-   "Meeting other local families"
-  ],
-  "goodToKnow": [
-   "Meet outside the Discovery Centre: first left as you come down the Knoll Beach drive",
-   "Dress for the weather; activities are outdoors on mixed ground"
-  ],
-  "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/6b6e37e6-f70d-4a8f-b7b2-f758b9e89081",
-  "src": "National Trust",
-  "img": "studland",
-  "sources": [
-   {
-    "name": "National Trust",
-    "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/6b6e37e6-f70d-4a8f-b7b2-f758b9e89081",
-    "kind": "organiser",
-    "seen": "2026-12-04"
-   },
-   {
-    "name": "National Trust",
-    "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events",
-    "kind": "organiser",
-    "seen": "2026-12-04"
-   }
-  ]
- },
- {
   "about": "Toby Hoad of Dorset Horse Logging shows how his heavy working horses move timber through the woodland at Careys, and explains why it's gentler on the land than machines. Seeing these huge, calm horses at work is something children don't forget. Afterwards you can wander the walled garden, which is included in the ticket.",
   "area": "wareham",
   "cat": "outdoors",
@@ -3242,7 +3274,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3625,7 +3657,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3724,7 +3756,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3826,5 +3858,728 @@
     "seen": "2026-12-07"
    }
   ]
+ },
+ {
+  "about": "Join National Trust staff for a practical family conservation day at Studland. You'll learn to use simple hand tools to clear gorse and young pine from an area of heathland and dunes.\n\nKeeping the heath open stops trees shading out rare plants and wildlife, and helps reduce wildfire risk. It's a chance to see a part of Studland you wouldn't normally visit.",
+  "ages": "All ages, with parents",
+  "area": "studland",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-12"
+  ],
+  "desc": "A hands-on conservation day with the National Trust, clearing gorse and young pine to keep Studland's heath open for wildlife.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Wear boots or wellies, long trousers and waterproofs; gloves and tools are provided",
+   "Bring water and snacks",
+   "Parking is free for the event"
+  ],
+  "greatFor": [
+   "Active families who don't mind mud",
+   "Learning about heathland wildlife"
+  ],
+  "id": "studland-scrub-bash-dec",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "10am – 2pm",
+  "title": "Family Scrub Bashing at Studland",
+  "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
+  "venue": "Discovery Centre, Knoll Beach, Studland (BH19 3AH)"
+ },
+ {
+  "about": "Meet just before sunrise on South Beach, wrap up warm and watch the sun appear over the sea together. Anyone feeling brave can go for a winter dip; everyone else can stay cosy on the sand.\n\nAfterwards, warm up with a hot chocolate, a bacon sandwich or cake from Joe's Cafe. No swimming required.",
+  "ages": "All ages",
+  "area": "studland",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunrise-tickets-2000017041811"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/winter-solstice-sunrise-tickets-2000017041811",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-20"
+  ],
+  "desc": "Watch the sun come up over the sea with other local families, with an optional winter dip and hot drinks from Joe's Cafe afterwards.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "It goes ahead rain or shine",
+   "Bring a swimsuit and towel if you want to dip, and plenty of warm layers"
+  ],
+  "greatFor": [
+   "Families who like an early adventure",
+   "Escaping the Christmas rush"
+  ],
+  "id": "south-beach-solstice-sunrise",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunrise-tickets-2000017041811"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "8am – about 9am (sunrise 8:18am)",
+  "title": "Winter Solstice Sunrise on South Beach",
+  "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunrise-tickets-2000017041811",
+  "venue": "Joe's Cafe, South Beach, Studland (BH19 3AU)"
+ },
+ {
+  "about": "A calm end to the shortest day: meet at Bramble Bush Bay and watch the sun set over Poole Harbour and Brownsea Island. Bring a flask and a treat, let the children run about on the beach, and take a dip if you fancy it.\n\nNo swimming required. Look out for the Planet Purbeck team in green hi-vis.",
+  "ages": "All ages",
+  "area": "studland",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunset-tickets-2000017343714"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/winter-solstice-sunset-tickets-2000017343714",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-21"
+  ],
+  "desc": "Watch the shortest day's sunset over Poole Harbour and Brownsea Island with other local families, with a flask and an optional dip.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "The path down is sandy and bumpy; not suitable for buggies or wheelchairs",
+   "Park on Ferry Road near the bay, or take the Breezer 50 to Jerry's Point"
+  ],
+  "greatFor": [
+   "A peaceful family moment before Christmas",
+   "Children who love the beach in winter"
+  ],
+  "id": "bramble-bush-solstice-sunset",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunset-tickets-2000017343714"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "3:30pm – about 4:45pm (sunset 3:53pm)",
+  "title": "Winter Solstice Sunset at Bramble Bush Bay",
+  "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunset-tickets-2000017343714",
+  "venue": "Bramble Bush Bay, Ferry Road, Studland (BH19 3BA)"
+ },
+ {
+  "about": "Join the ranger team at Weston Campsite to plant 1,000 trees and shrubs of 17 different species as part of a three-year project turning open fields into wood pasture and green corridors for wildlife.\n\nThe rangers show you how to plant, and you can drop in and out through the day. Expect mud.",
+  "ages": "All ages",
+  "area": "villages",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2027-01-23": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777",
+   "2027-01-30": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-30th-january-2027-tickets-2005686205432"
+  },
+  "dates": [
+   "2027-01-23",
+   "2027-01-30"
+  ],
+  "desc": "Help rangers plant 1,000 trees and shrubs, from field maple to wild pear, to create new wood pasture near Worth Matravers.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Trees, tools and gloves provided; bring your own trowel if you have one",
+   "Fields are uneven and may be wet; wear wellies or boots",
+   "Park at Weston Barns (what3words summer.task.snippets) and walk up a short unpaved road"
+  ],
+  "greatFor": [
+   "Families who like getting their hands dirty",
+   "Doing something lasting for nature"
+  ],
+  "id": "weston-family-tree-plant",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777"
+   },
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-30th-january-2027-tickets-2005686205432"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "9:30am – 3pm (drop in and out)",
+  "title": "The Big Family Tree Plant",
+  "url": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777",
+  "venue": "Weston Campsite, near Worth Matravers (park at Weston Barns)"
+ },
+ {
+  "about": "Get creative with arts, crafts and games while learning about Purbeck's wildlife. The hub is beside the Purbeck Sports Centre entrance.",
+  "ages": "Ages 6–10",
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/get-crafty-with-nature-tickets-2005708877244"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/get-crafty-with-nature-tickets-2005708877244",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-10"
+  ],
+  "desc": "An evening of arts, crafts and games about local wildlife at the Wareham Youth Centre and Family Hub.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Wear clothes that can get messy",
+   "Park at Purbeck Sports Centre car park",
+   "Toilets in the building"
+  ],
+  "greatFor": [
+   "Crafty 6–10 year olds",
+   "An indoor option in February"
+  ],
+  "id": "wareham-crafty-nature",
+  "indoor": true,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/get-crafty-with-nature-tickets-2005708877244"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "5pm – 6:30pm",
+  "title": "Get Crafty with Nature",
+  "url": "https://www.eventbrite.co.uk/e/get-crafty-with-nature-tickets-2005708877244",
+  "venue": "PYCF Wareham Youth Centre & Family Hub, Worgret Road, Wareham (BH20 4PH)"
+ },
+ {
+  "about": "Take on single-person challenges like gladiator rings and balance beams, plus team features like the seesaw and double trapeze jump, on Brenscombe Outdoor Centre's ropes course in Burnbake Woods. It's 'challenge by choice', so everyone goes at their own level.",
+  "ages": "Age 8+",
+  "area": "corfe",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "soldout",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [
+    "2027-02-15"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/wild-ropes-are-you-up-for-the-challenge-tickets-2005719918268"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/wild-ropes-are-you-up-for-the-challenge-tickets-2005719918268",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-15"
+  ],
+  "desc": "An instructor-led morning on Brenscombe's woodland ropes course: gladiator rings, balance beams, a seesaw and a double trapeze jump.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Wear trousers or leggings and closed-toe shoes",
+   "Bring a full water bottle; no running water on site (composting toilet only)"
+  ],
+  "greatFor": [
+   "Adventurous 8+ year olds",
+   "Building confidence as a family"
+  ],
+  "id": "brenscombe-wild-ropes",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/wild-ropes-are-you-up-for-the-challenge-tickets-2005719918268"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "9:30am – 12:30pm",
+  "title": "Wild Ropes: Are You Up for the Challenge?",
+  "url": "https://www.eventbrite.co.uk/e/wild-ropes-are-you-up-for-the-challenge-tickets-2005719918268",
+  "venue": "Brenscombe Ropes Course, Burnbake Woods, near Corfe Castle (BH20 5JH)"
+ },
+ {
+  "about": "Children go on a sensory quest through the woods, searching micro-habitats for fairies, pixies and their wildlife friends and gathering natural treasures along the way.\n\nBack at the Discovery Centre they make a wooden fairy, pixie or woodland creature to take home, with a little house made from nature, and finish with a themed snack.",
+  "ages": "Ages 4–11",
+  "area": "studland",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "soldout",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [
+    "2027-02-16"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/the-enchanted-woodland-adventure-tickets-2005720794890"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/the-enchanted-woodland-adventure-tickets-2005720794890",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-16"
+  ],
+  "desc": "A gentle nature walk hunting for fairies and pixies in tiny habitats, then making a wooden woodland creature to take home.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Rough paths; not suitable for pushchairs",
+   "Toilets at the visitor centre and cafe",
+   "Breezer 50 from Swanage stops at Knoll House"
+  ],
+  "greatFor": [
+   "Younger children who love stories and crafts",
+   "Half-term mornings"
+  ],
+  "id": "knoll-enchanted-woodland",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/the-enchanted-woodland-adventure-tickets-2005720794890"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "10am – 12pm",
+  "title": "The Enchanted Woodland Adventure",
+  "url": "https://www.eventbrite.co.uk/e/the-enchanted-woodland-adventure-tickets-2005720794890",
+  "venue": "Knoll Beach Visitor Centre, Studland (BH19 3AQ)"
+ },
+ {
+  "about": "A family afternoon of practical conservation with a Durlston Country Park ranger. You'll learn to use simple hand tools safely to clear invasive scrub and open up ground for the wildflowers that make Durlston one of the richest flower sites in Britain.\n\nTea, coffee and hot chocolate are included.",
+  "ages": "All ages, with parents",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [],
+   "url": "https://www.eventbrite.co.uk/e/family-scrub-bash-tickets-2005724017529"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/family-scrub-bash-tickets-2005724017529",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-17"
+  ],
+  "desc": "Help a Durlston ranger clear scrub with hand tools so the country park's famous wildflowers can thrive, with free hot drinks.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Wear sturdy boots and clothes that can get muddy",
+   "Meet at the Learning Centre, a short walk from the car park"
+  ],
+  "greatFor": [
+   "Active families",
+   "Learning how a nature reserve is looked after"
+  ],
+  "id": "durlston-scrub-bash",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/family-scrub-bash-tickets-2005724017529"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "1:30pm – 3:30pm",
+  "title": "Family Scrub Bash at Durlston",
+  "url": "https://www.eventbrite.co.uk/e/family-scrub-bash-tickets-2005724017529",
+  "venue": "Learning Centre, Durlston Country Park, Swanage (BH19 2JL)"
+ },
+ {
+  "about": "Langton West Wood is a hidden gem of winding paths, streams and giant old oaks. Spot woodland wildlife, build mini dams in the streams, take on the challenge of lighting a fire in winter and join a nature scavenger hunt, then find a sheltered spot for a picnic together.",
+  "ages": "All ages",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "soldout",
+   "from": "Eventbrite",
+   "limited": [],
+   "onSale": [],
+   "soldOut": [
+    "2027-02-18"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/secret-woods-dam-building-tickets-2005725675488"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/secret-woods-dam-building-tickets-2005725675488",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-18"
+  ],
+  "desc": "Explore Langton West Wood's ancient oaks and streams: build dams, light a fire, do a scavenger hunt and share a picnic.",
+  "goodToKnow": [
+   "Free, but only for families who live or work in Purbeck or have close ties to it",
+   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
+   "Muddy, uneven paths; not suitable for pushchairs",
+   "No toilets; parking at the farm; no public transport",
+   "Bring a picnic and a warm drink"
+  ],
+  "greatFor": [
+   "Families who love woodland adventures",
+   "Half-term mornings"
+  ],
+  "id": "langton-secret-woods",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Planet Purbeck on Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/secret-woods-dam-building-tickets-2005725675488"
+   }
+  ],
+  "src": "Planet Purbeck (Eventbrite)",
+  "tier": "free",
+  "time": "10am – 12:30pm",
+  "title": "Secret Woods & Dam Building",
+  "url": "https://www.eventbrite.co.uk/e/secret-woods-dam-building-tickets-2005725675488",
+  "venue": "Wilkswood Farm, Valley Road, near Swanage (BH19 3DX)"
+ },
+ {
+  "about": "A family session to get ready for the RSPB's Big Garden Birdwatch at the end of January. It starts in the café garden with the reserve's guides, then heads off on an easy stroll through the wintry woodland, with a coffee or tea stop under the trees along the way.\n\nThe guides point out what to look for on the common garden and woodland birds, and winter is a good time to learn them, with birds busy at the feeders and easy to see in the bare branches. Groups are kept small, and ID guides and a telescope are provided to share.",
+  "area": "wareham",
+  "booking": "https://events.rspb.org.uk/events/185239",
+  "cat": "outdoors",
+  "dates": [
+   "2027-01-24"
+  ],
+  "desc": "A gentle guided stroll through Arne's winter woods to learn the garden birds, with a hot drink, ready for the Big Garden Birdwatch.",
+  "goodToKnow": [
+   "Book ahead on the RSPB events site",
+   "Binoculars can be hired from the reserve shop before it starts",
+   "Wrap up warm: most of it is outdoors in the woods"
+  ],
+  "greatFor": [
+   "Children starting to notice birds",
+   "A winter morning outdoors",
+   "Getting ready for the Big Garden Birdwatch"
+  ],
+  "id": "arne-family-birdwatch",
+  "indoor": false,
+  "pick": false,
+  "price": "£12.60 – £27 a ticket · booking required",
+  "site": "https://events.rspb.org.uk/events/185239",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-07",
+    "url": "https://loveitlocalevents.co.uk/event/family-big-garden-birdwatch-warm-up-at-rspb-arne/"
+   },
+   {
+    "kind": "organiser",
+    "name": "RSPB Arne",
+    "seen": "2026-12-07",
+    "url": "https://events.rspb.org.uk/events/185239"
+   }
+  ],
+  "src": "Love It Local Events",
+  "tier": "high",
+  "time": "10:30am – 12:30pm",
+  "title": "Family Big Garden Birdwatch Warm-up at RSPB Arne",
+  "url": "https://loveitlocalevents.co.uk/event/family-big-garden-birdwatch-warm-up-at-rspb-arne/",
+  "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)"
+ },
+ {
+  "about": "These mornings are run by Anna-W of Wildly Kind, a qualified forest school leader. Everyone starts in a welcome circle in the walled garden with songs and a story that sets the theme, then heads into the woods for a 'go find' activity linked to the story and some free play. There's a craft, time round the fire circle, and more songs and the story to finish.\n\nThe theme changes each week. Afterwards you're welcome to stay and explore the garden, including the coffee shop, the stumpery, the family zone and the veggie patch.",
+  "ages": "1–5",
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Careys Secret Garden",
+   "onSale": [
+    "2026-12-11"
+   ],
+   "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
+   "limited": [
+    "2026-12-18"
+   ]
+  },
+  "booking": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-11",
+   "2026-12-18"
+  ],
+  "desc": "A forest-school morning for toddlers and their grown-ups, with songs, a story, a woodland hunt, crafts and a fire circle.",
+  "goodToKnow": [
+   "Book a place in advance on the Careys website",
+   "Mostly outdoors, so dress for the weather",
+   "Careys asks you to read its terms and accessibility guide before booking"
+  ],
+  "greatFor": [
+   "Toddlers and pre-schoolers",
+   "Little ones who love being outdoors",
+   "A regular weekly outing"
+  ],
+  "id": "careys-toddler-group",
+  "indoor": false,
+  "pick": false,
+  "price": "£12 for one adult and a child aged 1–5 · extra sibling aged 1–5 £7 · under-1s free · extra adult £9.50",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Careys Secret Garden",
+    "seen": "2026-12-06",
+    "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings"
+   }
+  ],
+  "src": "Careys Secret Garden",
+  "tier": "low",
+  "time": "9:30am – 11am",
+  "title": "Wildly Kind parent and toddler mornings at Careys",
+  "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
+  "venue": "Careys Secret Garden, near Wareham (BH20 7PG)"
+ },
+ {
+  "about": "Durlston sets up a Christmas craft session in the Belvedere Room at the castle, where children can make cards, crackers or ornaments to hang on the tree. It's a drop-in, so you can turn up any time between 11 and 2 and stay as long as you like.\n\nIt's on the first day of the school holidays and fits neatly with the Great Elf Mix Up trail, which starts from the castle reception, and a warm drink in the café afterwards.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-21"
+  ],
+  "desc": "Drop in to the Belvedere Room at Durlston Castle and make Christmas cards, crackers or decorations for the tree.",
+  "goodToKnow": [
+   "No booking needed",
+   "A £2 donation is recommended",
+   "In the Belvedere Room at Durlston Castle"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Rainy days",
+   "Making homemade presents"
+  ],
+  "id": "durlston-christmas-craft",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "Free · recommended donation £2",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-06",
+    "url": "https://www.durlston.co.uk/event/christmas-craft-drop-in--21-12-2026-1100"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "free",
+  "time": "11am – 2pm",
+  "title": "Christmas Craft Drop In at Durlston",
+  "url": "https://www.durlston.co.uk/event/christmas-craft-drop-in--21-12-2026-1100",
+  "venue": "Belvedere Room, Durlston Castle, Durlston Country Park"
+ },
+ {
+  "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-08",
+   "default": "onsale",
+   "from": "Eventbrite",
+   "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
+   "url": "https://www.eventbrite.co.uk/e/lulworth-cove-lantern-parade-tickets-2005905252608"
+  },
+  "booking": "https://www.eventbrite.co.uk/e/lulworth-cove-lantern-parade-tickets-2005905252608",
+  "cat": "festive",
+  "dates": [
+   "2026-12-21"
+  ],
+  "desc": "Make a lantern at the visitor centre in the afternoon, then join a lantern-lit walk down to the beach at Lulworth Cove as it gets dark.",
+  "goodToKnow": [
+   "Register for free procession tickets on Eventbrite; book the lantern-making session there too or by emailing learning@lulworth.com",
+   "Lanterns must be hand-held and lit with battery lights or torches, not candles",
+   "Free parking: collect the event code from the visitor centre on the day",
+   "Wrap up warmly and bring a torch for the walk"
+  ],
+  "greatFor": [
+   "Children who like making things",
+   "A calm, free evening out",
+   "Families staying near Lulworth"
+  ],
+  "id": "lulworth-lantern-parade",
+  "indoor": false,
+  "pick": false,
+  "price": "Procession free (register on Eventbrite) · lantern-making £10 per kit",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lulworth Estate",
+    "seen": "2026-12-07",
+    "url": "https://lulworth.com/visit/places-to-visit/castle-and-park/whats-on-at-the-castle/"
+   },
+   {
+    "kind": "listing",
+    "name": "Eventbrite",
+    "seen": "2026-12-07",
+    "url": "https://www.eventbrite.co.uk/e/lulworth-cove-lantern-parade-tickets-2005905252608"
+   }
+  ],
+  "src": "Lulworth Estate",
+  "tier": "free",
+  "time": "Lantern-making 2:30pm or 3:30pm · procession 5:30pm – 6:30pm",
+  "title": "Lulworth Lanterns: solstice lantern parade",
+  "url": "https://lulworth.com/visit/places-to-visit/castle-and-park/whats-on-at-the-castle/",
+  "venue": "The Doll's House, West Lulworth (Lulworth Cove)"
+ },
+ {
+  "about": "For the first time, the Swanage Railway is turning its stations back to the 1940s for a weekend. Expect re-enactors in wartime and civilian dress, vintage vehicles, period displays and live entertainment, with steam trains running through the Purbeck countryside between it all.\n\nThe aim is to show what everyday life was like on the Home Front, so it's a lively way for children to meet a bit of history they may be learning about at school. Dressing up in 1940s clothes is encouraged.",
+  "area": "swanage",
+  "cat": "trains",
+  "dates": [
+   "2027-05-28",
+   "2027-05-29",
+   "2027-05-30"
+  ],
+  "desc": "The railway's first 1940s weekend, with re-enactors, vintage vehicles, period displays and live entertainment at stations along the line.",
+  "goodToKnow": [
+   "1940s fancy dress is welcome",
+   "Travel tickets through Swanage Railway",
+   "The weekend falls just before May half term"
+  ],
+  "greatFor": [
+   "Children learning about the Second World War",
+   "Train fans",
+   "Grandparents"
+  ],
+  "id": "railway-home-front-weekend",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-07",
+    "url": "https://www.swanagerailway.co.uk/events/view/home-front-weekend"
+   },
+   {
+    "name": "Swanage Events",
+    "url": "https://www.swanage.events/home-front-weekend-at-the-swanage-railway/",
+    "kind": "listing",
+    "seen": "2026-12-08"
+   }
+  ],
+  "src": "Swanage Railway",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Swanage Railway Home Front Weekend",
+  "url": "https://www.swanagerailway.co.uk/events/view/home-front-weekend",
+  "venue": "Swanage Railway stations, Swanage to Norden"
+ },
+ {
+  "about": "The Swanbrook, the bar and restaurant in the old Conservative Club building, is holding an evening of carols and Christmas songs for the whole family. There'll be mince pies and sausage rolls, mulled wine and cider for the grown-ups, and a Christmas raffle.\n\nIt's a relaxed, local way to get into the festive spirit, a short walk from the town centre.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-15"
+  ],
+  "desc": "An evening of Christmas songs and carols with mince pies, sausage rolls and a raffle.",
+  "goodToKnow": [
+   "Starts at 7:30pm",
+   "Mince pies, sausage rolls and mulled drinks are served",
+   "A Christmas raffle on the night"
+  ],
+  "greatFor": [
+   "Families who like a sing-along",
+   "Older children"
+  ],
+  "id": "swanbrook-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-06",
+    "url": "https://www.swanage.events/christmas-carols-at-the-swanbrook/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "7:30pm",
+  "title": "Christmas carols at The Swanbrook",
+  "url": "https://www.swanage.events/christmas-carols-at-the-swanbrook/",
+  "venue": "The Swanbrook, Kings Road, Swanage"
  }
 ]

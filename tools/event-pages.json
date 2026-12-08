@@ -9,6 +9,16 @@
   "id": "all-saints-carols",
   "last": "2026-12-21"
  },
+ "arne-family-birdwatch": {
+  "title": "Family Big Garden Birdwatch Warm-up at RSPB Arne",
+  "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A gentle guided stroll through Arne's winter woods to learn the garden birds, with a hot drink, ready for the Big Garden Birdwatch.",
+  "tier": "high",
+  "id": "arne-family-birdwatch",
+  "last": "2027-01-24"
+ },
  "arne-solstice-sunrise": {
   "title": "Winter Solstice Sunrise Walk at RSPB Arne",
   "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
@@ -61,7 +71,7 @@
   "desc": "Follow lit-up trails through the woods around the Blue Pool after dark, then toast marshmallows by the fire pit at the tearoom. Bring torches and warm clothes.",
   "tier": "unknown",
   "id": "blue-pool-illuminations",
-  "last": "2027-02-14"
+  "last": "2027-02-21"
  },
  "boxing-swim": {
   "title": "Boxing Day Swim",
@@ -74,6 +84,16 @@
   "id": "boxing-swim",
   "last": "2026-12-26"
  },
+ "bramble-bush-solstice-sunset": {
+  "title": "Winter Solstice Sunset at Bramble Bush Bay",
+  "venue": "Bramble Bush Bay, Ferry Road, Studland (BH19 3BA)",
+  "area": "studland",
+  "cat": "outdoors",
+  "desc": "Watch the shortest day's sunset over Poole Harbour and Brownsea Island with other local families, with a flask and an optional dip.",
+  "tier": "free",
+  "id": "bramble-bush-solstice-sunset",
+  "last": "2026-12-21"
+ },
  "brass-singalong": {
   "title": "Christmas Singalong with Bournemouth Concert Brass",
   "venue": "The Mowlem, Swanage",
@@ -84,6 +104,16 @@
   "tier": "high",
   "id": "brass-singalong",
   "last": "2026-12-12"
+ },
+ "brenscombe-wild-ropes": {
+  "title": "Wild Ropes: Are You Up for the Challenge?",
+  "venue": "Brenscombe Ropes Course, Burnbake Woods, near Corfe Castle (BH20 5JH)",
+  "area": "corfe",
+  "cat": "outdoors",
+  "desc": "An instructor-led morning on Brenscombe's woodland ropes course: gladiator rings, balance beams, a seesaw and a double trapeze jump.",
+  "tier": "free",
+  "id": "brenscombe-wild-ropes",
+  "last": "2027-02-15"
  },
  "budapest-cafe-orchestra": {
   "title": "The Budapest Café Orchestra",
@@ -135,6 +165,16 @@
   "tier": "high",
   "id": "careys-stargazing-feb",
   "last": "2027-02-10"
+ },
+ "careys-toddler-group": {
+  "title": "Wildly Kind parent and toddler mornings at Careys",
+  "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A forest-school morning for toddlers and their grown-ups, with songs, a story, a woodland hunt, crafts and a fire circle.",
+  "tier": "low",
+  "id": "careys-toddler-group",
+  "last": "2026-12-18"
  },
  "carol-service": {
   "title": "Swanage Christmas Together: the town carol service",
@@ -224,6 +264,17 @@
   "id": "durlston-castle-tour",
   "last": "2027-02-04"
  },
+ "durlston-christmas-craft": {
+  "title": "Christmas Craft Drop In at Durlston",
+  "venue": "Belvedere Room, Durlston Castle, Durlston Country Park",
+  "area": "swanage",
+  "cat": "festive",
+  "img": "durlston",
+  "desc": "Drop in to the Belvedere Room at Durlston Castle and make Christmas cards, crackers or decorations for the tree.",
+  "tier": "free",
+  "id": "durlston-christmas-craft",
+  "last": "2026-12-21"
+ },
  "durlston-elf-trail": {
   "title": "The Great Elf Mix Up Christmas trail at Durlston",
   "venue": "Durlston Castle reception, Durlston Country Park",
@@ -245,6 +296,16 @@
   "tier": "free",
   "id": "durlston-insects",
   "last": "2027-01-12"
+ },
+ "durlston-scrub-bash": {
+  "title": "Family Scrub Bash at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage (BH19 2JL)",
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Help a Durlston ranger clear scrub with hand tools so the country park's famous wildflowers can thrive, with free hot drinks.",
+  "tier": "free",
+  "id": "durlston-scrub-bash",
+  "last": "2027-02-17"
  },
  "etches-collection": {
   "title": "The Etches Collection fossil museum",
@@ -332,6 +393,16 @@
   "id": "kimmeridge-keilidh-dec",
   "last": "2026-12-11"
  },
+ "knoll-enchanted-woodland": {
+  "title": "The Enchanted Woodland Adventure",
+  "venue": "Knoll Beach Visitor Centre, Studland (BH19 3AQ)",
+  "area": "studland",
+  "cat": "outdoors",
+  "desc": "A gentle nature walk hunting for fairies and pixies in tiny habitats, then making a wooden woodland creature to take home.",
+  "tier": "free",
+  "id": "knoll-enchanted-woodland",
+  "last": "2027-02-16"
+ },
  "langton-carols": {
   "title": "Carols and Readings at St George's",
   "venue": "St George's Church, Langton Matravers",
@@ -343,6 +414,16 @@
   "id": "langton-carols",
   "last": "2026-12-19"
  },
+ "langton-secret-woods": {
+  "title": "Secret Woods & Dam Building",
+  "venue": "Wilkswood Farm, Valley Road, near Swanage (BH19 3DX)",
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Explore Langton West Wood's ancient oaks and streams: build dams, light a fire, do a scavenger hunt and share a picnic.",
+  "tier": "free",
+  "id": "langton-secret-woods",
+  "last": "2027-02-18"
+ },
  "longthorns-light-trail": {
   "title": "Woodland Light Trail at Longthorns Farm",
   "venue": "Longthorns Farm, near Wareham (BH20 6HH)",
@@ -352,6 +433,16 @@
   "tier": "low",
   "id": "longthorns-light-trail",
   "last": "2026-12-20"
+ },
+ "lulworth-lantern-parade": {
+  "title": "Lulworth Lanterns: solstice lantern parade",
+  "venue": "The Doll's House, West Lulworth (Lulworth Cove)",
+  "area": "wareham",
+  "cat": "festive",
+  "desc": "Make a lantern at the visitor centre in the afternoon, then join a lantern-lit walk down to the beach at Lulworth Cove as it gets dark.",
+  "tier": "free",
+  "id": "lulworth-lantern-parade",
+  "last": "2026-12-21"
  },
  "lulworth-xmas": {
   "title": "Christmas at Lulworth Castle",
@@ -483,6 +574,17 @@
   "id": "putlake-christmas-music",
   "last": "2026-12-10"
  },
+ "railway-home-front-weekend": {
+  "title": "Swanage Railway Home Front Weekend",
+  "venue": "Swanage Railway stations, Swanage to Norden",
+  "area": "swanage",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "The railway's first 1940s weekend, with re-enactors, vintage vehicles, period displays and live entertainment at stations along the line.",
+  "tier": "unknown",
+  "id": "railway-home-front-weekend",
+  "last": "2027-05-30"
+ },
  "railway-model-weekend": {
   "title": "Swanage Railway Model Railway Weekend",
   "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations",
@@ -579,6 +681,16 @@
   "id": "smtc-our-house",
   "last": "2027-03-20"
  },
+ "south-beach-solstice-sunrise": {
+  "title": "Winter Solstice Sunrise on South Beach",
+  "venue": "Joe's Cafe, South Beach, Studland (BH19 3AU)",
+  "area": "studland",
+  "cat": "outdoors",
+  "desc": "Watch the sun come up over the sea with other local families, with an optional winter dip and hot drinks from Joe's Cafe afterwards.",
+  "tier": "free",
+  "id": "south-beach-solstice-sunrise",
+  "last": "2026-12-20"
+ },
  "st-marys-crib-service": {
   "title": "Christmas Eve crib service and carols at St Mary's",
   "venue": "St Mary's Church, Church Hill, Swanage",
@@ -645,6 +757,16 @@
   "id": "studland-quiz",
   "last": "2027-01-03"
  },
+ "studland-scrub-bash-dec": {
+  "title": "Family Scrub Bashing at Studland",
+  "venue": "Discovery Centre, Knoll Beach, Studland (BH19 3AH)",
+  "area": "studland",
+  "cat": "outdoors",
+  "desc": "A hands-on conservation day with the National Trust, clearing gorse and young pine to keep Studland's heath open for wildlife.",
+  "tier": "free",
+  "id": "studland-scrub-bash-dec",
+  "last": "2026-12-12"
+ },
  "studland-solstice-walk": {
   "title": "Winter Solstice Walk & Breakfast",
   "venue": "Old Harry Rocks & Knoll Beach café, Studland",
@@ -666,6 +788,16 @@
   "tier": "high",
   "id": "swanage-school-hadestown",
   "last": "2027-02-27"
+ },
+ "swanbrook-carols": {
+  "title": "Christmas carols at The Swanbrook",
+  "venue": "The Swanbrook, Kings Road, Swanage",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "An evening of Christmas songs and carols with mince pies, sausage rolls and a raffle.",
+  "tier": "unknown",
+  "id": "swanbrook-carols",
+  "last": "2026-12-15"
  },
  "the-hub-opening": {
   "title": "The Hub grand opening",
@@ -720,6 +852,26 @@
   "tier": "free",
   "id": "tyneham-xmas",
   "last": "2027-01-03"
+ },
+ "wareham-crafty-nature": {
+  "title": "Get Crafty with Nature",
+  "venue": "PYCF Wareham Youth Centre & Family Hub, Worgret Road, Wareham (BH20 4PH)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "An evening of arts, crafts and games about local wildlife at the Wareham Youth Centre and Family Hub.",
+  "tier": "free",
+  "id": "wareham-crafty-nature",
+  "last": "2027-02-10"
+ },
+ "weston-family-tree-plant": {
+  "title": "The Big Family Tree Plant",
+  "venue": "Weston Campsite, near Worth Matravers (park at Weston Barns)",
+  "area": "villages",
+  "cat": "outdoors",
+  "desc": "Help rangers plant 1,000 trees and shrubs, from field maple to wild pear, to create new wood pasture near Worth Matravers.",
+  "tier": "free",
+  "id": "weston-family-tree-plant",
+  "last": "2027-01-30"
  },
  "yuletide": {
   "title": "Father Christmas Yuletide Express",
