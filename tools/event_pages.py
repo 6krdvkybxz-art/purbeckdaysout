@@ -312,7 +312,7 @@ def build(site_dir, domain, events, photos, today, tools_dir):
         if not finished:
             act = top_action(ev, upcoming)
             go = f'<a class="go" href="{esc(act[0])}" target="_blank" rel="noopener">{esc(act[1])}<span aria-hidden="true"> ›</span></a>' if act else ""
-            more.append(f'<p class="go-wrap">{go}<button class="share" type="button" data-url="{esc(url)}" '
+            more.append(f'<p class="go-wrap">{go}<button class="pass-btn" type="button" data-url="{esc(url)}" '
                         f'data-title="{esc(title)}" data-text="{esc(title + (", " + nice(upcoming[0]) if upcoming and not ev.get("range") else ""))}">'
                         f'{SHARE_ICON}<span>Share</span></button></p>')
             for para in re.split(r"\n\s*\n", str(ev.get("about") or "")):
@@ -448,12 +448,12 @@ ICON = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewB
 
 SHARE_JS = """<script>
 document.addEventListener("click", function (e) {
-  var b = e.target.closest && e.target.closest("button.share");
+  var b = e.target.closest && e.target.closest("button.pass-btn");
   if (!b) return;
   var url = b.getAttribute("data-url"), label = b.querySelector("span");
   function show() {
-    var box = b.parentNode.querySelector(".share-url");
-    if (!box) { box = document.createElement("input"); box.className = "share-url"; box.readOnly = true; box.value = url; box.setAttribute("aria-label", "Link to this event"); b.parentNode.appendChild(box); }
+    var box = b.parentNode.querySelector(".pass-url");
+    if (!box) { box = document.createElement("input"); box.className = "pass-url"; box.readOnly = true; box.value = url; box.setAttribute("aria-label", "Link to this event"); b.parentNode.appendChild(box); }
     box.focus(); box.select();
   }
   function copy() {
@@ -485,7 +485,7 @@ MAP_JS = """<script>
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "2"
+CSS_VERSION = "3"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -552,10 +552,10 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.75re
 .go-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 14px 0 14px; }
 .go { display: inline-block; background: var(--sea); color: var(--sea-ink); font-weight: 700; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 9px 18px; }
 .go:hover { filter: brightness(1.12); }
-.share { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-weight: 700; font-size: 16px; color: var(--link); background: var(--surface); border: 2px solid currentColor; border-radius: 999px; padding: 7px 16px; cursor: pointer; }
-.share svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.share:hover { background: var(--chip); }
-.share-url { flex: 1 1 100%; font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); min-width: 0; }
+.pass-btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-weight: 700; font-size: 16px; color: var(--link); background: var(--surface); border: 2px solid currentColor; border-radius: 999px; padding: 7px 16px; cursor: pointer; }
+.pass-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pass-btn:hover { background: var(--chip); }
+.pass-url { flex: 1 1 100%; font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); min-width: 0; }
 .about { margin: 0 0 12px; font-size: 17px; line-height: 1.6; max-width: 64ch; }
 .tbc-note { margin: 0 0 12px; font-size: 15px; color: var(--muted); font-style: italic; }
 h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 16px; font-weight: 700; }
