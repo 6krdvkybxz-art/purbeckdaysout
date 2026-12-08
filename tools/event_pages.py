@@ -470,14 +470,17 @@ document.addEventListener("click", function (e) {
 </script>"""
 
 MAP_JS = """<script>
-document.addEventListener("click", function (e) {
-  var a = e.target.closest && e.target.closest("a[data-map]");
-  if (!a) return;
-  var ua = navigator.userAgent, q = encodeURIComponent(a.getAttribute("data-map"));
+(function () {
+  var ua = navigator.userAgent || "";
   var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  if (ios) { e.preventDefault(); location.href = "https://maps.apple.com/?q=" + q; }
-  else if (/Android/i.test(ua)) { e.preventDefault(); location.href = "geo:0,0?q=" + q; }
-});
+  var android = /Android/i.test(ua);
+  if (!ios && !android) return;
+  [].forEach.call(document.querySelectorAll("a[data-map]"), function (a) {
+    var q = encodeURIComponent(a.getAttribute("data-map"));
+    a.href = ios ? "https://maps.apple.com/?q=" + q : "geo:0,0?q=" + q;
+    a.removeAttribute("target");
+  });
+})();
 </script>"""
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
