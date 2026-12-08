@@ -213,6 +213,17 @@ def build(site_dir, domain, events, photos, today, tools_dir):
         return f'<section class="tips"><h2>Route by night</h2><ul class="nights">{rows}</ul>' \
                f'<p class="meta">Find your street on <a href="/">the full guide</a>.</p></section>'
 
+    def map_link(ev):
+        # Same rule as mapQuery in index.html: one place only
+        venue = str(ev.get("venue") or "")
+        if ev.get("route") or re.search(r"\b(and|to)\b|various|residential", venue, re.I) or not venue:
+            return esc(venue)
+        q = re.sub(r"\s+", " ", re.sub(r"[()]", "", venue)).strip()
+        q = q if re.search("dorset", q, re.I) else q + ", Dorset"
+        from urllib.parse import quote
+        return (f'<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query={quote(q)}" target="_blank" rel="noopener" '
+                f'data-map="{esc(q)}">{PIN}{esc(venue)}</a>')
+
     def stamp(ev, key):
         cat = ev.get("cat") if ev.get("cat") in CATS else "festive"
         if not key:
@@ -241,6 +252,8 @@ def build(site_dir, domain, events, photos, today, tools_dir):
         return (f'<div class="pm" aria-hidden="true"><span class="s-top">{top}</span><span class="s-day">{dd.day}</span>'
                 f'<span class="s-mon">{MON[dd.month - 1]}</span></div>')
 
+    PIN = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/>'
+       '<circle cx="12" cy="9.5" r="2.5"/></svg>')
     SHARE_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/>'
                   '<path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>')
 
@@ -312,7 +325,7 @@ def build(site_dir, domain, events, photos, today, tools_dir):
                 more.append(dates_block(ev, upcoming))
             more.append(tips("Great for", ev.get("greatFor")))
             more.append(tips("Good to know", ev.get("goodToKnow")))
-        more.append(f'<p class="also">Where: {esc(ev.get("venue"))}</p>')
+        more.append(f'<p class="also">Where: {map_link(ev)}</p>')
         if not finished:
             more.append(f'<p class="also">Cost: {esc(ev.get("price") or "See listing")}{" · " + esc(ev["ages"]) if ev.get("ages") else ""}</p>')
             links = []
@@ -382,6 +395,7 @@ def build(site_dir, domain, events, photos, today, tools_dir):
 {f'<p class="credit">{credit}</p>' if credit else ''}
 </div></footer>
 {SHARE_JS if not finished else ''}
+{MAP_JS}
 {ANALYTICS_JS}
 </body>
 </html>
@@ -455,9 +469,20 @@ document.addEventListener("click", function (e) {
 });
 </script>"""
 
+MAP_JS = """<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-map]");
+  if (!a) return;
+  var ua = navigator.userAgent, q = encodeURIComponent(a.getAttribute("data-map"));
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) { e.preventDefault(); location.href = "https://maps.apple.com/?q=" + q; }
+  else if (/Android/i.test(ua)) { e.preventDefault(); location.href = "geo:0,0?q=" + q; }
+});
+</script>"""
+
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "1"
+CSS_VERSION = "2"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -555,6 +580,8 @@ h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 16px; font-we
 .st-soldout { background: var(--out-bg); color: var(--out-ink); }
 .st-closed { background: var(--chip); color: var(--muted); }
 .also { margin: 4px 0 0; font-size: 15px; color: var(--muted); }
+a.map { color: var(--link); font-weight: 600; }
+a.map svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 3px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .more { margin: 10px 0 0; font-size: 15px; color: var(--muted); }
 .ended { margin: 0 0 14px; padding: 12px 14px; border-radius: 8px; background: var(--warn-bg); color: var(--warn-ink); font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .card.done h1, .card.done .when { color: var(--muted); }

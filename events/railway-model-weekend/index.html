@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/events/event.css?v=1">
+<link rel="stylesheet" href="/events/event.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Swanage Railway Model Railway Weekend", "url": "https://purbeckdaysout.co.uk/events/railway-model-weekend/", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Swanage, Harman's Cross, Corfe Castle and Norden stations", "address": {"@type": "PostalAddress", "addressRegion": "Dorset", "addressCountry": "GB"}}, "description": "Model railway layouts on show at stations along the line and in the Purbeck Mining Museum, with the real steam trains running alongside.", "startDate": "2027-04-17", "endDate": "2027-04-18", "image": "https://purbeckdaysout.co.uk/img/swanage-railway-lg.webp"}</script>
 </head>
 <body>
@@ -58,6 +58,16 @@ document.addEventListener("click", function (e) {
     navigator.share({ title: b.getAttribute("data-title"), text: b.getAttribute("data-text"), url: url })
       .catch(function (err) { if (!err || err.name !== "AbortError") copy(); });
   } else copy();
+});
+</script>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-map]");
+  if (!a) return;
+  var ua = navigator.userAgent, q = encodeURIComponent(a.getAttribute("data-map"));
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) { e.preventDefault(); location.href = "https://maps.apple.com/?q=" + q; }
+  else if (/Android/i.test(ua)) { e.preventDefault(); location.href = "geo:0,0?q=" + q; }
 });
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a598280fa8df4b838488ebe8705df407"}'></script>

@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/events/event.css?v=1">
+<link rel="stylesheet" href="/events/event.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Winter Wassail at Sandy Hill Arts", "url": "https://purbeckdaysout.co.uk/events/sandy-hill-wassail/", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Sandy Hill Arts", "address": {"@type": "PostalAddress", "addressRegion": "Dorset", "addressCountry": "GB"}}, "description": "A festive afternoon at the arts studios with handmade gifts, Christmas card printing to try, treats and live folk music. Some of it is outdoors, so dress for the weather.", "startDate": "2026-12-12", "endDate": "2026-12-12"}</script>
 </head>
 <body>
@@ -29,7 +29,7 @@
 <main class="wrap">
 <article class="card" data-cat="markets">
 <div class="top"><div class="head"><p class="kicker">Markets &amp; fairs · Corfe Castle</p><h1>Winter Wassail at Sandy Hill Arts</h1><p class="when">Sat 12 Dec</p><p class="line">12pm – 4pm · Sandy Hill Arts · <span class="price-free">Free</span></p><p class="desc">A festive afternoon at the arts studios with handmade gifts, Christmas card printing to try, treats and live folk music. Some of it is outdoors, so dress for the weather.</p></div><div class="post"><div class="stamp-wrap"><div class="thumb"><img src="/img/gen-wassail.webp" alt="" width="110" height="132"></div></div><div class="pm" aria-hidden="true"><span class="s-top">Sat</span><span class="s-day">12</span><span class="s-mon">Dec</span></div></div></div>
-<div class="details"><p class="go-wrap"><a class="go" href="https://www.swanage.events/sandy-hill-arts-winter-wassail/" target="_blank" rel="noopener">See the full listing on Swanage Events<span aria-hidden="true"> ›</span></a><button class="share" type="button" data-url="https://purbeckdaysout.co.uk/events/sandy-hill-wassail/" data-title="Winter Wassail at Sandy Hill Arts" data-text="Winter Wassail at Sandy Hill Arts, Sat 12 Dec"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>Share</span></button></p><p class="about">A festive afternoon at Sandy Hill Arts near Corfe Castle, with handmade gifts from local makers, Christmas card printing to try, seasonal treats and live folk music.</p><p class="about">It&#x27;s relaxed and creative, and children enjoy having a go at the printing.</p><section class="avail"><h2>Dates</h2><ul class="date-list"><li><span class="d"><span class="dt">Sat 12 Dec</span></span></li></ul></section><section class="tips"><h2>Great for</h2><ul><li>Creative children</li><li>Christmas shopping from local makers</li></ul></section><section class="tips"><h2>Good to know</h2><ul><li>Free entry</li><li>Some of it is outdoors, so dress for the weather</li></ul></section><p class="also">Where: Sandy Hill Arts</p><p class="also">Cost: Free entry</p><p class="more"><a href="https://www.swanage.events/sandy-hill-arts-winter-wassail/" target="_blank" rel="noopener">Details and booking</a> · Swanage Events</p></div>
+<div class="details"><p class="go-wrap"><a class="go" href="https://www.swanage.events/sandy-hill-arts-winter-wassail/" target="_blank" rel="noopener">See the full listing on Swanage Events<span aria-hidden="true"> ›</span></a><button class="share" type="button" data-url="https://purbeckdaysout.co.uk/events/sandy-hill-wassail/" data-title="Winter Wassail at Sandy Hill Arts" data-text="Winter Wassail at Sandy Hill Arts, Sat 12 Dec"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>Share</span></button></p><p class="about">A festive afternoon at Sandy Hill Arts near Corfe Castle, with handmade gifts from local makers, Christmas card printing to try, seasonal treats and live folk music.</p><p class="about">It&#x27;s relaxed and creative, and children enjoy having a go at the printing.</p><section class="avail"><h2>Dates</h2><ul class="date-list"><li><span class="d"><span class="dt">Sat 12 Dec</span></span></li></ul></section><section class="tips"><h2>Great for</h2><ul><li>Creative children</li><li>Christmas shopping from local makers</li></ul></section><section class="tips"><h2>Good to know</h2><ul><li>Free entry</li><li>Some of it is outdoors, so dress for the weather</li></ul></section><p class="also">Where: <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Sandy%20Hill%20Arts%2C%20Dorset" target="_blank" rel="noopener" data-map="Sandy Hill Arts, Dorset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sandy Hill Arts</a></p><p class="also">Cost: Free entry</p><p class="more"><a href="https://www.swanage.events/sandy-hill-arts-winter-wassail/" target="_blank" rel="noopener">Details and booking</a> · Swanage Events</p></div>
 </article>
 <p class="else"><a class="btn-gorse" href="/">See what else is on in Purbeck<span aria-hidden="true"> ›</span></a></p>
 </main>
@@ -58,6 +58,16 @@ document.addEventListener("click", function (e) {
     navigator.share({ title: b.getAttribute("data-title"), text: b.getAttribute("data-text"), url: url })
       .catch(function (err) { if (!err || err.name !== "AbortError") copy(); });
   } else copy();
+});
+</script>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-map]");
+  if (!a) return;
+  var ua = navigator.userAgent, q = encodeURIComponent(a.getAttribute("data-map"));
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) { e.preventDefault(); location.href = "https://maps.apple.com/?q=" + q; }
+  else if (/Android/i.test(ua)) { e.preventDefault(); location.href = "geo:0,0?q=" + q; }
 });
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a598280fa8df4b838488ebe8705df407"}'></script>

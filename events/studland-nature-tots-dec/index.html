@@ -22,14 +22,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/events/event.css?v=1">
+<link rel="stylesheet" href="/events/event.css?v=2">
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a><a class="bar-link" href="/">What’s on</a></div></header>
 <main class="wrap">
 <article class="card done" data-cat="outdoors">
 <div class="top"><div class="head"><p class="ended">This event has finished. <a class="go" href="/">See what’s on now<span aria-hidden="true"> ›</span></a></p><p class="kicker">Outdoors &amp; nature · Studland</p><h1>Nature Tots at Studland</h1><p class="when">Last date: Mon 7 Dec 2026</p><p class="line">Outside the Discovery Centre</p><p class="desc">An outdoor nature group for under-5s with the National Trust rangers, in the woods, dunes and on the beach at Studland.</p></div><div class="post"><div class="stamp-wrap"><div class="thumb"><img src="/img/studland.webp" alt="" width="110" height="132"></div></div></div></div>
-<div class="details"><p class="also">Where: Outside the Discovery Centre, Knoll Beach, Studland</p></div>
+<div class="details"><p class="also">Where: <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Outside%20the%20Discovery%20Centre%2C%20Knoll%20Beach%2C%20Studland%2C%20Dorset" target="_blank" rel="noopener" data-map="Outside the Discovery Centre, Knoll Beach, Studland, Dorset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Outside the Discovery Centre, Knoll Beach, Studland</a></p></div>
 </article>
 <p class="else"><a class="btn-gorse" href="/">See what else is on in Purbeck<span aria-hidden="true"> ›</span></a></p>
 </main>
@@ -39,6 +39,16 @@
 <p class="credit">Photo: Michael Garlick · <a href="https://commons.wikimedia.org/wiki/File:Studland,_Old_Harry_Rocks_-_geograph.org.uk_-_8051329.jpg" target="_blank" rel="noopener">CC BY-SA 2.0</a></p>
 </div></footer>
 
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-map]");
+  if (!a) return;
+  var ua = navigator.userAgent, q = encodeURIComponent(a.getAttribute("data-map"));
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) { e.preventDefault(); location.href = "https://maps.apple.com/?q=" + q; }
+  else if (/Android/i.test(ua)) { e.preventDefault(); location.href = "geo:0,0?q=" + q; }
+});
+</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a598280fa8df4b838488ebe8705df407"}'></script>
 </body>
 </html>
