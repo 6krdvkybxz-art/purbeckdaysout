@@ -63,7 +63,7 @@ head = (
     f'<meta property="og:title" content="{html.escape(page_title)}">\n'
     f'<meta property="og:description" content="{html.escape(desc)}">\n'
     f'<meta property="og:url" content="https://{domain}/">\n'
-    f'<meta property="og:image" content="https://{domain}/hero/corfe.webp">\n'
+    f'<meta property="og:image" content="https://{domain}/og/default.jpg">\n'
     '<meta name="twitter:card" content="summary_large_image">\n'
     + "".join(links) + reset + "\n@@JSONLD@@</head>\n<body>\n"
 )
@@ -94,6 +94,9 @@ else:
     page = once('h("a", { class: "btn btn-gorse", href: "#suggest", style: "text-decoration:none;display:inline-block" }, "Suggest an event")',
                 'null', page)
 
+
+# 3a. Share button on each card: it shares the event's own page (written in step 4b)
+page = once('const SHARE_BASE = "";', f'const SHARE_BASE = "https://{domain}/events/";', page)
 
 # 3b. Visitor counts: Cloudflare Web Analytics site token from site.json (public by design; it sits in the page)
 cf = (cfg.get("cfToken") or "").strip()
@@ -180,7 +183,7 @@ for ev in events:
         continue
     common = {"@type": "Event", "name": ev["title"], "eventStatus": "https://schema.org/EventScheduled",
               "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": place(ev),
-              "url": f"{base}#ev-{ev['id']}"}
+              "url": f"{base}events/{ev['id']}/" if re.match(r"^[a-z0-9][a-z0-9-]{0,80}$", str(ev["id"])) else base}
     if ev.get("desc"):
         common["description"] = ev["desc"]
     ph = photos.get(ev.get("img")) if isinstance(ev.get("img"), str) else None
@@ -221,9 +224,32 @@ jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
     ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>\n', page)
 
+# 4b. A page for each event (shared links and search results land on it); finished ones say so
+import importlib.util
+_spec = importlib.util.spec_from_file_location("event_pages", os.path.join(os.path.dirname(os.path.abspath(__file__)), "event_pages.py"))
+event_pages = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(event_pages)
+if cf:
+    event_pages.ANALYTICS_JS = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+                                f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>")
+live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, today, os.path.dirname(os.path.abspath(__file__)))
+open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
+    '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
+    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
+    '<title>Page not found | Purbeck Days Out</title>\n<meta name="robots" content="noindex">\n'
+    f'<link rel="icon" href="{icon}">\n'
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">\n'
+    f'<link rel="stylesheet" href="/events/event.css?v={event_pages.CSS_VERSION}">\n</head>\n<body>\n'
+    '<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a><a class="bar-link" href="/">What’s on</a></div></header>\n'
+    '<main class="wrap"><article class="card"><div class="head"><h1>We couldn’t find that page</h1>'
+    '<p class="desc">It may be an old link. Everything that’s on for families across Purbeck is on the main guide.</p></div></article>\n'
+    '<p class="else"><a class="btn-gorse" href="/">See what’s on in Purbeck<span aria-hidden="true"> ›</span></a></p></main>\n'
+    '</body>\n</html>\n')
+
 open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n")
+    f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n"
+    + "".join(f"  <url><loc>{base}events/{i}/</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in live_pages)
+    + "</urlset>\n")
 # Search engines are welcome; crawlers that gather pages for AI training are asked to stay out.
 AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended",
                "Bytespider", "PerplexityBot", "meta-externalagent"]
@@ -262,4 +288,5 @@ except Exception as e:  # the page still works without it: listings load as befo
 
 open(out, "w", encoding="utf-8").write(page)
 print(f"build_public: wrote {out} ({len(page)} bytes, {len(graph)} event dates for search engines, {pre_note}, "
+      f"{len(live_pages)} event pages and {gone_pages} finished ones, "
       f"suggestions {'by email to ' + email if email else 'hidden'})")
