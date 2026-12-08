@@ -8,7 +8,7 @@ const TYPES = { html: 'text/html; charset=utf-8', json: 'application/json', webp
 (async () => {
   const browser = await chromium.launch();
   try {
-    const ctx = await browser.newContext({ timezoneId: 'Europe/London', locale: 'en-GB', viewport: { width: 1280, height: 900 } });
+    const ctx = await browser.newContext({ timezoneId: 'Europe/London', locale: 'en-GB', viewport: { width: 800, height: 900 } });
     const page = await ctx.newPage();
     const errors = [];
     page.on('pageerror', e => errors.push(String(e)));
