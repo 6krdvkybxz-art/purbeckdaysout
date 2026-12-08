@@ -243,6 +243,16 @@ main { padding-block: 18px 48px; }
 .sleigh .night { margin: 8px 0 0; }
 .sleigh .night strong { display: block; }
 .sleigh-foot { margin: 12px 0 0; font-size: 14px; color: var(--sleigh-muted); }
+/* Wide screens: the panel splits in two, tonight's roads on the left, the street search and full routes on the right */
+@media (min-width: 1040px) {
+  .sleigh { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 0 36px; }
+  .sleigh-next { margin-bottom: 0; }
+  .sl-find { border-left: 1px solid rgba(255, 255, 255, .2); padding-left: 36px; }
+  .sleigh input { max-width: none; }
+  .sleigh > details, .sleigh > .sleigh-foot { grid-column: 1 / -1; }
+  #sleigh-nights { columns: 3 260px; column-gap: 36px; }
+  #sleigh-nights .night { break-inside: avoid; margin: 0 0 10px; }
+}
 .card.feature { border: 2px solid var(--gorse); }
 .route-list { margin: 4px 0 10px; padding-left: 20px; font-size: 15px; }
 .route-list li { margin: 3px 0; }
@@ -360,12 +370,16 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 
 <main class="wrap">
   <section class="sleigh" id="sleigh" hidden aria-labelledby="sleigh-h">
+    <div class="sl-intro">
     <h2 id="sleigh-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4l-5.3 3 1.2-6-4.5-4.1 6-.7z"/></svg><span id="sleigh-title">Santa's Sleigh</span></h2>
     <p class="sleigh-next" id="sleigh-next"></p>
+    </div>
+    <div class="sl-find">
     <label for="sleigh-q">Is Santa coming down your road?</label>
     <input id="sleigh-q" list="sleigh-streets" autocomplete="off" maxlength="60" placeholder="Type your street, e.g. Bell Street">
     <datalist id="sleigh-streets"></datalist>
     <div class="sleigh-res" id="sleigh-res" role="status" aria-live="polite"></div>
+    </div>
     <details id="sleigh-all"><summary>See every night's route</summary><div id="sleigh-nights"></div></details>
     <p class="sleigh-foot" id="sleigh-foot"></p>
   </section>
