@@ -126,6 +126,16 @@
   "id": "budapest-cafe-orchestra",
   "last": "2026-12-12"
  },
+ "careys-bird-ringing": {
+  "title": "Early morning bird ringing at Careys",
+  "venue": "Careys Secret Garden, near Wareham",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Watch the Carey Ringing Station team catch, weigh and ring wild birds up close, then explore the walled gardens.",
+  "tier": "high",
+  "id": "careys-bird-ringing",
+  "last": "2027-02-17"
+ },
  "careys-father-christmas": {
   "title": "Father Christmas Experience at Careys",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
@@ -231,6 +241,26 @@
   "id": "corfe-lights",
   "last": "2026-12-19"
  },
+ "corfe-st-edwards-carols": {
+  "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
+  "venue": "St Edward's Church, Corfe Castle",
+  "area": "corfe",
+  "cat": "festive",
+  "desc": "Nine Lessons and Carols in Corfe's village church, with Corfe School choir singing.",
+  "tier": "unknown",
+  "id": "corfe-st-edwards-carols",
+  "last": "2026-12-13"
+ },
+ "corfe-st-edwards-christingle": {
+  "title": "Christmas Eve Christingle at St Edward's, Corfe Castle",
+  "venue": "St Edward's Church, Corfe Castle",
+  "area": "corfe",
+  "cat": "festive",
+  "desc": "A Christmas Eve Christingle in Corfe's village church; children can come dressed as nativity characters.",
+  "tier": "unknown",
+  "id": "corfe-st-edwards-christingle",
+  "last": "2026-12-24"
+ },
  "corfe-sunrise": {
   "title": "Solstice sunrise at Corfe Castle",
   "venue": "Corfe Castle (National Trust)",
@@ -307,6 +337,17 @@
   "id": "durlston-scrub-bash",
   "last": "2027-02-17"
  },
+ "durlston-wild-wednesdays": {
+  "title": "Wild Wednesdays at Durlston",
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Free drop-in painting, crafts and activities for children at Durlston's Learning Centre on the holiday Wednesdays.",
+  "tier": "free",
+  "id": "durlston-wild-wednesdays",
+  "last": "2026-12-30"
+ },
  "etches-collection": {
   "title": "The Etches Collection fossil museum",
   "venue": "The Etches Collection, Kimmeridge",
@@ -349,6 +390,16 @@
   "id": "fp-twilight",
   "last": "2026-12-23"
  },
+ "greengage-christmas-fayre": {
+  "title": "Greengage Community Garden Christmas Fayre",
+  "venue": "Greengage Community Garden, Swanage",
+  "area": "swanage",
+  "cat": "markets",
+  "desc": "The community garden's yearly festive fayre, with plants, Christmas decorations, a raffle and tea and cake.",
+  "tier": "free",
+  "id": "greengage-christmas-fayre",
+  "last": "2026-12-11"
+ },
  "herston-nativity": {
   "title": "Christmas Eve nativity and carols at St Mark's",
   "venue": "St Mark's Church, Herston, Swanage",
@@ -382,6 +433,16 @@
   "id": "hxvh-xmas",
   "last": "2026-12-17"
  },
+ "kimmeridge-christmas-eve-carols": {
+  "title": "Christmas Eve carol service in Kimmeridge",
+  "venue": "St Nicholas' Church, Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "festive",
+  "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
+  "tier": "unknown",
+  "id": "kimmeridge-christmas-eve-carols",
+  "last": "2026-12-24"
+ },
  "kimmeridge-keilidh-dec": {
   "title": "Kimmeridge Keilidh (ceilidh dance night)",
   "venue": "Kimmeridge Village Hall (at The Etches Collection)",
@@ -413,6 +474,17 @@
   "tier": "free",
   "id": "langton-carols",
   "last": "2026-12-19"
+ },
+ "langton-christingle": {
+  "title": "Christmas Eve Christingle at St George's, Langton",
+  "venue": "St George's Church, Langton Matravers",
+  "area": "swanage",
+  "cat": "festive",
+  "img": "langton-church",
+  "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
+  "tier": "unknown",
+  "id": "langton-christingle",
+  "last": "2026-12-24"
  },
  "langton-secret-woods": {
   "title": "Secret Woods & Dam Building",
@@ -584,6 +656,17 @@
   "id": "putlake-christmas-music",
   "last": "2026-12-10"
  },
+ "railway-end-of-steam-weekend": {
+  "title": "End of Southern Steam Weekend: 60 Years On",
+  "venue": "Swanage Railway (Swanage to Norden)",
+  "area": "swanage",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "Three days on the Swanage Railway recreating the summer of 1967, when steam gave way to diesel on the Southern Region.",
+  "tier": "unknown",
+  "id": "railway-end-of-steam-weekend",
+  "last": "2027-07-11"
+ },
  "railway-home-front-weekend": {
   "title": "Swanage Railway Home Front Weekend",
   "venue": "Swanage Railway stations, Swanage to Norden",
@@ -657,6 +740,16 @@
   "tier": "free",
   "id": "santas-sleigh",
   "last": "2026-12-21"
+ },
+ "santas-wish-giveaway": {
+  "title": "Santa's Wish: the Great Swanage Giveaway",
+  "venue": "Swanage Angling Centre",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "A free Christmas gift giveaway for Swanage families who could use a little help this year, with face painting and gift wrapping.",
+  "tier": "free",
+  "id": "santas-wish-giveaway",
+  "last": "2026-12-12"
  },
  "sdc-robinson-crusoe": {
   "title": "Robinson Crusoe pantomime",
@@ -892,6 +985,16 @@
   "tier": "free",
   "id": "weston-family-tree-plant",
   "last": "2027-01-30"
+ },
+ "worth-christingle": {
+  "title": "Christingle and crib service in Worth Matravers",
+  "venue": "St Nicholas' Church, Worth Matravers",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
+  "tier": "unknown",
+  "id": "worth-christingle",
+  "last": "2026-12-24"
  },
  "yuletide": {
   "title": "Father Christmas Yuletide Express",

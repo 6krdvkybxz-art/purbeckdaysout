@@ -4615,5 +4615,417 @@
   "title": "Noel at Norden",
   "url": "https://www.swanage.events/noel-at-norden/",
   "venue": "The farm at Norden, near Corfe Castle"
+ },
+ {
+  "about": "Greengage is Swanage's community garden, and its Christmas fayre is a small, friendly morning in the plots. There are plants and Christmas decorations for sale, including handmade wooden reindeer, plus a Christmas raffle.\n\nTeas, coffees and cakes are served, so it's an easy stop with a pushchair or a pre-schooler, and a nice way to see what the garden project grows through the year.",
+  "area": "swanage",
+  "cat": "markets",
+  "dates": [
+   "2026-12-11"
+  ],
+  "desc": "The community garden's yearly festive fayre, with plants, Christmas decorations, a raffle and tea and cake.",
+  "goodToKnow": [
+   "Free entry",
+   "Bring cash for the raffle and stalls",
+   "Mostly outdoors in the garden, so dress for the weather"
+  ],
+  "greatFor": [
+   "Pre-school children",
+   "Small Christmas gifts",
+   "A short free outing"
+  ],
+  "id": "greengage-christmas-fayre",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "11am – 2pm",
+  "title": "Greengage Community Garden Christmas Fayre",
+  "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/",
+  "venue": "Greengage Community Garden, Swanage"
+ },
+ {
+  "about": "Santa's Wish is a gift drive run by local people. Residents and businesses have donated more than 2,000 new and pre-loved presents, and any Swanage family who could do with some extra help this Christmas can come along and choose gifts for children and grown-ups.\n\nThis year it has moved to Swanage Angling Centre, and there's free festive face painting for children and a free present-wrapping service while you're there.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-12"
+  ],
+  "desc": "A free Christmas gift giveaway for Swanage families who could use a little help this year, with face painting and gift wrapping.",
+  "goodToKnow": [
+   "Completely free, with no forms or proof of income needed",
+   "Free face painting and gift wrapping",
+   "Gifts left over go to local good causes"
+  ],
+  "greatFor": [
+   "Families on a tight budget this Christmas",
+   "Children who'd like their face painted"
+  ],
+  "id": "santas-wish-giveaway",
+  "indoor": true,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "2pm – 5pm",
+  "title": "Santa's Wish: the Great Swanage Giveaway",
+  "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/",
+  "venue": "Swanage Angling Centre"
+ },
+ {
+  "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
+  "area": "swanage",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2026-12-23": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
+   "2026-12-30": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
+  },
+  "dates": [
+   "2026-12-23",
+   "2026-12-30"
+  ],
+  "desc": "Free drop-in painting, crafts and activities for children at Durlston's Learning Centre on the holiday Wednesdays.",
+  "goodToKnow": [
+   "No booking needed: just drop in between 11am and 3pm",
+   "Free, but donations (cash or card) are appreciated",
+   "Dress for mess",
+   "Durlston's car park is pay and display"
+  ],
+  "greatFor": [
+   "Rainy holiday days",
+   "Younger children",
+   "A free afternoon"
+  ],
+  "id": "durlston-wild-wednesdays",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "Free · donations welcome",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-09",
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-09",
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "free",
+  "time": "11am – 3pm",
+  "title": "Wild Wednesdays at Durlston",
+  "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
+  "area": "kimmeridge",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
+  "goodToKnow": [
+   "Starts at 6pm",
+   "A small church, so arrive in good time",
+   "Wrap up for the walk up from the car park"
+  ],
+  "greatFor": [
+   "Christmas Eve",
+   "Older children",
+   "Grandparents"
+  ],
+  "id": "kimmeridge-christmas-eve-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "6pm",
+  "title": "Christmas Eve carol service in Kimmeridge",
+  "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/",
+  "venue": "St Nicholas' Church, Kimmeridge"
+ },
+ {
+  "about": "The team from the Carey Ringing Station carefully handle wild birds, weigh them and fit each one with a ring before letting it go. At these two-hour demonstrations you watch close up, see the birds in the hand, and hear how the records feed into the British Trust for Ornithology's ringing scheme, from tracking migration to checking how populations are doing.\n\nAfterwards your ticket lets you wander the walled gardens at your own pace.",
+  "ages": "8–12 with a parent or guardian",
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-09",
+   "default": "onsale",
+   "from": "Careys Secret Garden",
+   "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
+  },
+  "booking": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2026-12-30": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
+   "2027-01-16": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-23rd-may-2026-copy",
+   "2027-01-30": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-30th-jan-2027",
+   "2027-02-17": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-wed-17th-feb-2027"
+  },
+  "dates": [
+   "2026-12-30",
+   "2027-01-16",
+   "2027-01-30",
+   "2027-02-17"
+  ],
+  "desc": "Watch the Carey Ringing Station team catch, weigh and ring wild birds up close, then explore the walled gardens.",
+  "goodToKnow": [
+   "Children need to stay calm and quiet and stay with their adult, for the birds' sake",
+   "Cancelled in very wet or windy weather, with another date or a refund offered",
+   "Ticket includes parking and entry to the walled gardens",
+   "Dress for the weather: it's outdoors and early"
+  ],
+  "greatFor": [
+   "Curious 8 to 12-year-olds",
+   "Budding birdwatchers",
+   "A winter holiday morning"
+  ],
+  "id": "careys-bird-ringing",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £20, children (8–12) £10",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Careys Secret Garden",
+    "seen": "2026-12-09",
+    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
+   },
+   {
+    "kind": "organiser",
+    "name": "Careys Secret Garden",
+    "seen": "2026-12-09",
+    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-23rd-may-2026-copy"
+   },
+   {
+    "kind": "organiser",
+    "name": "Careys Secret Garden",
+    "seen": "2026-12-09",
+    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-30th-jan-2027"
+   },
+   {
+    "kind": "organiser",
+    "name": "Careys Secret Garden",
+    "seen": "2026-12-09",
+    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-wed-17th-feb-2027"
+   }
+  ],
+  "src": "Careys Secret Garden",
+  "tier": "high",
+  "time": "8:30am – 10:30am",
+  "title": "Early morning bird ringing at Careys",
+  "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
+  "venue": "Careys Secret Garden, near Wareham"
+ },
+ {
+  "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
+  "goodToKnow": [
+   "Starts at 3pm",
+   "Parking in the village is limited"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Christmas Eve afternoon",
+   "Combining with a walk"
+  ],
+  "id": "worth-christingle",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-in-worth-matravers/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "3pm",
+  "title": "Christingle and crib service in Worth Matravers",
+  "url": "https://www.swanage.events/christmas-services-in-worth-matravers/",
+  "venue": "St Nicholas' Church, Worth Matravers"
+ },
+ {
+  "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
+  "goodToKnow": [
+   "Starts at 4pm",
+   "Popular on Christmas Eve, so arrive a little early"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Christmas Eve afternoon"
+  ],
+  "id": "langton-christingle",
+  "img": "langton-church",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "4pm",
+  "title": "Christmas Eve Christingle at St George's, Langton",
+  "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/",
+  "venue": "St George's Church, Langton Matravers"
+ },
+ {
+  "about": "On 9 July 1967 steam trains ran for the last time on British Rail's Southern Region. Sixty years on, Swanage Railway is retelling that story across a weekend: it starts with steam firmly in charge, diesels gradually appear, and by the end of the weekend the switch is complete.\n\nFor children it's a chance to see and hear both kinds of engine at work, and to find out why grandparents still talk about the end of steam.",
+  "area": "swanage",
+  "cat": "trains",
+  "desc": "Three days on the Swanage Railway recreating the summer of 1967, when steam gave way to diesel on the Southern Region.",
+  "goodToKnow": [
+   "Fares and timetable aren't published yet",
+   "Trains run between Swanage, Corfe Castle and Norden"
+  ],
+  "greatFor": [
+   "Train-mad children",
+   "Grandparents who remember steam",
+   "A summer holiday day out"
+  ],
+  "id": "railway-end-of-steam-weekend",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-07-09",
+   "to": "2027-07-11"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-09",
+    "url": "https://www.swanagerailway.co.uk/events/view/the-end-of-steam-weekend-60-years-on"
+   }
+  ],
+  "src": "Swanage Railway",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "End of Southern Steam Weekend: 60 Years On",
+  "url": "https://www.swanagerailway.co.uk/events/view/the-end-of-steam-weekend-60-years-on",
+  "venue": "Swanage Railway (Swanage to Norden)"
+ },
+ {
+  "about": "St Edward's is Corfe Castle's village church. On Christmas Eve afternoon it holds a Christingle service, and children are welcome to come dressed as a character from the nativity, whether that's a shepherd, an angel or a sheep.",
+  "area": "corfe",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A Christmas Eve Christingle in Corfe's village church; children can come dressed as nativity characters.",
+  "goodToKnow": [
+   "Children can wear nativity costumes",
+   "Corfe village gets busy in Christmas week, so allow time to park"
+  ],
+  "greatFor": [
+   "Christmas Eve afternoon",
+   "Younger children who like dressing up"
+  ],
+  "id": "corfe-st-edwards-christingle",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "4pm",
+  "title": "Christmas Eve Christingle at St Edward's, Corfe Castle",
+  "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
+  "venue": "St Edward's Church, Corfe Castle"
+ },
+ {
+  "about": "St Edward's is Corfe Castle's village church. On the Sunday morning before Christmas week it holds its Nine Lessons and Carols, with Corfe School choir taking part, so plenty of village children will be singing.",
+  "area": "corfe",
+  "cat": "festive",
+  "dates": [
+   "2026-12-13"
+  ],
+  "desc": "Nine Lessons and Carols in Corfe's village church, with Corfe School choir singing.",
+  "goodToKnow": [
+   "Corfe village gets busy in the run-up to Christmas, so allow time to park"
+  ],
+  "greatFor": [
+   "Families with children at Corfe School",
+   "A traditional Sunday-morning carol service"
+  ],
+  "id": "corfe-st-edwards-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "10:30am",
+  "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
+  "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
+  "venue": "St Edward's Church, Corfe Castle"
  }
 ]
