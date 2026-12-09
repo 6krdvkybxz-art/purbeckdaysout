@@ -488,6 +488,16 @@
   "id": "mowlem-scrooge",
   "last": "2026-12-24"
  },
+ "noel-at-norden": {
+  "title": "Noel at Norden",
+  "venue": "The farm at Norden, near Corfe Castle",
+  "area": "corfe",
+  "cat": "festive",
+  "desc": "A free Christmas day at the farm at Norden, with farm animals to meet, craft stalls, a raffle and food and drink.",
+  "tier": "free",
+  "id": "noel-at-norden",
+  "last": "2026-12-13"
+ },
  "parkrun": {
   "title": "parkrun at Durlston",
   "venue": "Durlston Country Park",
@@ -852,6 +862,16 @@
   "tier": "free",
   "id": "tyneham-xmas",
   "last": "2027-01-03"
+ },
+ "urc-festive-fayre": {
+  "title": "Festive Fayre by Candlelight",
+  "venue": "Swanage United Reformed Church",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "An evening fayre at Swanage URC with community carols, local music groups including the primary school choir, gift stalls and mince pies.",
+  "tier": "unknown",
+  "id": "urc-festive-fayre",
+  "last": "2026-12-10"
  },
  "wareham-crafty-nature": {
   "title": "Get Crafty with Nature",

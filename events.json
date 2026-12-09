@@ -62,7 +62,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "limited",
@@ -135,7 +135,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale",
@@ -209,7 +209,7 @@
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -281,7 +281,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -369,7 +369,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -1217,7 +1217,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
@@ -1315,7 +1315,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1655,52 +1655,11 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
   }
- },
- {
-  "area": "studland",
-  "cat": "shows",
-  "dates": [
-   "2026-12-08"
-  ],
-  "desc": "A traditional evening carol service in Studland's old village church, followed by refreshments.",
-  "id": "studland-carols",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "6:30pm",
-  "title": "Carol Service at St Nicholas' Church",
-  "url": "https://www.swanage.events/carol-service-at-st-nicholas-church-studland/",
-  "venue": "St Nicholas' Church, Studland",
-  "about": "St Nicholas' in Studland is a beautiful Norman church, and a carol service there feels very special. Expect familiar carols and readings, then refreshments afterwards.\n\nIt's small and welcoming, and children are very much part of it.",
-  "greatFor": [
-   "Families who like a traditional carol service",
-   "Grandparents"
-  ],
-  "goodToKnow": [
-   "Refreshments afterwards"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/carol-service-at-st-nicholas-church-studland/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   }
-  ],
-  "img": "studland"
  },
  {
   "area": "swanage",
@@ -1751,7 +1710,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
    "default": "onsale",
@@ -1871,7 +1830,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1948,7 +1907,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -2008,7 +1967,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2190,7 +2149,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2244,7 +2203,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2621,7 +2580,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2641,7 +2600,7 @@
    "2026-12-18": "The 5pm session is fully booked",
    "2026-12-19": "The 4pm session is fully booked",
    "2026-12-20": "Only sessions from 5:30pm were left",
-   "2026-12-22": "The 4:30pm and 5pm sessions are fully booked"
+   "2026-12-22": "Only sessions from 5:30pm were left"
   },
   "booking": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026"
  },
@@ -2683,7 +2642,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -2782,7 +2741,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -2976,7 +2935,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
    "note": "Eventbrite marks 19 and 20 Dec as high demand; Sun 13 Dec wasn't bookable when we checked. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
@@ -3086,7 +3045,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3159,18 +3118,18 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
    "default": "onsale",
    "soldOut": [
+    "2026-12-19",
     "2026-12-20",
     "2026-12-23"
    ],
-   "note": "Sold-out evenings can come back when tickets are returned: 12 and 19 Dec had only a returned child ticket or so left.",
+   "note": "Sold-out evenings can come back when tickets are returned: 12 Dec had only a returned ticket or so left.",
    "limited": [
-    "2026-12-12",
-    "2026-12-19"
+    "2026-12-12"
    ]
   },
   "booking": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
@@ -3274,7 +3233,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3657,7 +3616,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3756,7 +3715,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3864,7 +3823,7 @@
   "ages": "All ages, with parents",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3913,7 +3872,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3961,7 +3920,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4009,7 +3968,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4069,7 +4028,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4118,7 +4077,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4168,7 +4127,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4219,7 +4178,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4267,7 +4226,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4363,14 +4322,15 @@
   "ages": "1–5",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Careys Secret Garden",
-   "onSale": [
-    "2026-12-11"
-   ],
+   "onSale": [],
    "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
    "limited": [
+    "2026-12-11"
+   ],
+   "soldOut": [
     "2026-12-18"
    ]
   },
@@ -4452,7 +4412,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4581,5 +4541,79 @@
   "title": "Christmas carols at The Swanbrook",
   "url": "https://www.swanage.events/christmas-carols-at-the-swanbrook/",
   "venue": "The Swanbrook, Kings Road, Swanage"
+ },
+ {
+  "about": "Swanage URC's annual candlelit fayre fills the church with music through the evening. Swanage Primary School Choir sings, along with a young musicians' group, a ukulele band and handbell ringers, and there's carol singing round the keyboard that everyone can join in with.\n\nBetween songs you can browse the Christmas gift stalls, have a go on the tombola and pick up cake, mince pies and other festive refreshments. It's a friendly, local way to start the run-up to Christmas, and children often know someone in the choir.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-10"
+  ],
+  "desc": "An evening fayre at Swanage URC with community carols, local music groups including the primary school choir, gift stalls and mince pies.",
+  "goodToKnow": [
+   "Starts at 4:30pm, after school",
+   "Gift stalls and a tombola, so bring some cash",
+   "Cakes, mince pies and festive refreshments are on sale"
+  ],
+  "greatFor": [
+   "Families with children at Swanage Primary",
+   "A festive after-school outing",
+   "Grandparents"
+  ],
+  "id": "urc-festive-fayre",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-08",
+    "url": "https://www.swanage.events/festive-fayre-by-candlelight-at-swanage-urc/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "From 4:30pm",
+  "title": "Festive Fayre by Candlelight",
+  "url": "https://www.swanage.events/festive-fayre-by-candlelight-at-swanage-urc/",
+  "venue": "Swanage United Reformed Church"
+ },
+ {
+  "about": "The farm at Norden, just outside Corfe Castle, is holding a Christmas get-together for the day. Children can go and say hello to the farm animals while grown-ups have a look round the craft stalls for presents.\n\nThere's a Christmas raffle and food and drink on sale, so it's easy to make a relaxed couple of hours of it, and it pairs well with a wander round Corfe village to see the lights.",
+  "area": "corfe",
+  "cat": "festive",
+  "dates": [
+   "2026-12-13"
+  ],
+  "desc": "A free Christmas day at the farm at Norden, with farm animals to meet, craft stalls, a raffle and food and drink.",
+  "goodToKnow": [
+   "Free entry",
+   "Food and drink on sale",
+   "Mostly outdoors on a working farm, so wear wellies or sturdy boots"
+  ],
+  "greatFor": [
+   "Younger children who love animals",
+   "A free Sunday outing",
+   "Christmas present shopping"
+  ],
+  "id": "noel-at-norden",
+  "indoor": false,
+  "pick": false,
+  "price": "Free entry",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-08",
+    "url": "https://www.swanage.events/noel-at-norden/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "10am – 4pm",
+  "title": "Noel at Norden",
+  "url": "https://www.swanage.events/noel-at-norden/",
+  "venue": "The farm at Norden, near Corfe Castle"
  }
 ]
