@@ -4989,5 +4989,306 @@
   "title": "Greengage Community Garden Christmas Fayre",
   "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/",
   "venue": "Greengage Community Garden, Swanage"
+ },
+ {
+  "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
+  "ages": "8+ on the earlier walks",
+  "area": "swanage",
+  "cat": "heritage",
+  "dateInfo": {
+   "2027-02-04": "Family walk (8+) at 6pm; the 8pm walk is 16+",
+   "2027-02-07": "Family walk (8+) at 6pm; the 8pm walk is 16+",
+   "2027-03-12": "Family walk (8+) at 6pm; the 8pm walk is 16+",
+   "2027-03-13": "Family walk (8+) at 6pm; the 8pm walk is 16+",
+   "2027-04-15": "Family walk (8+) at 7pm; the 9pm walk is 16+",
+   "2027-04-18": "Family walk (8+) at 7pm; the 9pm walk is 16+"
+  },
+  "dates": [
+   "2027-02-04",
+   "2027-02-07",
+   "2027-03-12",
+   "2027-03-13",
+   "2027-04-15",
+   "2027-04-18"
+  ],
+  "desc": "A guided walk after dark through Swanage's streets and seafront, telling the town's ghost stories, folklore and darker history.",
+  "goodToKnow": [
+   "Book the earlier walk each evening if you're bringing children: the later one is 16+",
+   "About an hour and a half on foot, outdoors, so wrap up warm",
+   "Dogs are welcome"
+  ],
+  "greatFor": [
+   "Older children who love a spooky story",
+   "Half-term evenings",
+   "Learning some local history"
+  ],
+  "id": "swanage-ghost-walks",
+  "indoor": false,
+  "pick": false,
+  "price": "£21.50",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-10",
+    "url": "https://www.swanage.events/swanage-ghost-walks/"
+   },
+   {
+    "kind": "listing",
+    "name": "Love to Visit",
+    "seen": "2026-12-10",
+    "url": "https://www.lovetovisit.com/uk-attractions/extours/swanage-ghost-walk"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "high",
+  "time": "1 hour 30 minutes, after dark",
+  "title": "Swanage Ghost Walks",
+  "url": "https://www.swanage.events/swanage-ghost-walks/",
+  "venue": "Swanage town centre"
+ },
+ {
+  "about": "Wareham's carnival takes over the town for a weekend each July, the week before Swanage's. The highlight is the street procession, with floats and costumes following a different theme each year.\n\nAcross the weekend the Recreation Ground fills with live music, food stalls and entertainment, so it's an easy place to spend a summer afternoon with children, and to cheer on friends or neighbours who've entered the procession.",
+  "area": "wareham",
+  "cat": "markets",
+  "desc": "Wareham's summer carnival weekend, with a themed street procession, live music, food and entertainment on the Rec.",
+  "goodToKnow": [
+   "The 2027 theme hasn't been announced yet",
+   "The full programme and procession timings come out nearer the time",
+   "Entry forms for the procession and stalls are on the carnival's website"
+  ],
+  "greatFor": [
+   "Watching a procession",
+   "A summer weekend out",
+   "All ages"
+  ],
+  "id": "wareham-carnival-2027",
+  "img": "wareham",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-07-16",
+   "to": "2027-07-18"
+  },
+  "site": "https://warehamcarnival.co.uk/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-10",
+    "url": "https://www.swanage.events/wareham-carnival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Wareham Carnival",
+    "seen": "2026-12-10",
+    "url": "https://warehamcarnival.co.uk/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Wareham Carnival",
+  "url": "https://www.swanage.events/wareham-carnival/",
+  "venue": "Wareham Recreation Ground and town centre, Wareham"
+ },
+ {
+  "about": "Camp Bestival is a music festival built around families, held in the parkland around Lulworth Castle. Alongside the main stages there are dedicated areas for children with lots of free activities, from circus skills workshops and children's performances to archery, bushcraft, den-building and tree climbing.\n\nMost people camp for the long weekend, but day tickets are sold too. Past years have mixed headline bands with children's TV favourites, and there's plenty of street food on site.",
+  "area": "wareham",
+  "booking": "https://dorset.campbestival.net/weekend-tickets/",
+  "cat": "shows",
+  "desc": "A four-day family music festival in the grounds of Lulworth Castle, with big-name acts, children's shows and outdoor activities.",
+  "goodToKnow": [
+   "Weekend camping and day tickets are sold separately; day tickets don't include camping",
+   "Under-5s go free; older children need their own ticket",
+   "Instalment plans are offered on tickets",
+   "The 2027 line-up hasn't been announced yet"
+  ],
+  "greatFor": [
+   "A summer holiday treat",
+   "Families who like camping",
+   "Music-loving parents"
+  ],
+  "id": "camp-bestival-2027",
+  "img": "lulworth-castle",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-07-29",
+   "to": "2027-08-01"
+  },
+  "site": "https://dorset.campbestival.net/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-10",
+    "url": "https://www.swanage.events/camp-bestival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Camp Bestival",
+    "seen": "2026-12-10",
+    "url": "https://dorset.campbestival.net/"
+   },
+   {
+    "kind": "news",
+    "name": "Ticketmaster",
+    "seen": "2026-12-10",
+    "url": "https://discover.ticketmaster.co.uk/news/camp-bestival-2027-tickets-early-bird-weekend-passes-on-sale-79202/"
+   },
+   {
+    "kind": "listing",
+    "name": "Ents24",
+    "seen": "2026-12-10",
+    "url": "https://www.ents24.com/festival/camp-bestival-dorset-2027/7517565"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Camp Bestival Dorset",
+  "url": "https://www.swanage.events/camp-bestival/",
+  "venue": "Lulworth Castle, East Lulworth"
+ },
+ {
+  "about": "For eight days every summer Swanage Carnival fills the town with more than 100 events, nearly all free. The big ones are the carnival procession and the closing fireworks over the bay, and there's usually an air display too.\n\nIn between there's a showground at Sandpit Field with food stalls and children's fairground games, plus sand sculpture competitions, the wheelbarrow race, fun runs and a dog show. Everything raises money for local charities, and each year has its own fancy-dress theme.",
+  "area": "swanage",
+  "cat": "markets",
+  "desc": "Swanage's week-long summer carnival: over 100 free events, from the procession and fireworks to sandcastle contests and races.",
+  "goodToKnow": [
+   "Free to attend, with small entry fees for some competitions",
+   "The 2027 theme and programme haven't been announced yet",
+   "The carnival's app has the day's events and timings",
+   "Swanage gets very busy, so plan parking early"
+  ],
+  "greatFor": [
+   "The whole family",
+   "Summer holiday days and evenings",
+   "Fancy-dress fans"
+  ],
+  "id": "swanage-carnival-2027",
+  "img": "swanage-bay",
+  "indoor": false,
+  "pick": true,
+  "price": "Free to attend · small fees for some activities",
+  "range": {
+   "from": "2027-07-31",
+   "to": "2027-08-07"
+  },
+  "site": "https://www.swanagecarnival.com/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-10",
+    "url": "https://www.swanage.events/swanage-carnival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Carnival",
+    "seen": "2026-12-10",
+    "url": "https://www.swanagecarnival.com/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "See listing",
+  "title": "Swanage Carnival",
+  "url": "https://www.swanage.events/swanage-carnival/",
+  "venue": "Swanage seafront, town centre and Sandpit Field",
+  "promo": {
+   "headline": "Swanage Carnival 2027",
+   "stages": [
+    {
+     "from": "2026-12-26",
+     "kicker": "Save the date",
+     "text": "Swanage's biggest week of the year is booked in: eight days of summer fun with the carnival procession, fireworks over the bay and more than 100 events, nearly all free. It's put on by volunteers, and the money raised goes back to local charities and good causes.",
+     "links": [
+      {
+       "label": "Carnival website",
+       "url": "https://www.swanagecarnival.com/"
+      },
+      {
+       "label": "Donate",
+       "url": "https://swanagecarnival.com/donate/"
+      }
+     ]
+    },
+    {
+     "from": "2027-03-01",
+     "kicker": "Get involved",
+     "text": "Carnival week happens because local people make it happen. Enter a float or walking group in the procession, run a stall on the showground, or join the volunteers who put it all on. Local businesses can sponsor an event too.",
+     "links": [
+      {
+       "label": "Enter the procession",
+       "url": "https://swanagecarnival.com/entry-forms/"
+      },
+      {
+       "label": "Volunteer",
+       "url": "https://swanagecarnival.com/get-involved/volunteer/"
+      },
+      {
+       "label": "Run a stall",
+       "url": "https://swanagecarnival.com/get-involved/stalls/"
+      },
+      {
+       "label": "Sponsor",
+       "url": "https://swanagecarnival.com/get-involved/sponsorship/"
+      }
+     ]
+    },
+    {
+     "from": "2027-06-07",
+     "kicker": "Plan your carnival week",
+     "text": "Look out for the carnival programme and app, with every event day by day. Buying a programme helps pay for the week. Last year the procession was on the first Sunday afternoon, with fireworks over the bay on the opening Saturday, the middle Wednesday and the final Saturday.",
+     "links": [
+      {
+       "label": "Carnival website",
+       "url": "https://www.swanagecarnival.com/"
+      },
+      {
+       "label": "Enter the procession",
+       "url": "https://swanagecarnival.com/entry-forms/"
+      }
+     ]
+    },
+    {
+     "from": "2027-07-17",
+     "kicker": "Nearly here",
+     "text": "Dig out the fancy dress and pick up a programme. Swanage gets very busy during carnival week, so plan your parking early, and bring some change for the procession collection buckets: it all goes to the carnival and the local good causes it supports.",
+     "links": [
+      {
+       "label": "Carnival website",
+       "url": "https://www.swanagecarnival.com/"
+      },
+      {
+       "label": "Donate",
+       "url": "https://swanagecarnival.com/donate/"
+      }
+     ]
+    },
+    {
+     "from": "2027-07-31",
+     "kicker": "On now",
+     "text": "Grab a programme or open the carnival app for today's events, and bring some change for the collection buckets. The money raised pays for the carnival and the local good causes it supports.",
+     "links": [
+      {
+       "label": "Carnival website",
+       "url": "https://www.swanagecarnival.com/"
+      }
+     ]
+    }
+   ],
+   "highlights": [],
+   "facts": [
+    "8 days and more than 100 events, nearly all free",
+    "£40,000 raised last year for more than 20 local charities and good causes",
+    "Put on by around 130 volunteers",
+    "The last carnival on Sandpit Field as we know it, before the showground is rebuilt for 2028"
+   ]
+  }
  }
 ]

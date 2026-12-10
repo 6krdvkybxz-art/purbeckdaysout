@@ -126,6 +126,17 @@
   "id": "budapest-cafe-orchestra",
   "last": "2026-12-12"
  },
+ "camp-bestival-2027": {
+  "title": "Camp Bestival Dorset",
+  "venue": "Lulworth Castle, East Lulworth",
+  "area": "wareham",
+  "cat": "shows",
+  "img": "lulworth-castle",
+  "desc": "A four-day family music festival in the grounds of Lulworth Castle, with big-name acts, children's shows and outdoor activities.",
+  "tier": "unknown",
+  "id": "camp-bestival-2027",
+  "last": "2027-08-01"
+ },
  "careys-bird-ringing": {
   "title": "Early morning bird ringing at Careys",
   "venue": "Careys Secret Garden, near Wareham",
@@ -881,6 +892,27 @@
   "id": "studland-solstice-walk",
   "last": "2026-12-21"
  },
+ "swanage-carnival-2027": {
+  "title": "Swanage Carnival",
+  "venue": "Swanage seafront, town centre and Sandpit Field",
+  "area": "swanage",
+  "cat": "markets",
+  "img": "swanage-bay",
+  "desc": "Swanage's week-long summer carnival: over 100 free events, from the procession and fireworks to sandcastle contests and races.",
+  "tier": "free",
+  "id": "swanage-carnival-2027",
+  "last": "2027-08-07"
+ },
+ "swanage-ghost-walks": {
+  "title": "Swanage Ghost Walks",
+  "venue": "Swanage town centre",
+  "area": "swanage",
+  "cat": "heritage",
+  "desc": "A guided walk after dark through Swanage's streets and seafront, telling the town's ghost stories, folklore and darker history.",
+  "tier": "high",
+  "id": "swanage-ghost-walks",
+  "last": "2027-04-18"
+ },
  "swanage-school-hadestown": {
   "title": "Hadestown: Teen Edition",
   "venue": "The Mowlem, Swanage",
@@ -965,6 +997,17 @@
   "tier": "unknown",
   "id": "urc-festive-fayre",
   "last": "2026-12-10"
+ },
+ "wareham-carnival-2027": {
+  "title": "Wareham Carnival",
+  "venue": "Wareham Recreation Ground and town centre, Wareham",
+  "area": "wareham",
+  "cat": "markets",
+  "img": "wareham",
+  "desc": "Wareham's summer carnival weekend, with a themed street procession, live music, food and entertainment on the Rec.",
+  "tier": "unknown",
+  "id": "wareham-carnival-2027",
+  "last": "2027-07-18"
  },
  "wareham-crafty-nature": {
   "title": "Get Crafty with Nature",
