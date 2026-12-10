@@ -62,7 +62,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "limited",
@@ -135,7 +135,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale",
@@ -199,6 +199,12 @@
     "url": "https://www.swanage.events/santas-grotto-on-swanage-pier/",
     "kind": "listing",
     "seen": "2026-12-04"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/event/visit-father-christmas-on-swanage-pier/361474301/",
+    "kind": "listing",
+    "seen": "2026-12-10"
    }
   ],
   "dateInfo": {
@@ -209,7 +215,7 @@
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -281,7 +287,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -369,7 +375,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -383,54 +389,6 @@
    "2026-12-17": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=255&cdate=17/dec/26"
   },
   "booking": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains"
- },
- {
-  "id": "town-band",
-  "title": "Swanage Town Band Christmas Concert",
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-09"
-  ],
-  "time": "7:30pm",
-  "venue": "Emmanuel Baptist Church, Swanage",
-  "price": "Free",
-  "tier": "free",
-  "indoor": true,
-  "desc": "The Town Band's festive concert of Christmas favourites.",
-  "url": "https://www.swanage.events/swanage-town-band-christmas-concert-at-emmanuel-baptist-church/",
-  "src": "Swanage Events",
-  "about": "Swanage Town Band's Christmas concert, with all the festive favourites played by local musicians. It's free and relaxed, so it's a good first concert for children: they can hum along, and nobody minds a wriggle.\n\nThis year the concert moves to Emmanuel Baptist Church.",
-  "greatFor": [
-   "A free festive evening out",
-   "Children who like music",
-   "Grandparents"
-  ],
-  "goodToKnow": [
-   "Free entry",
-   "The band usually collects for a local charity on the night"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/swanage-town-band-christmas-concert-at-emmanuel-baptist-church/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Great British Life",
-    "url": "https://www.greatbritishlife.co.uk/magazines/dorset/26746621.swanage-town-band-bring-festive-cheer-free-events/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   }
-  ],
-  "img": "emmanuel-swanage"
  },
  {
   "id": "boxing-swim",
@@ -483,6 +441,12 @@
     "url": "https://www.swanage.events/boxing-day-swim/",
     "kind": "listing",
     "seen": "2026-12-04"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/event/boxing-day-swim/342059301/",
+    "kind": "listing",
+    "seen": "2026-12-10"
    }
   ],
   "img": "swanage-bay"
@@ -1217,7 +1181,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
@@ -1227,7 +1191,7 @@
     "2026-12-11",
     "2026-12-12"
    ],
-   "note": "Only one place was left on 12 Dec and only a few on 11 Dec; the booking calendar had no slots left on 17 Dec.",
+   "note": "Only a few places were left on 11 and 12 Dec; the booking calendar had no slots left on 17 Dec.",
    "soldOut": [
     "2026-12-17"
    ]
@@ -1315,11 +1279,11 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
-   "note": "Every other date from 5 December has sold out."
+   "note": "Only a few time slots were left across 17 and 18 Dec; every earlier date has sold out."
   },
   "booking": "https://bluepooltearooms.co.uk/visit-santa/"
  },
@@ -1655,7 +1619,7 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
@@ -1710,7 +1674,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
    "default": "onsale",
@@ -1830,7 +1794,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1907,7 +1871,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1967,7 +1931,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2149,7 +2113,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2580,7 +2544,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2642,7 +2606,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -2741,7 +2705,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -2935,7 +2899,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
    "note": "Eventbrite marks 19 and 20 Dec as high demand; Sun 13 Dec wasn't bookable when we checked. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
@@ -3045,7 +3009,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3118,19 +3082,17 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Farmer Palmer's",
-   "url": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
+   "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
    "soldOut": [
+    "2026-12-12",
     "2026-12-19",
     "2026-12-20",
     "2026-12-23"
    ],
-   "note": "Sold-out evenings can come back when tickets are returned: 12 Dec had only a returned ticket or so left.",
-   "limited": [
-    "2026-12-12"
-   ]
+   "note": "Sold-out evenings can come back when tickets are returned."
   },
   "booking": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
   "dateLinks": {
@@ -3233,7 +3195,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3616,7 +3578,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3715,7 +3677,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3823,7 +3785,7 @@
   "ages": "All ages, with parents",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3872,7 +3834,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3920,7 +3882,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3968,7 +3930,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4028,7 +3990,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4077,7 +4039,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4127,7 +4089,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4178,7 +4140,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4226,7 +4188,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4322,7 +4284,7 @@
   "ages": "1–5",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "onSale": [],
@@ -4412,7 +4374,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4617,171 +4579,11 @@
   "venue": "The farm at Norden, near Corfe Castle"
  },
  {
-  "about": "Greengage is Swanage's community garden, and its Christmas fayre is a small, friendly morning in the plots. There are plants and Christmas decorations for sale, including handmade wooden reindeer, plus a Christmas raffle.\n\nTeas, coffees and cakes are served, so it's an easy stop with a pushchair or a pre-schooler, and a nice way to see what the garden project grows through the year.",
-  "area": "swanage",
-  "cat": "markets",
-  "dates": [
-   "2026-12-11"
-  ],
-  "desc": "The community garden's yearly festive fayre, with plants, Christmas decorations, a raffle and tea and cake.",
-  "goodToKnow": [
-   "Free entry",
-   "Bring cash for the raffle and stalls",
-   "Mostly outdoors in the garden, so dress for the weather"
-  ],
-  "greatFor": [
-   "Pre-school children",
-   "Small Christmas gifts",
-   "A short free outing"
-  ],
-  "id": "greengage-christmas-fayre",
-  "indoor": false,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "11am – 2pm",
-  "title": "Greengage Community Garden Christmas Fayre",
-  "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/",
-  "venue": "Greengage Community Garden, Swanage"
- },
- {
-  "about": "Santa's Wish is a gift drive run by local people. Residents and businesses have donated more than 2,000 new and pre-loved presents, and any Swanage family who could do with some extra help this Christmas can come along and choose gifts for children and grown-ups.\n\nThis year it has moved to Swanage Angling Centre, and there's free festive face painting for children and a free present-wrapping service while you're there.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A free Christmas gift giveaway for Swanage families who could use a little help this year, with face painting and gift wrapping.",
-  "goodToKnow": [
-   "Completely free, with no forms or proof of income needed",
-   "Free face painting and gift wrapping",
-   "Gifts left over go to local good causes"
-  ],
-  "greatFor": [
-   "Families on a tight budget this Christmas",
-   "Children who'd like their face painted"
-  ],
-  "id": "santas-wish-giveaway",
-  "indoor": true,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "2pm – 5pm",
-  "title": "Santa's Wish: the Great Swanage Giveaway",
-  "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/",
-  "venue": "Swanage Angling Centre"
- },
- {
-  "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
-  "area": "swanage",
-  "cat": "outdoors",
-  "dateLinks": {
-   "2026-12-23": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
-   "2026-12-30": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
-  },
-  "dates": [
-   "2026-12-23",
-   "2026-12-30"
-  ],
-  "desc": "Free drop-in painting, crafts and activities for children at Durlston's Learning Centre on the holiday Wednesdays.",
-  "goodToKnow": [
-   "No booking needed: just drop in between 11am and 3pm",
-   "Free, but donations (cash or card) are appreciated",
-   "Dress for mess",
-   "Durlston's car park is pay and display"
-  ],
-  "greatFor": [
-   "Rainy holiday days",
-   "Younger children",
-   "A free afternoon"
-  ],
-  "id": "durlston-wild-wednesdays",
-  "img": "durlston",
-  "indoor": true,
-  "pick": false,
-  "price": "Free · donations welcome",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-09",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100"
-   },
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-09",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "free",
-  "time": "11am – 3pm",
-  "title": "Wild Wednesdays at Durlston",
-  "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
-  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
- },
- {
-  "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
-  "area": "kimmeridge",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
-  "goodToKnow": [
-   "Starts at 6pm",
-   "A small church, so arrive in good time",
-   "Wrap up for the walk up from the car park"
-  ],
-  "greatFor": [
-   "Christmas Eve",
-   "Older children",
-   "Grandparents"
-  ],
-  "id": "kimmeridge-christmas-eve-carols",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "6pm",
-  "title": "Christmas Eve carol service in Kimmeridge",
-  "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/",
-  "venue": "St Nicholas' Church, Kimmeridge"
- },
- {
   "about": "The team from the Carey Ringing Station carefully handle wild birds, weigh them and fit each one with a ring before letting it go. At these two-hour demonstrations you watch close up, see the birds in the hand, and hear how the records feed into the British Trust for Ornithology's ringing scheme, from tracking migration to checking how populations are doing.\n\nAfterwards your ticket lets you wander the walled gardens at your own pace.",
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -4850,78 +4652,6 @@
   "venue": "Careys Secret Garden, near Wareham"
  },
  {
-  "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
-  "goodToKnow": [
-   "Starts at 3pm",
-   "Parking in the village is limited"
-  ],
-  "greatFor": [
-   "Younger children",
-   "Christmas Eve afternoon",
-   "Combining with a walk"
-  ],
-  "id": "worth-christingle",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-in-worth-matravers/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "3pm",
-  "title": "Christingle and crib service in Worth Matravers",
-  "url": "https://www.swanage.events/christmas-services-in-worth-matravers/",
-  "venue": "St Nicholas' Church, Worth Matravers"
- },
- {
-  "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
-  "goodToKnow": [
-   "Starts at 4pm",
-   "Popular on Christmas Eve, so arrive a little early"
-  ],
-  "greatFor": [
-   "Younger children",
-   "Christmas Eve afternoon"
-  ],
-  "id": "langton-christingle",
-  "img": "langton-church",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "4pm",
-  "title": "Christmas Eve Christingle at St George's, Langton",
-  "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/",
-  "venue": "St George's Church, Langton Matravers"
- },
- {
   "about": "On 9 July 1967 steam trains ran for the last time on British Rail's Southern Region. Sixty years on, Swanage Railway is retelling that story across a weekend: it starts with steam firmly in charge, diesels gradually appear, and by the end of the weekend the switch is complete.\n\nFor children it's a chance to see and hear both kinds of engine at work, and to find out why grandparents still talk about the end of steam.",
   "area": "swanage",
   "cat": "trains",
@@ -4958,6 +4688,56 @@
   "title": "End of Southern Steam Weekend: 60 Years On",
   "url": "https://www.swanagerailway.co.uk/events/view/the-end-of-steam-weekend-60-years-on",
   "venue": "Swanage Railway (Swanage to Norden)"
+ },
+ {
+  "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
+  "area": "swanage",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2026-12-23": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
+   "2026-12-30": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
+  },
+  "dates": [
+   "2026-12-23",
+   "2026-12-30"
+  ],
+  "desc": "Free drop-in painting, crafts and activities for children at Durlston's Learning Centre on the holiday Wednesdays.",
+  "goodToKnow": [
+   "No booking needed: just drop in between 11am and 3pm",
+   "Free, but donations (cash or card) are appreciated",
+   "Dress for mess",
+   "Durlston's car park is pay and display"
+  ],
+  "greatFor": [
+   "Rainy holiday days",
+   "Younger children",
+   "A free afternoon"
+  ],
+  "id": "durlston-wild-wednesdays",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "Free · donations welcome",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-09",
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-09",
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "free",
+  "time": "11am – 3pm",
+  "title": "Wild Wednesdays at Durlston",
+  "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "St Edward's is Corfe Castle's village church. On Christmas Eve afternoon it holds a Christingle service, and children are welcome to come dressed as a character from the nativity, whether that's a shepherd, an angel or a sheep.",
@@ -5027,5 +4807,187 @@
   "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
   "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
   "venue": "St Edward's Church, Corfe Castle"
+ },
+ {
+  "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
+  "area": "kimmeridge",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
+  "goodToKnow": [
+   "Starts at 6pm",
+   "A small church, so arrive in good time",
+   "Wrap up for the walk up from the car park"
+  ],
+  "greatFor": [
+   "Christmas Eve",
+   "Older children",
+   "Grandparents"
+  ],
+  "id": "kimmeridge-christmas-eve-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "6pm",
+  "title": "Christmas Eve carol service in Kimmeridge",
+  "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/",
+  "venue": "St Nicholas' Church, Kimmeridge"
+ },
+ {
+  "about": "Santa's Wish is a gift drive run by local people. Residents and businesses have donated more than 2,000 new and pre-loved presents, and any Swanage family who could do with some extra help this Christmas can come along and choose gifts for children and grown-ups.\n\nThis year it has moved to Swanage Angling Centre, and there's free festive face painting for children and a free present-wrapping service while you're there.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-12"
+  ],
+  "desc": "A free Christmas gift giveaway for Swanage families who could use a little help this year, with face painting and gift wrapping.",
+  "goodToKnow": [
+   "Completely free, with no forms or proof of income needed",
+   "Free face painting and gift wrapping",
+   "Gifts left over go to local good causes"
+  ],
+  "greatFor": [
+   "Families on a tight budget this Christmas",
+   "Children who'd like their face painted"
+  ],
+  "id": "santas-wish-giveaway",
+  "indoor": true,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "2pm – 5pm",
+  "title": "Santa's Wish: the Great Swanage Giveaway",
+  "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/",
+  "venue": "Swanage Angling Centre"
+ },
+ {
+  "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
+  "goodToKnow": [
+   "Starts at 4pm",
+   "Popular on Christmas Eve, so arrive a little early"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Christmas Eve afternoon"
+  ],
+  "id": "langton-christingle",
+  "img": "langton-church",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "4pm",
+  "title": "Christmas Eve Christingle at St George's, Langton",
+  "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/",
+  "venue": "St George's Church, Langton Matravers"
+ },
+ {
+  "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
+  "goodToKnow": [
+   "Starts at 3pm",
+   "Parking in the village is limited"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Christmas Eve afternoon",
+   "Combining with a walk"
+  ],
+  "id": "worth-christingle",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/christmas-services-in-worth-matravers/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "3pm",
+  "title": "Christingle and crib service in Worth Matravers",
+  "url": "https://www.swanage.events/christmas-services-in-worth-matravers/",
+  "venue": "St Nicholas' Church, Worth Matravers"
+ },
+ {
+  "about": "Greengage is Swanage's community garden, and its Christmas fayre is a small, friendly morning in the plots. There are plants and Christmas decorations for sale, including handmade wooden reindeer, plus a Christmas raffle.\n\nTeas, coffees and cakes are served, so it's an easy stop with a pushchair or a pre-schooler, and a nice way to see what the garden project grows through the year.",
+  "area": "swanage",
+  "cat": "markets",
+  "dates": [
+   "2026-12-11"
+  ],
+  "desc": "The community garden's yearly festive fayre, with plants, Christmas decorations, a raffle and tea and cake.",
+  "goodToKnow": [
+   "Free entry",
+   "Bring cash for the raffle and stalls",
+   "Mostly outdoors in the garden, so dress for the weather"
+  ],
+  "greatFor": [
+   "Pre-school children",
+   "Small Christmas gifts",
+   "A short free outing"
+  ],
+  "id": "greengage-christmas-fayre",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-09",
+    "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "11am – 2pm",
+  "title": "Greengage Community Garden Christmas Fayre",
+  "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/",
+  "venue": "Greengage Community Garden, Swanage"
  }
 ]
