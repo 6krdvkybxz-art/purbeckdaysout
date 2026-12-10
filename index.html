@@ -751,9 +751,14 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       const fresh = dated.filter(r => r.occ[0] === d);
       if (!fresh.length && also.every(r => r.ev.weekly)) continue; // a day with only a weekly regular (parkrun) gets no heading of its own
       const sec = h("section", { class: "day" }, h("h2", { class: "day-head" }, dayHead(d)));
-      if (also.length) sec.append(h("p", { class: "also-on" }, "Also on this day: ",
-        ...also.flatMap((r, i) => [i ? " · " : "", h("a", { href: "#ev-" + r.ev.id, "data-jump": r.ev.id }, r.ev.title)])));
-      for (const { ev, occ } of fresh) { try { sec.append(card(ev, occ)); } catch (e) { /* skip one bad listing rather than lose the page */ } }
+      if (fresh.length) {
+        if (also.length) sec.append(h("p", { class: "also-on" }, "Also on this day: ",
+          ...also.flatMap((r, i) => [i ? " · " : "", h("a", { href: "#ev-" + r.ev.id, "data-jump": r.ev.id }, r.ev.title)])));
+        for (const { ev, occ } of fresh) { try { sec.append(card(ev, occ)); } catch (e) { /* skip one bad listing rather than lose the page */ } }
+      } else {
+        // Nothing starts this day, so the events carrying on into it get their cards here too, dated from this day
+        for (const { ev, occ } of also) { try { sec.append(card(ev, occ.filter(x => x >= d), d)); } catch (e) { /* skip one bad listing */ } }
+      }
       sec.dataset.n = Math.max(1, Math.min(sec.querySelectorAll(".card").length, 3));
       list.append(sec);
     }
@@ -959,7 +964,9 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     return out;
   }
 
-  function card(ev, occ) {
+  // again: the date of a repeat card for an event already shown under an earlier day (keeps element ids unique)
+  function card(ev, occ, again) {
+    const uid = ev.id + (again ? "-" + again : "");
     // Postmark: the next date, with how many more after it
     const dd = s => parse(s).getDate(), mo = s => MON[parse(s).getMonth()];
     let pmTop, pmDate, pmMore = null;
@@ -1005,9 +1012,9 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     // Photo credit sits behind a small "i" on the thumbnail: hover on desktop, tap on phones
     let pic = h("div", { class: "stamp-wrap" }, thumb);
     if (photo) {
-      const tip = h("span", { class: "credit-tip", role: "tooltip", id: "cr-" + ev.id }, (photo.generic ? "Illustrative photo, not taken at this event: " : "Photo: ") + photo.credit + " · ",
+      const tip = h("span", { class: "credit-tip", role: "tooltip", id: "cr-" + uid }, (photo.generic ? "Illustrative photo, not taken at this event: " : "Photo: ") + photo.credit + " · ",
         /^https:\/\//.test(photo.page) ? h("a", { href: photo.page, target: "_blank", rel: "noopener" }, photo.license) : photo.license);
-      const btn = h("button", { class: "credit-i", type: "button", "aria-label": "Photo credit", "aria-describedby": "cr-" + ev.id, "aria-expanded": "false" }, "i");
+      const btn = h("button", { class: "credit-i", type: "button", "aria-label": "Photo credit", "aria-describedby": "cr-" + uid, "aria-expanded": "false" }, "i");
       pic = h("div", { class: "thumb-wrap stamp-wrap" }, thumb, btn, tip);
       btn.addEventListener("click", e => {
         e.stopPropagation();
@@ -1019,7 +1026,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 
     const det = h("details", {}, ...more.childNodes);
 
-    return h("article", { class: ev.route ? "card feature" : "card", id: "ev-" + ev.id, "data-id": ev.id, "data-cat": ev.cat },
+    return h("article", { class: ev.route ? "card feature" : "card", id: "ev-" + uid, "data-id": ev.id, "data-cat": ev.cat },
       h("div", { class: "body" },
         h("h3", {}, dateBox, ev.title, occ.every(d => statusOf(ev, d) === "soldout") ? h("span", { class: "out-dot" }, "Sold out") : (ev.pick ? h("span", { class: "pick-dot" }, "Our pick") : null), ev.tbc ? h("span", { class: "tbc-dot" }, "To be confirmed") : null),
         line1,
@@ -1678,5 +1685,4 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   })();
 })();
 </script>
-
 </body></html>
