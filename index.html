@@ -1123,7 +1123,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   // ---------- Analytics ----------
   // Fill these in once the site is hosted on its own domain:
   //   cfToken: the Cloudflare Web Analytics site token (counts visitors and page views)
-  //   clickEndpoint: e.g. "/api/click" (a small Cloudflare Pages Function that counts click-throughs)
+  //   clickEndpoint: the path of a small Cloudflare Pages Function that counts click-throughs, if one is ever added
   const ANALYTICS = { cfToken: "a598280fa8df4b838488ebe8705df407", clickEndpoint: "" };
   function track(name, data) {
     try {
@@ -1790,5 +1790,4 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   })();
 })();
 </script>
-
 </body></html>
