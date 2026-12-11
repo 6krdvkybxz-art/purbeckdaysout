@@ -657,6 +657,16 @@
   "id": "purbeck-cider-wassail",
   "last": "2027-01-16"
  },
+ "purbeck-valley-folk-festival-2027": {
+  "title": "Purbeck Valley Folk Festival",
+  "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle",
+  "area": "corfe",
+  "cat": "shows",
+  "desc": "A four-day folk and roots music festival on a farm in the Purbeck valley, with camping, ceilidhs and plenty for children to do.",
+  "tier": "unknown",
+  "id": "purbeck-valley-folk-festival-2027",
+  "last": "2027-08-22"
+ },
  "putlake-christmas-music": {
   "title": "Christmas Music Evening at Putlake",
   "venue": "Salt Pig the Farm, Putlake, Langton Matravers",
@@ -902,6 +912,16 @@
   "tier": "free",
   "id": "swanage-carnival-2027",
   "last": "2027-08-07"
+ },
+ "swanage-fish-festival-2027": {
+  "title": "Swanage Fish & Food Festival",
+  "venue": "Sandpit Field, De Moulham Road, Swanage",
+  "area": "swanage",
+  "cat": "markets",
+  "desc": "A free weekend of local seafood, food stalls, cookery demos and live music above Swanage Bay, with a fishy-themed corner for children.",
+  "tier": "free",
+  "id": "swanage-fish-festival-2027",
+  "last": "2027-06-06"
  },
  "swanage-ghost-walks": {
   "title": "Swanage Ghost Walks",

@@ -5217,5 +5217,120 @@
     "The last carnival on Sandpit Field as we know it, before the showground is rebuilt for 2028"
    ]
   }
+ },
+ {
+  "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast.",
+  "area": "swanage",
+  "cat": "markets",
+  "dateInfo": {
+   "2027-06-05": "11am – 7pm",
+   "2027-06-06": "11am – 4pm"
+  },
+  "desc": "A free weekend of local seafood, food stalls, cookery demos and live music above Swanage Bay, with a fishy-themed corner for children.",
+  "goodToKnow": [
+   "Free entry; food and drink are paid for at the stalls",
+   "Children are encouraged to come in fancy dress",
+   "It's outdoors on a grassy field above the bay, so dress for the weather",
+   "Swanage gets busy in June, so allow time to park"
+  ],
+  "greatFor": [
+   "Families who love food",
+   "Younger children",
+   "A sunny weekend afternoon"
+  ],
+  "id": "swanage-fish-festival-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Free to attend",
+  "range": {
+   "from": "2027-06-05",
+   "to": "2027-06-06"
+  },
+  "site": "https://swanfishfest.com/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-11",
+    "url": "https://www.swanage.events/swanage-fish-festival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Fish Festival",
+    "seen": "2026-12-11",
+    "url": "https://swanfishfest.com/"
+   },
+   {
+    "kind": "news",
+    "name": "Swanage News",
+    "seen": "2026-12-11",
+    "url": "https://www.swanage.news/perfect-weather-hooks-record-crowd-for-swanage-festival/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "From 11am",
+  "title": "Swanage Fish & Food Festival",
+  "url": "https://www.swanage.events/swanage-fish-festival/",
+  "venue": "Sandpit Field, De Moulham Road, Swanage"
+ },
+ {
+  "about": "This late-summer festival takes over a farm in the valley between Corfe Castle and Swanage, with music on five stages from Thursday evening to Sunday. Alongside national and international folk and roots acts there's Purbeck Rising for new local talent, and two ceilidhs where everyone joins in.\n\nChildren have their own activities and craft workshops, from candle-making and origami to tutu-making, and families can try instruments at the have-a-go sessions or the busk station. The festival's beard competition even has categories for girls and kids.",
+  "area": "corfe",
+  "booking": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
+  "cat": "shows",
+  "desc": "A four-day folk and roots music festival on a farm in the Purbeck valley, with camping, ceilidhs and plenty for children to do.",
+  "goodToKnow": [
+   "Most people camp for the weekend; campervan passes and electric hook-ups are bought as extras",
+   "BH19 and BH20 residents get money off full weekend tickets, with ID and proof of address",
+   "Carer tickets, access passes and accessible camping can be requested through the festival's access form",
+   "The 2027 line-up hasn't been announced yet"
+  ],
+  "greatFor": [
+   "Families who like camping",
+   "Music-loving parents",
+   "Children who enjoy crafts and dancing"
+  ],
+  "id": "purbeck-valley-folk-festival-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-08-19",
+   "to": "2027-08-22"
+  },
+  "site": "https://www.purbeckvalleyfolkfestival.co.uk/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-11",
+    "url": "https://www.swanage.events/purbeck-valley-folk-festival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Purbeck Valley Folk Festival",
+    "seen": "2026-12-11",
+    "url": "https://www.purbeckvalleyfolkfestival.co.uk/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Purbeck Valley Folk Festival",
+    "seen": "2026-12-11",
+    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/"
+   },
+   {
+    "kind": "listing",
+    "name": "Frontstage Festivals",
+    "seen": "2026-12-11",
+    "url": "https://www.frontstagefestivals.com/festival/purbeck-valley-folk-festival-2027"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "From Thursday evening",
+  "title": "Purbeck Valley Folk Festival",
+  "url": "https://www.swanage.events/purbeck-valley-folk-festival/",
+  "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle"
  }
 ]
