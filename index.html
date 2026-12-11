@@ -169,6 +169,18 @@ main { padding-block: 18px 48px; }
   .day[data-n="2"] { grid-column: span 2; }
   .day:not([data-n="1"]):not([data-n="2"]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+/* Cards side by side share a height, with "More info" along the bottom of each. While a card is open,
+   the cards around it go back to their own height so the open one doesn't leave gaps beside it */
+@media (min-width: 1040px) {
+  .card { grid-template-rows: 1fr auto; }
+  .day { align-content: start; }
+  .day > .card { align-self: stretch; }
+  .day:has(details[open]) > .card { align-self: start; }
+  .list { align-items: stretch; }
+  .day[data-n="1"] { display: flex; flex-direction: column; }
+  .day[data-n="1"] > .card { flex: 1 0 auto; }
+  .list:has(> .day[data-n="1"] details[open]) > .day[data-n="1"] > .card { flex: 0 0 auto; }
+}
 .card { --c: var(--c-festive); --postw: 104px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--postw); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); min-width: 0; overflow-wrap: anywhere; }
 .card[data-cat="trains"] { --c: var(--c-trains); }
 .card[data-cat="outdoors"] { --c: var(--c-outdoors); }
@@ -1778,5 +1790,4 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   })();
 })();
 </script>
-
 </body></html>
