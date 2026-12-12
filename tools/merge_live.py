@@ -41,6 +41,9 @@ for d in docs:
             for k in ("availability", "dateInfo", "booking", "dateLinks"):
                 if k in old:
                     ev[k] = old[k]
+        for k in ("ageBands", "newsletter"):  # owner settings a corrected listing doesn't carry
+            if k in old and k not in ev:
+                ev[k] = old[k]
         events[idx[rep]] = ev
         idx[ev["id"]] = idx[rep]
         replaced.append(ev["title"])
