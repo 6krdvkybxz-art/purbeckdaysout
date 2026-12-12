@@ -77,7 +77,11 @@
   "dateInfo": {
    "2026-12-12": "Christmas donkeys 11am – 4pm · magic shows 10:30am – 4:30pm · Pier Christmas Choir"
   },
-  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings"
+  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "pier-fun-20",
@@ -153,7 +157,11 @@
    "default": "onsale",
    "note": "The 10:30am, 11am, 11:30am, 12pm and 3pm Father Christmas slots are fully booked; the other 7 had places."
   },
-  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings"
+  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "pier-grotto",
@@ -238,7 +246,11 @@
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
   },
-  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings"
+  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "yuletide",
@@ -333,7 +345,12 @@
    "2026-12-23": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=23/dec/26",
    "2026-12-24": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=24/dec/26"
   },
-  "booking": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express"
+  "booking": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "carol-trains",
@@ -405,7 +422,11 @@
    "2026-12-10": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=255&cdate=10/dec/26",
    "2026-12-17": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=255&cdate=17/dec/26"
   },
-  "booking": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains"
+  "booking": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "boxing-swim",
@@ -466,7 +487,12 @@
     "seen": "2026-12-10"
    }
   ],
-  "img": "swanage-bay"
+  "img": "swanage-bay",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "parkrun",
@@ -524,7 +550,11 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "durlston"
+  "img": "durlston",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Wessex Astronomical Society opens the observatory at Durlston for an evening under the winter sky. There's a short, beginner-friendly talk first, then a chance to look through the society's telescopes at whatever's up, from the Moon's craters to distant planets.\n\nDurlston is properly dark, and the volunteers love sharing what they know. Curious children usually come away full of questions.",
@@ -596,7 +626,11 @@
   "venue": "Durlston Learning Centre, Durlston Country Park",
   "dateInfo": {
    "2026-12-12": "7pm – 8:30pm with the Wessex Astronomical Society: Saturn and winter deep-sky objects"
-  }
+  },
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "corfe-xmas",
@@ -647,7 +681,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "corfe-castle"
+  "img": "corfe-castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "corfe-feast-quest",
@@ -695,7 +734,10 @@
     "seen": "2026-12-06"
    }
   ],
-  "img": "corfe-castle"
+  "img": "corfe-castle",
+  "ageBands": [
+   "5to11"
+  ]
  },
  {
   "id": "corfe-lights",
@@ -762,7 +804,12 @@
     "seen": "2026-12-08"
    }
   ],
-  "img": "corfe-castle"
+  "img": "corfe-castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "corfe-sunrise",
@@ -829,7 +876,11 @@
     "seen": "2026-12-08"
    }
   ],
-  "img": "corfe-castle"
+  "img": "corfe-castle",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "studland-quiz",
@@ -886,7 +937,11 @@
     "seen": "2026-12-06"
    }
   ],
-  "img": "studland"
+  "img": "studland",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "rex-matinees",
@@ -923,7 +978,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "rex-wareham"
+  "img": "rex-wareham",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "tyneham-xmas",
@@ -974,7 +1034,11 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "tyneham"
+  "img": "tyneham",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "etches-collection",
@@ -1014,7 +1078,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "etches"
+  "img": "etches",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "lulworth-xmas",
@@ -1088,7 +1157,11 @@
    "2026-12-22": "Father Christmas meet and greet · open until 5pm",
    "2026-12-23": "Father Christmas meet and greet · open until 5pm"
   },
-  "booking": "https://lulworth.seetickets.com/timeslot/lulworth-castle"
+  "booking": "https://lulworth.seetickets.com/timeslot/lulworth-castle",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "careys-lights",
@@ -1170,7 +1243,11 @@
    "note": "Places were left at every arrival time on both remaining evenings when we checked.",
    "soldOut": []
   },
-  "booking": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026"
+  "booking": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "blue-pool-grotto",
@@ -1259,7 +1336,11 @@
    "default": "limited",
    "note": "The Blue Pool's page says tickets are selling fast; every earlier date has sold out."
   },
-  "booking": "https://bluepooltearooms.co.uk/visit-santa/"
+  "booking": "https://bluepooltearooms.co.uk/visit-santa/",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "hxvh-xmas",
@@ -1302,7 +1383,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "harmans-cross"
+  "img": "harmans-cross",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "carol-service",
@@ -1349,7 +1435,12 @@
     "seen": "2026-12-04"
    }
   ],
-  "img": "st-marys-swanage"
+  "img": "st-marys-swanage",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1401,7 +1492,12 @@
   ],
   "img": "swanage-railway",
   "site": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
-  "booking": "https://www.swanagerailway.co.uk/book-travel-tickets"
+  "booking": "https://www.swanagerailway.co.uk/book-travel-tickets",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1443,7 +1539,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "langton-church"
+  "img": "langton-church",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1480,19 +1581,36 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "durlston"
+  "img": "durlston",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
+  "availability": {
+   "checked": "2026-12-12",
+   "from": "The Blue Pool (Beyonk booking site)",
+   "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
+   "onSale": [
+    "2027-01-08"
+   ],
+   "note": "Tickets are on sale; the booking site shows the opening night's 4:30pm entry as the first one available."
+  },
   "booking": "https://bluepooltearooms.co.uk/illuminations/",
   "cat": "outdoors",
+  "dateInfo": {
+   "2027-01-08": "Opening night: first entry at 4:30pm"
+  },
   "desc": "Follow lit-up trails through the woods around the Blue Pool after dark, then toast marshmallows by the fire pit at the tearoom. Bring torches and warm clothes.",
   "goodToKnow": [
    "Runs on selected nights only, so pick a night on the Blue Pool booking page",
    "Book online in advance: tickets on the night cost more, and parking is for ticket holders first",
    "Bring a torch and warm layers",
-   "Paths can be soft underfoot, so wellies help"
+   "One adult ticket is needed for every five children"
   ],
   "greatFor": [
    "Families with young children",
@@ -1503,7 +1621,7 @@
   "img": "blue-pool",
   "indoor": false,
   "pick": false,
-  "price": "See listing",
+  "price": "Adults £15.37, children (5–15) £9.01, under 5s free, booking fee included",
   "range": {
    "from": "2027-01-08",
    "to": "2027-02-21"
@@ -1529,36 +1647,29 @@
     "url": "https://bluepooltearooms.co.uk/illuminations/"
    },
    {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/listing/the-blue-pool-nature-reserve-and-tearooms/12728301/",
     "kind": "listing",
-    "seen": "2026-12-08"
+    "name": "Visit Dorset",
+    "seen": "2026-12-08",
+    "url": "https://www.visit-dorset.com/listing/the-blue-pool-nature-reserve-and-tearooms/12728301/"
    },
    {
-    "name": "The Blue Pool",
-    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
     "kind": "organiser",
-    "seen": "2026-12-12"
+    "name": "The Blue Pool",
+    "seen": "2026-12-12",
+    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9"
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
+  "tier": "high",
   "time": "Evenings, with 3 entry times each night",
   "title": "Blue Pool Illuminations",
   "url": "https://www.swanage.events/illuminate/",
   "venue": "The Blue Pool, Furzebrook, near Wareham",
-  "availability": {
-   "checked": "2026-12-12",
-   "from": "The Blue Pool (Beyonk booking site)",
-   "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
-   "onSale": [
-    "2027-01-08"
-   ],
-   "note": "Tickets are on sale; the booking site shows the opening night's 4:30pm entry as the first one available."
-  },
-  "dateInfo": {
-   "2027-01-08": "Opening night: first entry at 4:30pm"
-  }
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1615,7 +1726,11 @@
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
-  }
+  },
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1676,7 +1791,12 @@
   "dateLinks": {
    "2026-12-12": "https://themowlem.com/book/?instance=2831AMBKDQTSPTVGBVCBVDTLRHRCVTKTR"
   },
-  "booking": "https://themowlem.com/events/bcb-a-christmas-singalong/"
+  "booking": "https://themowlem.com/events/bcb-a-christmas-singalong/",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Model railway layouts are set up at stations along the Swanage Railway and in the Purbeck Mining Museum at Norden, while the real steam trains run alongside. You can hop between stations and see a different layout at each.\n\nIdeal for children who like trains at any scale.",
@@ -1720,7 +1840,12 @@
   "time": "See listing",
   "title": "Swanage Railway Model Railway Weekend",
   "url": "https://www.swanage.events/swanage-railway-model-railway-weekend/",
-  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations"
+  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1797,7 +1922,12 @@
    "2027-01-15": "https://themowlem.com/book/?instance=2836AVRPKLTRPNRDVBNMLSBTNGQNVHSKK",
    "2027-01-22": "https://themowlem.com/book/?instance=2839ABCLMTJGCVJBLDJPLMBLQVCQRVMNM"
   },
-  "booking": "https://themowlem.com/events/robinson-crusoe/"
+  "booking": "https://themowlem.com/events/robinson-crusoe/",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1873,7 +2003,12 @@
   "dateLinks": {
    "2026-12-24": "https://themowlem.com/book/?instance=2835ABNCLQBRDHMVVHPTKRTKBSVQCMJQV"
   },
-  "booking": "https://themowlem.com/events/scrooge/"
+  "booking": "https://themowlem.com/events/scrooge/",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -1933,7 +2068,10 @@
     "2027-02-27"
    ],
    "note": "All four performances, including the Saturday 2pm matinée, had tickets on sale."
-  }
+  },
+  "ageBands": [
+   "12plus"
+  ]
  },
  {
   "area": "corfe",
@@ -1970,7 +2108,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "corfe-castle"
+  "img": "corfe-castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "An exhibition in Durlston's Fine Foundation Gallery about the insects that live in the country park, from butterflies to beetles, shown alongside a historic specimen collection. Curious children will enjoy getting a close look.\n\nIt's indoors, so it's a good rainy-day stop on a walk around Durlston.",
@@ -2024,7 +2167,12 @@
   "time": "10am – 4pm",
   "title": "Incredible Insects of Durlston",
   "url": "https://www.swanage.events/incredible-insects-of-durlston-exhibition-at-durlston-country-park/",
-  "venue": "Fine Foundation Gallery, Durlston Country Park"
+  "venue": "Fine Foundation Gallery, Durlston Country Park",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -2060,7 +2208,11 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "durlston"
+  "img": "durlston",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "ages": "Ages 2–6",
@@ -2115,7 +2267,11 @@
   "dateInfo": {
    "2027-01-09": "1pm – 1:55pm and 3pm – 3:55pm"
   },
-  "booking": "https://themowlem.com/events/twinkle-twinkle/"
+  "booking": "https://themowlem.com/events/twinkle-twinkle/",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "A lively family show mixing messy science experiments with magic tricks, where the audience gets involved. Expect bangs, fizzes and a fair bit of mess.\n\nGood for primary-age children who like to know how things work.",
@@ -2167,7 +2323,10 @@
   "booking": "https://themowlem.com/events/top-secret-the-magic-of-science/",
   "dateLinks": {
    "2027-04-03": "https://themowlem.com/book/?instance=27601AQVLTVTCJRHPTLCPRBPBJCDTNLPC"
-  }
+  },
+  "ageBands": [
+   "5to11"
+  ]
  },
  {
   "area": "villages",
@@ -2203,7 +2362,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "harmans-cross"
+  "img": "harmans-cross",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -2246,7 +2410,12 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "swanage-bay"
+  "img": "swanage-bay",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "swanage",
@@ -2294,7 +2463,11 @@
     "seen": "2026-12-06"
    }
   ],
-  "img": "durlston"
+  "img": "durlston",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "studland",
@@ -2348,7 +2521,11 @@
    "from": "National Trust",
    "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/efca81fc-77f6-4f58-b84d-32e4a609a155",
    "note": "The breakfast with indoor seating has sold out. Check the National Trust listing for any remaining places."
-  }
+  },
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "corfe",
@@ -2389,6 +2566,11 @@
     "kind": "listing",
     "seen": "2026-12-08"
    }
+  ],
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
   ]
  },
  {
@@ -2432,7 +2614,11 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "studland"
+  "img": "studland",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "area": "swanage",
@@ -2479,6 +2665,11 @@
     "kind": "listing",
     "seen": "2026-12-04"
    }
+  ],
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
   ]
  },
  {
@@ -2558,7 +2749,11 @@
    "2026-12-20": "Only sessions from 5:30pm were left",
    "2026-12-22": "Only sessions from 5:30pm were left"
   },
-  "booking": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026"
+  "booking": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "careys-stargazing-feb",
@@ -2603,7 +2798,11 @@
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
   },
-  "booking": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027"
+  "booking": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "belvedere-singers",
@@ -2651,7 +2850,11 @@
     "seen": "2026-12-11"
    }
   ],
-  "img": "st-marys-swanage"
+  "img": "st-marys-swanage",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "peppa-festive",
@@ -2711,7 +2914,10 @@
   "booking": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
   "dateLinks": {
    "2026-12-19": "https://themowlem.com/book/?instance=19402ARTDGVRDMVTMJJRBSCSHVCVTKCJB"
-  }
+  },
+  "ageBands": [
+   "under5"
+  ]
  },
  {
   "id": "st-marys-nine-lessons",
@@ -2746,7 +2952,11 @@
     "seen": "2026-12-03"
    }
   ],
-  "img": "st-marys-swanage"
+  "img": "st-marys-swanage",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "st-marys-crib-service",
@@ -2788,7 +2998,11 @@
     "seen": "2026-12-04"
    }
   ],
-  "img": "st-marys-swanage"
+  "img": "st-marys-swanage",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "herston-nativity",
@@ -2830,7 +3044,11 @@
     "seen": "2026-12-04"
    }
   ],
-  "img": "herston-church"
+  "img": "herston-church",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "longthorns-light-trail",
@@ -2909,7 +3127,11 @@
    ],
    "limited": []
   },
-  "booking": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103"
+  "booking": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "The Budapest Café Orchestra play fast, foot-tapping gypsy and folk music in the cosy setting of Corfe Castle village hall. Under-18s get cheaper tickets, so it's a good introduction to live music for older children.",
@@ -2950,7 +3172,11 @@
   "time": "7:30pm",
   "title": "The Budapest Café Orchestra",
   "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "venue": "Corfe Castle village hall"
+  "venue": "Corfe Castle village hall",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "area": "wareham",
@@ -3024,7 +3250,11 @@
    "2026-12-22": "Farm open 9:30am – 3pm",
    "2026-12-23": "Farm open 9:30am – 3pm"
   },
-  "booking": "https://bookings.farmerpalmers.co.uk/"
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "area": "wareham",
@@ -3101,7 +3331,11 @@
    "2026-12-21": "https://www.farmerpalmers.co.uk/product/twilight-christmas-event-mon-21st-december-2026/",
    "2026-12-22": "https://www.farmerpalmers.co.uk/product/twilight-christmas-event-tue-22nd-december-2026/",
    "2026-12-23": "https://www.farmerpalmers.co.uk/product/twilight-christmas-event-wed-23-december-2026/"
-  }
+  },
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "id": "durlston-elf-trail",
@@ -3146,6 +3380,9 @@
     "kind": "organiser",
     "seen": "2026-12-05"
    }
+  ],
+  "ageBands": [
+   "5to11"
   ]
  },
  {
@@ -3199,7 +3436,12 @@
   "dateLinks": {
    "2027-01-22": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "2027-02-19": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-19th-february-2027"
-  }
+  },
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "The evening starts with live music in the barn and a traditional play by the local Mummers. Then everyone heads out in a torch-lit procession to the orchards, where the trees are blessed for a good harvest and pots and pans are banged to scare off evil spirits.\n\nAfterwards it's back to the barn for more music. Older children usually love the procession and the noise-making, and it's a good way to see an old Dorset tradition up close.",
@@ -3245,7 +3487,11 @@
   "time": "5pm – 11pm",
   "title": "Wassail at the Dorset Cider Farm",
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
-  "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle"
+  "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "id": "santas-sleigh",
@@ -3494,6 +3740,10 @@
      "Aigburth Road"
     ]
    }
+  ],
+  "ageBands": [
+   "under5",
+   "5to11"
   ]
  },
  {
@@ -3530,7 +3780,11 @@
   "time": "3pm – 5pm",
   "title": "Children's Christmas Disco at the Legion",
   "url": "https://www.swanage.events/christmas-at-swanage-rbl/",
-  "venue": "Royal British Legion, Swanage"
+  "venue": "Royal British Legion, Swanage",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "A string trio fills St Mary's with Christmas music by candlelight: carols alongside songs such as Last Christmas, Fairytale of New York and All I Want for Christmas Is You, plus film and stage favourites including Walking in the Air, Home Alone, Love Actually and The Nutcracker.\n\nEach performance lasts about an hour, which suits older children who would enjoy a proper concert without a late night, especially at the earlier 7pm start.",
@@ -3586,7 +3840,11 @@
   "title": "A Classical Christmas Candlelit Experience",
   "url": "https://www.swanage.events/a-classical-christmas-candlelight-experience-at-st-marys-church/",
   "venue": "St Mary's Church, Church Hill, Swanage",
-  "booking": "https://www.fatsoma.com/e/yam912u5/a-classical-christmas-candlelit-experience-in-swanage-thursday-17th-december"
+  "booking": "https://www.fatsoma.com/e/yam912u5/a-classical-christmas-candlelit-experience-in-swanage-thursday-17th-december",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Swanage Musical Theatre Company's spring show is Our House, set to the songs of Madness. On his 16th birthday, Camden lad Joe makes a split-second decision, and the story follows two versions of him, Good Joe and Bad Joe, down very different paths.\n\nIt's funny and fast-moving, with songs like Baggy Trousers, It Must Be Love and House of Fun that grown-ups will know, and the Saturday matinée makes it an easy outing with older children.",
@@ -3645,7 +3903,11 @@
   "dateLinks": {
    "2027-03-18": "https://themowlem.com/book/?instance=20401AHPLRCCNVVRTBBQTNVLNPCCJVRGB",
    "2027-03-19": "https://themowlem.com/book/?instance=20402ATNKRQDLPNDHHBTRTGVTLPQKLLJP"
-  }
+  },
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "The Hub is a new children's space and soft-play café at Tilly Mead in the centre of Swanage, set up by a local teacher. It will run stay-and-play and baby and toddler sessions, craft and cookery workshops, and tuition for older children.\n\nOn opening day there are free activities for children, refreshments, and goody bags to take home. It's a good chance to have a look round and see what's on offer for little ones in town.",
@@ -3683,7 +3945,10 @@
   "time": "10am – 2pm",
   "title": "The Hub grand opening",
   "url": "https://www.swanage.events/the-hub-grand-opening/",
-  "venue": "The Hub, Tilly Mead (off Commercial Road), Swanage"
+  "venue": "The Hub, Tilly Mead (off Commercial Road), Swanage",
+  "ageBands": [
+   "under5"
+  ]
  },
  {
   "id": "arne-solstice-sunrise",
@@ -3737,6 +4002,10 @@
     "kind": "listing",
     "seen": "2026-12-07"
    }
+  ],
+  "ageBands": [
+   "5to11",
+   "12plus"
   ]
  },
  {
@@ -3788,7 +4057,12 @@
   "time": "10am – 2pm",
   "title": "Family Scrub Bashing at Studland",
   "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
-  "venue": "Discovery Centre, Knoll Beach, Studland (BH19 3AH)"
+  "venue": "Discovery Centre, Knoll Beach, Studland (BH19 3AH)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Meet just before sunrise on South Beach, wrap up warm and watch the sun appear over the sea together. Anyone feeling brave can go for a winter dip; everyone else can stay cosy on the sand.\n\nAfterwards, warm up with a hot chocolate, a bacon sandwich or cake from Joe's Cafe. No swimming required.",
@@ -3836,7 +4110,12 @@
   "time": "8am – about 9am (sunrise 8:18am)",
   "title": "Winter Solstice Sunrise on South Beach",
   "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunrise-tickets-2000017041811",
-  "venue": "Joe's Cafe, South Beach, Studland (BH19 3AU)"
+  "venue": "Joe's Cafe, South Beach, Studland (BH19 3AU)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "A calm end to the shortest day: meet at Bramble Bush Bay and watch the sun set over Poole Harbour and Brownsea Island. Bring a flask and a treat, let the children run about on the beach, and take a dip if you fancy it.\n\nNo swimming required. Look out for the Planet Purbeck team in green hi-vis.",
@@ -3884,7 +4163,12 @@
   "time": "3:30pm – about 4:45pm (sunset 3:53pm)",
   "title": "Winter Solstice Sunset at Bramble Bush Bay",
   "url": "https://www.eventbrite.co.uk/e/winter-solstice-sunset-tickets-2000017343714",
-  "venue": "Bramble Bush Bay, Ferry Road, Studland (BH19 3BA)"
+  "venue": "Bramble Bush Bay, Ferry Road, Studland (BH19 3BA)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Join the ranger team at Weston Campsite to plant 1,000 trees and shrubs of 17 different species as part of a three-year project turning open fields into wood pasture and green corridors for wildlife.\n\nThe rangers show you how to plant, and you can drop in and out through the day. Expect mud.",
@@ -3944,7 +4228,12 @@
   "time": "9:30am – 3pm (drop in and out)",
   "title": "The Big Family Tree Plant",
   "url": "https://www.eventbrite.co.uk/e/the-big-family-tree-plant-saturday-23rd-january-2027-tickets-2005685317777",
-  "venue": "Weston Campsite, near Worth Matravers (park at Weston Barns)"
+  "venue": "Weston Campsite, near Worth Matravers (park at Weston Barns)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Get creative with arts, crafts and games while learning about Purbeck's wildlife. The hub is beside the Purbeck Sports Centre entrance.",
@@ -3993,7 +4282,10 @@
   "time": "5pm – 6:30pm",
   "title": "Get Crafty with Nature",
   "url": "https://www.eventbrite.co.uk/e/get-crafty-with-nature-tickets-2005708877244",
-  "venue": "PYCF Wareham Youth Centre & Family Hub, Worgret Road, Wareham (BH20 4PH)"
+  "venue": "PYCF Wareham Youth Centre & Family Hub, Worgret Road, Wareham (BH20 4PH)",
+  "ageBands": [
+   "5to11"
+  ]
  },
  {
   "about": "Take on single-person challenges like gladiator rings and balance beams, plus team features like the seesaw and double trapeze jump, on Brenscombe Outdoor Centre's ropes course in Burnbake Woods. It's 'challenge by choice', so everyone goes at their own level.",
@@ -4043,7 +4335,11 @@
   "time": "9:30am – 12:30pm",
   "title": "Wild Ropes: Are You Up for the Challenge?",
   "url": "https://www.eventbrite.co.uk/e/wild-ropes-are-you-up-for-the-challenge-tickets-2005719918268",
-  "venue": "Brenscombe Ropes Course, Burnbake Woods, near Corfe Castle (BH20 5JH)"
+  "venue": "Brenscombe Ropes Course, Burnbake Woods, near Corfe Castle (BH20 5JH)",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Children go on a sensory quest through the woods, searching micro-habitats for fairies, pixies and their wildlife friends and gathering natural treasures along the way.\n\nBack at the Discovery Centre they make a wooden fairy, pixie or woodland creature to take home, with a little house made from nature, and finish with a themed snack.",
@@ -4094,7 +4390,11 @@
   "time": "10am – 12pm",
   "title": "The Enchanted Woodland Adventure",
   "url": "https://www.eventbrite.co.uk/e/the-enchanted-woodland-adventure-tickets-2005720794890",
-  "venue": "Knoll Beach Visitor Centre, Studland (BH19 3AQ)"
+  "venue": "Knoll Beach Visitor Centre, Studland (BH19 3AQ)",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "A family afternoon of practical conservation with a Durlston Country Park ranger. You'll learn to use simple hand tools safely to clear invasive scrub and open up ground for the wildflowers that make Durlston one of the richest flower sites in Britain.\n\nTea, coffee and hot chocolate are included.",
@@ -4142,7 +4442,12 @@
   "time": "1:30pm – 3:30pm",
   "title": "Family Scrub Bash at Durlston",
   "url": "https://www.eventbrite.co.uk/e/family-scrub-bash-tickets-2005724017529",
-  "venue": "Learning Centre, Durlston Country Park, Swanage (BH19 2JL)"
+  "venue": "Learning Centre, Durlston Country Park, Swanage (BH19 2JL)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Langton West Wood is a hidden gem of winding paths, streams and giant old oaks. Spot woodland wildlife, build mini dams in the streams, take on the challenge of lighting a fire in winter and join a nature scavenger hunt, then find a sheltered spot for a picnic together.",
@@ -4193,7 +4498,12 @@
   "time": "10am – 12:30pm",
   "title": "Secret Woods & Dam Building",
   "url": "https://www.eventbrite.co.uk/e/secret-woods-dam-building-tickets-2005725675488",
-  "venue": "Wilkswood Farm, Valley Road, near Swanage (BH19 3DX)"
+  "venue": "Wilkswood Farm, Valley Road, near Swanage (BH19 3DX)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "A family session to get ready for the RSPB's Big Garden Birdwatch at the end of January. It starts in the café garden with the reserve's guides, then heads off on an easy stroll through the wintry woodland, with a coffee or tea stop under the trees along the way.\n\nThe guides point out what to look for on the common garden and woodland birds, and winter is a good time to learn them, with birds busy at the feeders and easy to see in the bare branches. Groups are kept small, and ID guides and a telescope are provided to share.",
@@ -4238,7 +4548,11 @@
   "time": "10:30am – 12:30pm",
   "title": "Family Big Garden Birdwatch Warm-up at RSPB Arne",
   "url": "https://loveitlocalevents.co.uk/event/family-big-garden-birdwatch-warm-up-at-rspb-arne/",
-  "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)"
+  "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "These mornings are run by Anna-W of Wildly Kind, a qualified forest school leader. Everyone starts in a welcome circle in the walled garden with songs and a story that sets the theme, then heads into the woods for a 'go find' activity linked to the story and some free play. There's a craft, time round the fire circle, and more songs and the story to finish.\n\nThe theme changes each week. Afterwards you're welcome to stay and explore the garden, including the coffee shop, the stumpery, the family zone and the veggie patch.",
@@ -4290,7 +4604,10 @@
   "time": "9:30am – 11am",
   "title": "Wildly Kind parent and toddler mornings at Careys",
   "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
-  "venue": "Careys Secret Garden, near Wareham (BH20 7PG)"
+  "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
+  "ageBands": [
+   "under5"
+  ]
  },
  {
   "about": "Durlston sets up a Christmas craft session in the Belvedere Room at the castle, where children can make cards, crackers or ornaments to hang on the tree. It's a drop-in, so you can turn up any time between 11 and 2 and stay as long as you like.\n\nIt's on the first day of the school holidays and fits neatly with the Great Elf Mix Up trail, which starts from the castle reception, and a warm drink in the café afterwards.",
@@ -4328,7 +4645,11 @@
   "time": "11am – 2pm",
   "title": "Christmas Craft Drop In at Durlston",
   "url": "https://www.durlston.co.uk/event/christmas-craft-drop-in--21-12-2026-1100",
-  "venue": "Belvedere Room, Durlston Castle, Durlston Country Park"
+  "venue": "Belvedere Room, Durlston Castle, Durlston Country Park",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
@@ -4386,7 +4707,12 @@
   "time": "Lantern-making 2:30pm or 3:30pm · procession 5:30pm – 6:30pm",
   "title": "Lulworth Lanterns: solstice lantern parade",
   "url": "https://lulworth.com/visit/places-to-visit/castle-and-park/whats-on-at-the-castle/",
-  "venue": "The Doll's House, West Lulworth (Lulworth Cove)"
+  "venue": "The Doll's House, West Lulworth (Lulworth Cove)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "For the first time, the Swanage Railway is turning its stations back to the 1940s for a weekend. Expect re-enactors in wartime and civilian dress, vintage vehicles, period displays and live entertainment, with steam trains running through the Purbeck countryside between it all.\n\nThe aim is to show what everyday life was like on the Home Front, so it's a lively way for children to meet a bit of history they may be learning about at school. Dressing up in 1940s clothes is encouraged.",
@@ -4432,7 +4758,11 @@
   "time": "See listing",
   "title": "Swanage Railway Home Front Weekend",
   "url": "https://www.swanagerailway.co.uk/events/view/home-front-weekend",
-  "venue": "Swanage Railway stations, Swanage to Norden"
+  "venue": "Swanage Railway stations, Swanage to Norden",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "The Swanbrook, the bar and restaurant in the old Conservative Club building, is holding an evening of carols and Christmas songs for the whole family. There'll be mince pies and sausage rolls, mulled wine and cider for the grown-ups, and a Christmas raffle.\n\nIt's a relaxed, local way to get into the festive spirit, a short walk from the town centre.",
@@ -4468,7 +4798,11 @@
   "time": "7:30pm",
   "title": "Christmas carols at The Swanbrook",
   "url": "https://www.swanage.events/christmas-carols-at-the-swanbrook/",
-  "venue": "The Swanbrook, Kings Road, Swanage"
+  "venue": "The Swanbrook, Kings Road, Swanage",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "The farm at Norden, just outside Corfe Castle, is holding a Christmas get-together for the day. Children can go and say hello to the farm animals while grown-ups have a look round the craft stalls for presents.\n\nThere's a Christmas raffle and food and drink on sale, so it's easy to make a relaxed couple of hours of it, and it pairs well with a wander round Corfe village to see the lights.",
@@ -4505,7 +4839,11 @@
   "time": "10am – 4pm",
   "title": "Noel at Norden",
   "url": "https://www.swanage.events/noel-at-norden/",
-  "venue": "The farm at Norden, near Corfe Castle"
+  "venue": "The farm at Norden, near Corfe Castle",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "The team from the Carey Ringing Station carefully handle wild birds, weigh them and fit each one with a ring before letting it go. At these two-hour demonstrations you watch close up, see the birds in the hand, and hear how the records feed into the British Trust for Ornithology's ringing scheme, from tracking migration to checking how populations are doing.\n\nAfterwards your ticket lets you wander the walled gardens at your own pace.",
@@ -4578,7 +4916,11 @@
   "time": "8:30am – 10:30am",
   "title": "Early morning bird ringing at Careys",
   "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
-  "venue": "Careys Secret Garden, near Wareham"
+  "venue": "Careys Secret Garden, near Wareham",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "On 9 July 1967 steam trains ran for the last time on British Rail's Southern Region. Sixty years on, Swanage Railway is retelling that story across a weekend: it starts with steam firmly in charge, diesels gradually appear, and by the end of the weekend the switch is complete.\n\nFor children it's a chance to see and hear both kinds of engine at work, and to find out why grandparents still talk about the end of steam.",
@@ -4616,7 +4958,12 @@
   "time": "See listing",
   "title": "End of Southern Steam Weekend: 60 Years On",
   "url": "https://www.swanagerailway.co.uk/events/view/the-end-of-steam-weekend-60-years-on",
-  "venue": "Swanage Railway (Swanage to Norden)"
+  "venue": "Swanage Railway (Swanage to Norden)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
@@ -4666,7 +5013,11 @@
   "time": "11am – 3pm",
   "title": "Wild Wednesdays at Durlston",
   "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
-  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "St Edward's is Corfe Castle's village church. On Christmas Eve afternoon it holds a Christingle service, and children are welcome to come dressed as a character from the nativity, whether that's a shepherd, an angel or a sheep.",
@@ -4701,7 +5052,11 @@
   "time": "4pm",
   "title": "Christmas Eve Christingle at St Edward's, Corfe Castle",
   "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
-  "venue": "St Edward's Church, Corfe Castle"
+  "venue": "St Edward's Church, Corfe Castle",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "St Edward's is Corfe Castle's village church. On the Sunday morning before Christmas week it holds its Nine Lessons and Carols, with Corfe School choir taking part, so plenty of village children will be singing.",
@@ -4735,7 +5090,12 @@
   "time": "10:30am",
   "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
   "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
-  "venue": "St Edward's Church, Corfe Castle"
+  "venue": "St Edward's Church, Corfe Castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
@@ -4772,7 +5132,11 @@
   "time": "6pm",
   "title": "Christmas Eve carol service in Kimmeridge",
   "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/",
-  "venue": "St Nicholas' Church, Kimmeridge"
+  "venue": "St Nicholas' Church, Kimmeridge",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Santa's Wish is a gift drive run by local people. Residents and businesses have donated more than 2,000 new and pre-loved presents, and any Swanage family who could do with some extra help this Christmas can come along and choose gifts for children and grown-ups.\n\nThis year it has moved to Swanage Angling Centre, and there's free festive face painting for children and a free present-wrapping service while you're there.",
@@ -4808,7 +5172,11 @@
   "time": "2pm – 5pm",
   "title": "Santa's Wish: the Great Swanage Giveaway",
   "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/",
-  "venue": "Swanage Angling Centre"
+  "venue": "Swanage Angling Centre",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
@@ -4844,7 +5212,11 @@
   "time": "4pm",
   "title": "Christmas Eve Christingle at St George's, Langton",
   "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/",
-  "venue": "St George's Church, Langton Matravers"
+  "venue": "St George's Church, Langton Matravers",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
@@ -4880,7 +5252,11 @@
   "time": "3pm",
   "title": "Christingle and crib service in Worth Matravers",
   "url": "https://www.swanage.events/christmas-services-in-worth-matravers/",
-  "venue": "St Nicholas' Church, Worth Matravers"
+  "venue": "St Nicholas' Church, Worth Matravers",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ]
  },
  {
   "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
@@ -4937,7 +5313,11 @@
   "time": "1 hour 30 minutes, after dark",
   "title": "Swanage Ghost Walks",
   "url": "https://www.swanage.events/swanage-ghost-walks/",
-  "venue": "Swanage town centre"
+  "venue": "Swanage town centre",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Wareham's carnival takes over the town for a weekend each July, the week before Swanage's. The highlight is the street procession, with floats and costumes following a different theme each year.\n\nAcross the weekend the Recreation Ground fills with live music, food stalls and entertainment, so it's an easy place to spend a summer afternoon with children, and to cheer on friends or neighbours who've entered the procession.",
@@ -4983,7 +5363,12 @@
   "time": "See listing",
   "title": "Wareham Carnival",
   "url": "https://www.swanage.events/wareham-carnival/",
-  "venue": "Wareham Recreation Ground and town centre, Wareham"
+  "venue": "Wareham Recreation Ground and town centre, Wareham",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Camp Bestival is a music festival built around families, held in the parkland around Lulworth Castle. Alongside the main stages there are dedicated areas for children with lots of free activities, from circus skills workshops and children's performances to archery, bushcraft, den-building and tree climbing.\n\nMost people camp for the long weekend, but day tickets are sold too. Past years have mixed headline bands with children's TV favourites, and there's plenty of street food on site.",
@@ -5043,7 +5428,12 @@
   "time": "See listing",
   "title": "Camp Bestival Dorset",
   "url": "https://www.swanage.events/camp-bestival/",
-  "venue": "Lulworth Castle, East Lulworth"
+  "venue": "Lulworth Castle, East Lulworth",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "For eight days every summer Swanage Carnival fills the town with more than 100 events, nearly all free. The big ones are the carnival procession and the closing fireworks over the bay, and there's usually an air display too.\n\nIn between there's a showground at Sandpit Field with food stalls and children's fairground games, plus sand sculpture competitions, the wheelbarrow race, fun runs and a dog show. Everything raises money for local charities, and each year has its own fancy-dress theme.",
@@ -5181,7 +5571,12 @@
     "Put on by around 130 volunteers",
     "The last carnival on Sandpit Field as we know it, before the showground is rebuilt for 2028"
    ]
-  }
+  },
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Model makers fill the Tank Museum with scale models of tanks, planes and ships to look at, buy or have a go at building, with traders, exhibitors and modelling demonstrations set out among the real vehicles. Volunteer modellers answer questions all weekend.\n\nThere's plenty for children: a tank-themed soft play and craft station, brick mini-tank building, a model-flying simulator and a build-a-tank table. The Daleks hold a Q&A twice a day, and on Saturday Team Roaming Robots show how to build a fighting robot.",
@@ -5229,7 +5624,12 @@
   "time": "9:30am – 4pm",
   "title": "South West Model Show (spring)",
   "url": "https://loveitlocalevents.co.uk/event/south-west-model-show-spring/2027-02-06/",
-  "venue": "The Tank Museum, Bovington"
+  "venue": "The Tank Museum, Bovington",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "For one weekend the Swanage Railway opens doors that are normally closed to visitors, so you can meet the people who keep the line running and see how it all works. There are bookable hands-on sessions as a guard, a diesel driver or in a signal box, and activities at the Purbeck Mining Museum.\n\nEven without booking an extra, there's the demonstration signal box and the museum at Corfe Castle to explore, a look at how the railway's signalling and communications work, and trips behind steam and diesel engines.",
@@ -5268,7 +5668,12 @@
   "time": "See listing",
   "title": "Swanage Railway Community Weekend",
   "url": "https://www.swanagerailway.co.uk/events/view/community-weekend-1",
-  "venue": "Swanage Railway, with activities at Corfe Castle station and the Purbeck Mining Museum"
+  "venue": "Swanage Railway, with activities at Corfe Castle station and the Purbeck Mining Museum",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, which last year included alpacas and circus skills. It raises money for the railway.",
@@ -5309,7 +5714,12 @@
   "time": "See listing",
   "title": "Roads to Rail Steam Rally",
   "url": "https://www.swanagerailway.co.uk/events/view/roads-to-rail",
-  "venue": "Event field by Norden Station, near Corfe Castle"
+  "venue": "Event field by Norden Station, near Corfe Castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "This late-summer festival takes over a farm in the valley between Corfe Castle and Swanage, with music on five stages from Thursday evening to Sunday. Alongside national and international folk and roots acts there's Purbeck Rising for new local talent, and two ceilidhs where everyone joins in.\n\nChildren have their own activities and craft workshops, from candle-making and origami to tutu-making, and families can try instruments at the have-a-go sessions or the busk station. The festival's beard competition even has categories for girls and kids.",
@@ -5368,7 +5778,12 @@
   "time": "From Thursday evening",
   "title": "Purbeck Valley Folk Festival",
   "url": "https://www.swanage.events/purbeck-valley-folk-festival/",
-  "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle"
+  "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast.",
@@ -5424,7 +5839,12 @@
   "time": "From 11am",
   "title": "Swanage Fish & Food Festival",
   "url": "https://www.swanage.events/swanage-fish-festival/",
-  "venue": "Sandpit Field, De Moulham Road, Swanage"
+  "venue": "Sandpit Field, De Moulham Road, Swanage",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "For one weekend each September the town fills with folk music and dancing. Morris sides perform on street corners and along the seafront, there's a dance procession along Shore Road on the Saturday afternoon, and buskers and bands play in pubs and halls.\n\nThe hub on Sandpit Field has food stalls, a craft fair and children's entertainment, and the Saturday night ends with a ceilidh where anyone can join in. Much of the street programme is free to watch, so it's easy to dip in for an afternoon.",
@@ -5475,7 +5895,12 @@
   "time": "See listing",
   "title": "Swanage Folk Festival",
   "url": "https://www.swanage.events/swanage-folk-festival/",
-  "venue": "Sandpit Field and venues around Swanage"
+  "venue": "Sandpit Field and venues around Swanage",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "Once a year the Swanage Railway hands its line over to diesels for a long weekend. Its own 1960s engines are joined by visiting locomotives from around the country, and an intensive timetable means there's always something arriving or departing, with most trains running the full length of the line.\n\nChildren who like spotting engines can ride behind several different locomotives in a day and watch the changeovers at the stations. Corfe Castle station also hosts the railway's beer festival over the weekend.",
@@ -5521,7 +5946,12 @@
   "time": "See listing",
   "title": "Swanage Railway Diesel Gala",
   "url": "https://www.swanage.events/swanage-railway-diesel-gala/",
-  "venue": "Swanage Railway (Swanage to Norden and beyond)"
+  "venue": "Swanage Railway (Swanage to Norden and beyond)",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ]
  },
  {
   "about": "The Tank Museum gives a Sunday over to babies and toddlers. Little Pickles Markets run a nearly-new sale of baby and children's kit, there are talks from guest speakers, and toddler-friendly activities are set up around the museum.\n\nThe soft play area is included, and between sessions you can wander among the tanks at a pace that suits little legs. Entry is half the usual price and still works as an annual pass.",
@@ -5560,6 +5990,9 @@
   "time": "9:30am – 4pm",
   "title": "Bump, Baby & Toddler Day at the Tank Museum",
   "url": "https://tankmuseum.org/events/bump-baby-toddler",
-  "venue": "The Tank Museum, Bovington"
+  "venue": "The Tank Museum, Bovington",
+  "ageBands": [
+   "under5"
+  ]
  }
 ]
