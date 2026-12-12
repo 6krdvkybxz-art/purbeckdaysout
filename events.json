@@ -5425,5 +5425,141 @@
   "title": "Swanage Fish & Food Festival",
   "url": "https://www.swanage.events/swanage-fish-festival/",
   "venue": "Sandpit Field, De Moulham Road, Swanage"
+ },
+ {
+  "about": "For one weekend each September the town fills with folk music and dancing. Morris sides perform on street corners and along the seafront, there's a dance procession along Shore Road on the Saturday afternoon, and buskers and bands play in pubs and halls.\n\nThe hub on Sandpit Field has food stalls, a craft fair and children's entertainment, and the Saturday night ends with a ceilidh where anyone can join in. Much of the street programme is free to watch, so it's easy to dip in for an afternoon.",
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "Swanage's September folk weekend, with concerts, morris and dance displays around town, a festival hub on Sandpit Field and activities for children.",
+  "goodToKnow": [
+   "Many street performances are free to watch; main concerts and the ceilidh are ticketed",
+   "Tickets are sold through the festival's Ticket Tailor shop",
+   "The 2027 line-up is due to be announced in January"
+  ],
+  "greatFor": [
+   "Music-loving families",
+   "A free afternoon wander",
+   "Grandparents"
+  ],
+  "id": "swanage-folk-festival-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-09-10",
+   "to": "2027-09-12"
+  },
+  "site": "https://swanagefolkfestival.com/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-12",
+    "url": "https://www.swanage.events/swanage-folk-festival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Folk Festival",
+    "seen": "2026-12-12",
+    "url": "https://swanagefolkfestival.com/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Folk Festival tickets (Ticket Tailor)",
+    "seen": "2026-12-12",
+    "url": "https://www.tickettailor.com/events/swanagefolkfestival/2305781"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Swanage Folk Festival",
+  "url": "https://www.swanage.events/swanage-folk-festival/",
+  "venue": "Sandpit Field and venues around Swanage"
+ },
+ {
+  "about": "Once a year the Swanage Railway hands its line over to diesels for a long weekend. Its own 1960s engines are joined by visiting locomotives from around the country, and an intensive timetable means there's always something arriving or departing, with most trains running the full length of the line.\n\nChildren who like spotting engines can ride behind several different locomotives in a day and watch the changeovers at the stations. Corfe Castle station also hosts the railway's beer festival over the weekend.",
+  "area": "swanage",
+  "cat": "trains",
+  "desc": "A long weekend of heritage diesel trains on the Swanage Railway, with resident and visiting locomotives running a busy timetable along the line.",
+  "goodToKnow": [
+   "Trains run from Swanage through Corfe Castle to Norden and beyond",
+   "The beer festival is at Corfe Castle station",
+   "Check Swanage Railway's site for the timetable and fares nearer the time"
+  ],
+  "greatFor": [
+   "Train-mad children",
+   "Grandparents",
+   "A full day out"
+  ],
+  "id": "railway-diesel-gala-2027",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-05-06",
+   "to": "2027-05-09"
+  },
+  "site": "https://www.swanagerailway.co.uk/events/view/diesel-gala-and-beer-festival-2026",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-12",
+    "url": "https://www.swanage.events/swanage-railway-diesel-gala/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-12",
+    "url": "https://www.swanagerailway.co.uk/events/view/diesel-gala-and-beer-festival-2026"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Swanage Railway Diesel Gala",
+  "url": "https://www.swanage.events/swanage-railway-diesel-gala/",
+  "venue": "Swanage Railway (Swanage to Norden and beyond)"
+ },
+ {
+  "about": "The Tank Museum gives a Sunday over to babies and toddlers. Little Pickles Markets run a nearly-new sale of baby and children's kit, there are talks from guest speakers, and toddler-friendly activities are set up around the museum.\n\nThe soft play area is included, and between sessions you can wander among the tanks at a pace that suits little legs. Entry is half the usual price and still works as an annual pass.",
+  "ages": "Parents-to-be and families with under-3s",
+  "area": "wareham",
+  "cat": "heritage",
+  "dates": [
+   "2027-01-24"
+  ],
+  "desc": "A half-price day at the Tank Museum for parents-to-be and families with under-3s, with a nearly-new sale, talks and toddler activities.",
+  "goodToKnow": [
+   "Bring cash for the nearly-new sale",
+   "Tickets double as an annual pass",
+   "Soft play is included"
+  ],
+  "greatFor": [
+   "Babies and toddlers",
+   "Parents-to-be",
+   "Rainy days"
+  ],
+  "id": "tank-museum-bump-baby-toddler-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Adults £12.38 (half price) · ages 4–17 £4 · under-4s free",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-12",
+    "url": "https://tankmuseum.org/events/bump-baby-toddler"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tbc": true,
+  "tier": "low",
+  "time": "9:30am – 4pm",
+  "title": "Bump, Baby & Toddler Day at the Tank Museum",
+  "url": "https://tankmuseum.org/events/bump-baby-toddler",
+  "venue": "The Tank Museum, Bovington"
  }
 ]

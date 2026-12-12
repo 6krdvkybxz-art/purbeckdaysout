@@ -688,6 +688,17 @@
   "id": "railway-community-weekend",
   "last": "2027-03-14"
  },
+ "railway-diesel-gala-2027": {
+  "title": "Swanage Railway Diesel Gala",
+  "venue": "Swanage Railway (Swanage to Norden and beyond)",
+  "area": "swanage",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "A long weekend of heritage diesel trains on the Swanage Railway, with resident and visiting locomotives running a busy timetable along the line.",
+  "tier": "unknown",
+  "id": "railway-diesel-gala-2027",
+  "last": "2027-05-09"
+ },
  "railway-end-of-steam-weekend": {
   "title": "End of Southern Steam Weekend: 60 Years On",
   "venue": "Swanage Railway (Swanage to Norden)",
@@ -945,6 +956,16 @@
   "id": "swanage-fish-festival-2027",
   "last": "2027-06-06"
  },
+ "swanage-folk-festival-2027": {
+  "title": "Swanage Folk Festival",
+  "venue": "Sandpit Field and venues around Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "Swanage's September folk weekend, with concerts, morris and dance displays around town, a festival hub on Sandpit Field and activities for children.",
+  "tier": "unknown",
+  "id": "swanage-folk-festival-2027",
+  "last": "2027-09-12"
+ },
  "swanage-ghost-walks": {
   "title": "Swanage Ghost Walks",
   "venue": "Swanage town centre",
@@ -975,6 +996,16 @@
   "tier": "unknown",
   "id": "swanbrook-carols",
   "last": "2026-12-15"
+ },
+ "tank-museum-bump-baby-toddler-2027": {
+  "title": "Bump, Baby & Toddler Day at the Tank Museum",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "A half-price day at the Tank Museum for parents-to-be and families with under-3s, with a nearly-new sale, talks and toddler activities.",
+  "tier": "low",
+  "id": "tank-museum-bump-baby-toddler-2027",
+  "last": "2027-01-24"
  },
  "tank-museum-spring-model-show-2027": {
   "title": "South West Model Show (spring)",
