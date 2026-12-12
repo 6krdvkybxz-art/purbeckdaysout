@@ -44,9 +44,14 @@ links = re.findall(r"<link [^>]*>\n", body.split("<style>", 1)[0])
 for l in links:
     body = body.replace(l, "", 1)
 
-page_title = "Purbeck Days Out | Family things to do in Swanage, Wareham & Purbeck"
-desc = ("Family days out across Swanage, Wareham, Corfe Castle, Studland and the Isle of Purbeck: "
-        "Santa visits, steam trains, shows, walks and markets, checked every morning.")
+page_title = "Purbeck Days Out"
+# Kept to about 120 characters so Google shows it whole on a phone
+desc = ("Family days out in Swanage, Wareham, Corfe Castle and Purbeck: "
+        "steam trains, shows, walks and markets, checked daily.")
+# Real icon files (Google can't use an inline data: icon in search results)
+ICON_LINKS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
+              '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n'
+              '<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n')
 icon = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
         "%3Crect width='64' height='64' rx='14' fill='%230b5a73'/%3E"
         "%3Cpath d='M6 46 L22 28 L30 36 L42 22 L58 46 Z' fill='%23ede3cc'/%3E"
@@ -57,9 +62,10 @@ head = (
     f"<title>{html.escape(page_title)}</title>\n"
     f'<meta name="description" content="{html.escape(desc)}">\n'
     f'<link rel="canonical" href="https://{domain}/">\n'
-    f'<link rel="icon" href="{icon}">\n'
+    + ICON_LINKS +
     '<meta name="theme-color" content="#0b5a73">\n'
     '<meta property="og:type" content="website">\n'
+    '<meta property="og:site_name" content="Purbeck Days Out">\n'
     f'<meta property="og:title" content="{html.escape(page_title)}">\n'
     f'<meta property="og:description" content="{html.escape(desc)}">\n'
     f'<meta property="og:url" content="https://{domain}/">\n'
@@ -249,7 +255,8 @@ for ev in events:
         ld_by_id.setdefault(ev["id"], []).append(e)
 
 jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
-    {"@type": "WebSite", "name": "Purbeck Days Out", "url": base, "description": desc}] + graph},
+    {"@type": "WebSite", "@id": base + "#website", "name": "Purbeck Days Out", "alternateName": "Purbeck Days Out guide", "url": base, "description": desc, "publisher": {"@id": base + "#org"}},
+    {"@type": "Organization", "@id": base + "#org", "name": "Purbeck Days Out", "url": base, "logo": base + "icon-512.png"}] + graph},
     ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>\n', page)
 
@@ -262,7 +269,7 @@ open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
     '<title>Page not found | Purbeck Days Out</title>\n<meta name="robots" content="noindex">\n'
-    f'<link rel="icon" href="{icon}">\n'
+    + ICON_LINKS +
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">\n'
     f'<link rel="stylesheet" href="/events/event.css?v={event_pages.CSS_VERSION}">\n</head>\n<body>\n'
     '<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a><a class="bar-link" href="/">What’s on</a></div></header>\n'

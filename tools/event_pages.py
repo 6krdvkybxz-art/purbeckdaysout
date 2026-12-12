@@ -361,7 +361,9 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(og_desc)}">
 {robots}<link rel="canonical" href="{url}">
-<link rel="icon" href="{ICON}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0b5a73">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Purbeck Days Out">
