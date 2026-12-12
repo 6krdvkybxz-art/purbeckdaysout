@@ -1533,6 +1533,12 @@
     "url": "https://www.visit-dorset.com/listing/the-blue-pool-nature-reserve-and-tearooms/12728301/",
     "kind": "listing",
     "seen": "2026-12-08"
+   },
+   {
+    "name": "The Blue Pool",
+    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
+    "kind": "organiser",
+    "seen": "2026-12-12"
    }
   ],
   "src": "Swanage Events",
@@ -1540,7 +1546,19 @@
   "time": "Evenings, with 3 entry times each night",
   "title": "Blue Pool Illuminations",
   "url": "https://www.swanage.events/illuminate/",
-  "venue": "The Blue Pool, Furzebrook, near Wareham"
+  "venue": "The Blue Pool, Furzebrook, near Wareham",
+  "availability": {
+   "checked": "2026-12-12",
+   "from": "The Blue Pool (Beyonk booking site)",
+   "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
+   "onSale": [
+    "2027-01-08"
+   ],
+   "note": "Tickets are on sale; the booking site shows the opening night's 4:30pm entry as the first one available."
+  },
+  "dateInfo": {
+   "2027-01-08": "Opening night: first entry at 4:30pm"
+  }
  },
  {
   "area": "swanage",
