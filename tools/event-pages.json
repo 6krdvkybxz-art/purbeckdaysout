@@ -677,6 +677,17 @@
   "id": "putlake-christmas-music",
   "last": "2026-12-10"
  },
+ "railway-community-weekend": {
+  "title": "Swanage Railway Community Weekend",
+  "venue": "Swanage Railway, with activities at Corfe Castle station and the Purbeck Mining Museum",
+  "area": "swanage",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "A behind-the-scenes weekend on the Swanage Railway, with hands-on experiences, open signal boxes and museums, and both steam and diesel trains.",
+  "tier": "unknown",
+  "id": "railway-community-weekend",
+  "last": "2027-03-14"
+ },
  "railway-end-of-steam-weekend": {
   "title": "End of Southern Steam Weekend: 60 Years On",
   "venue": "Swanage Railway (Swanage to Norden)",
@@ -709,6 +720,17 @@
   "tier": "unknown",
   "id": "railway-model-weekend",
   "last": "2027-04-18"
+ },
+ "railway-roads-to-rail": {
+  "title": "Roads to Rail Steam Rally",
+  "venue": "Event field by Norden Station, near Corfe Castle",
+  "area": "corfe",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "A steam rally beside Norden station with traction engines, vintage vehicles, a funfair and extra steam trains on the Swanage Railway.",
+  "tier": "unknown",
+  "id": "railway-roads-to-rail",
+  "last": "2027-06-27"
  },
  "railway-winter-warmup": {
   "title": "Swanage Railway Winter Warm-Up",
@@ -953,6 +975,16 @@
   "tier": "unknown",
   "id": "swanbrook-carols",
   "last": "2026-12-15"
+ },
+ "tank-museum-spring-model-show-2027": {
+  "title": "South West Model Show (spring)",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "A weekend show of scale-model tanks, planes and ships at the Tank Museum, with soft play, model building, Daleks and fighting robots for children.",
+  "tier": "unknown",
+  "id": "tank-museum-spring-model-show-2027",
+  "last": "2027-02-07"
  },
  "the-hub-opening": {
   "title": "The Hub grand opening",

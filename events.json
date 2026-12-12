@@ -59,10 +59,16 @@
     "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
     "kind": "organiser",
     "seen": "2026-12-05"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/reindeer-donkeys-and-santa-return-to-swanage-pier-for-christmas/",
+    "kind": "news",
+    "seen": "2026-12-12"
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "limited",
@@ -132,10 +138,16 @@
     "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
     "kind": "organiser",
     "seen": "2026-12-05"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/reindeer-donkeys-and-santa-return-to-swanage-pier-for-christmas/",
+    "kind": "news",
+    "seen": "2026-12-12"
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale",
@@ -205,6 +217,12 @@
     "url": "https://www.visit-dorset.com/event/visit-father-christmas-on-swanage-pier/361474301/",
     "kind": "listing",
     "seen": "2026-12-10"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/reindeer-donkeys-and-santa-return-to-swanage-pier-for-christmas/",
+    "kind": "news",
+    "seen": "2026-12-12"
    }
   ],
   "dateInfo": {
@@ -215,7 +233,7 @@
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -287,7 +305,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -375,7 +393,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -999,45 +1017,6 @@
   "img": "etches"
  },
  {
-  "id": "kimmeridge-keilidh-dec",
-  "title": "Kimmeridge Keilidh (ceilidh dance night)",
-  "area": "kimmeridge",
-  "cat": "shows",
-  "dates": [
-   "2026-12-11"
-  ],
-  "time": "7:30pm – 10pm",
-  "venue": "Kimmeridge Village Hall (at The Etches Collection)",
-  "price": "Adults £7.50, under-16s £2.50, pay on the door",
-  "tier": "low",
-  "indoor": true,
-  "pick": false,
-  "ages": "Older children",
-  "desc": "A friendly monthly barn dance with live band Arish Mel. A caller talks you through every dance, so no experience or partner is needed. Bring your own drinks and snacks.",
-  "url": "https://www.swanage.events/kimmeridge-keilidh/",
-  "src": "Swanage Events",
-  "about": "A friendly monthly barn dance in Kimmeridge village hall, in the Etches Collection building. Local band Arish Mel play traditional English tunes on melodeon, fiddle, clarinet and more, and a caller teaches each dance as you go. You don't need any experience, or even a partner.\n\nIt's cheerful, a bit chaotic and good for all generations.",
-  "greatFor": [
-   "Older children and teens",
-   "Mixed-age family groups",
-   "Anyone who fancies a dance"
-  ],
-  "goodToKnow": [
-   "Pay on the door; under-16s are cheaper",
-   "Bring your own drinks and snacks",
-   "Profits support the village hall and museum"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/kimmeridge-keilidh/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   }
-  ],
-  "img": "etches"
- },
- {
   "id": "lulworth-xmas",
   "title": "Christmas at Lulworth Castle",
   "area": "wareham",
@@ -1180,16 +1159,15 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
-   "onSale": [],
-   "limited": [
-    "2026-12-11",
+   "onSale": [
     "2026-12-12",
     "2026-12-17"
    ],
-   "note": "Only a few places were left on each of the last three evenings; 17 Dec had places again after earlier showing as fully booked.",
+   "limited": [],
+   "note": "Places were left at every arrival time on both remaining evenings when we checked.",
    "soldOut": []
   },
   "booking": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026"
@@ -1275,7 +1253,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1615,7 +1593,7 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
@@ -1670,7 +1648,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
    "default": "onsale",
@@ -1790,7 +1768,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1867,7 +1845,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1927,7 +1905,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2109,7 +2087,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2163,7 +2141,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2540,7 +2518,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2707,7 +2685,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -2901,19 +2879,17 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
-   "note": "Eventbrite marks 19 and 20 Dec as high demand; Sun 13 Dec wasn't bookable when we checked. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
+   "note": "Every remaining evening was open for booking except Sun 13 Dec, which isn't offered on Eventbrite. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
    "onSale": [
-    "2026-12-11",
     "2026-12-12",
-    "2026-12-18"
-   ],
-   "limited": [
+    "2026-12-18",
     "2026-12-19",
     "2026-12-20"
-   ]
+   ],
+   "limited": []
   },
   "booking": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103"
  },
@@ -3011,7 +2987,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3084,7 +3060,7 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
@@ -3543,7 +3519,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3642,7 +3618,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3750,12 +3726,14 @@
   "ages": "All ages, with parents",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-11",
-   "default": "onsale",
+   "checked": "2026-12-12",
+   "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
    "onSale": [],
-   "soldOut": [],
+   "soldOut": [
+    "2026-12-12"
+   ],
    "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557"
   },
   "booking": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
@@ -3799,7 +3777,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3847,7 +3825,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3895,7 +3873,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3955,7 +3933,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4004,7 +3982,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4054,7 +4032,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4105,7 +4083,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4153,7 +4131,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4249,7 +4227,7 @@
   "ages": "1–5",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "from": "Careys Secret Garden",
    "onSale": [],
    "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
@@ -4338,7 +4316,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4377,6 +4355,12 @@
     "name": "Eventbrite",
     "seen": "2026-12-07",
     "url": "https://www.eventbrite.co.uk/e/lulworth-cove-lantern-parade-tickets-2005905252608"
+   },
+   {
+    "name": "Swanage Events",
+    "url": "https://www.swanage.events/lulworth-cove-lantern-parade/",
+    "kind": "listing",
+    "seen": "2026-12-12"
    }
   ],
   "src": "Lulworth Estate",
@@ -4881,43 +4865,6 @@
   "venue": "St Nicholas' Church, Worth Matravers"
  },
  {
-  "about": "Greengage is Swanage's community garden, and its Christmas fayre is a small, friendly morning in the plots. There are plants and Christmas decorations for sale, including handmade wooden reindeer, plus a Christmas raffle.\n\nTeas, coffees and cakes are served, so it's an easy stop with a pushchair or a pre-schooler, and a nice way to see what the garden project grows through the year.",
-  "area": "swanage",
-  "cat": "markets",
-  "dates": [
-   "2026-12-11"
-  ],
-  "desc": "The community garden's yearly festive fayre, with plants, Christmas decorations, a raffle and tea and cake.",
-  "goodToKnow": [
-   "Free entry",
-   "Bring cash for the raffle and stalls",
-   "Mostly outdoors in the garden, so dress for the weather"
-  ],
-  "greatFor": [
-   "Pre-school children",
-   "Small Christmas gifts",
-   "A short free outing"
-  ],
-  "id": "greengage-christmas-fayre",
-  "indoor": false,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "11am – 2pm",
-  "title": "Greengage Community Garden Christmas Fayre",
-  "url": "https://www.swanage.events/greengage-community-garden-christmas-fayre/",
-  "venue": "Greengage Community Garden, Swanage"
- },
- {
   "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
   "ages": "8+ on the earlier walks",
   "area": "swanage",
@@ -5219,60 +5166,132 @@
   }
  },
  {
-  "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast.",
-  "area": "swanage",
-  "cat": "markets",
-  "dateInfo": {
-   "2027-06-05": "11am – 7pm",
-   "2027-06-06": "11am – 4pm"
-  },
-  "desc": "A free weekend of local seafood, food stalls, cookery demos and live music above Swanage Bay, with a fishy-themed corner for children.",
+  "about": "Model makers fill the Tank Museum with scale models of tanks, planes and ships to look at, buy or have a go at building, with traders, exhibitors and modelling demonstrations set out among the real vehicles. Volunteer modellers answer questions all weekend.\n\nThere's plenty for children: a tank-themed soft play and craft station, brick mini-tank building, a model-flying simulator and a build-a-tank table. The Daleks hold a Q&A twice a day, and on Saturday Team Roaming Robots show how to build a fighting robot.",
+  "area": "wareham",
+  "booking": "https://tickets.tankmuseum.org/#calendar_20270206",
+  "cat": "heritage",
+  "dates": [
+   "2027-02-06",
+   "2027-02-07"
+  ],
+  "desc": "A weekend show of scale-model tanks, planes and ships at the Tank Museum, with soft play, model building, Daleks and fighting robots for children.",
   "goodToKnow": [
-   "Free entry; food and drink are paid for at the stalls",
-   "Children are encouraged to come in fancy dress",
-   "It's outdoors on a grassy field above the bay, so dress for the weather",
-   "Swanage gets busy in June, so allow time to park"
+   "Standard Tank Museum admission tickets, annual passes and memberships all cover the show",
+   "Booking online is 20% cheaper than paying on the day",
+   "Children must be supervised in the soft play and craft area",
+   "Indoors, so a good wet-weather option"
   ],
   "greatFor": [
-   "Families who love food",
-   "Younger children",
-   "A sunny weekend afternoon"
+   "Model and robot fans",
+   "Rainy days",
+   "Older children"
   ],
-  "id": "swanage-fish-festival-2027",
-  "indoor": false,
+  "id": "tank-museum-spring-model-show-2027",
+  "indoor": true,
   "pick": false,
-  "price": "Free to attend",
-  "range": {
-   "from": "2027-06-05",
-   "to": "2027-06-06"
-  },
-  "site": "https://swanfishfest.com/",
+  "price": "Standard museum admission · 20% off online",
+  "site": "https://tankmuseum.org/events/spring-model-show",
   "sources": [
    {
     "kind": "listing",
-    "name": "Swanage Events",
+    "name": "Love It Local Events",
     "seen": "2026-12-11",
-    "url": "https://www.swanage.events/swanage-fish-festival/"
+    "url": "https://loveitlocalevents.co.uk/event/south-west-model-show-spring/2027-02-06/"
    },
    {
     "kind": "organiser",
-    "name": "Swanage Fish Festival",
+    "name": "The Tank Museum",
     "seen": "2026-12-11",
-    "url": "https://swanfishfest.com/"
-   },
-   {
-    "kind": "news",
-    "name": "Swanage News",
-    "seen": "2026-12-11",
-    "url": "https://www.swanage.news/perfect-weather-hooks-record-crowd-for-swanage-festival/"
+    "url": "https://tankmuseum.org/events/spring-model-show"
    }
   ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "From 11am",
-  "title": "Swanage Fish & Food Festival",
-  "url": "https://www.swanage.events/swanage-fish-festival/",
-  "venue": "Sandpit Field, De Moulham Road, Swanage"
+  "src": "Love It Local Events",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "9:30am – 4pm",
+  "title": "South West Model Show (spring)",
+  "url": "https://loveitlocalevents.co.uk/event/south-west-model-show-spring/2027-02-06/",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "For one weekend the Swanage Railway opens doors that are normally closed to visitors, so you can meet the people who keep the line running and see how it all works. There are bookable hands-on sessions as a guard, a diesel driver or in a signal box, and activities at the Purbeck Mining Museum.\n\nEven without booking an extra, there's the demonstration signal box and the museum at Corfe Castle to explore, a look at how the railway's signalling and communications work, and trips behind steam and diesel engines.",
+  "area": "swanage",
+  "cat": "trains",
+  "desc": "A behind-the-scenes weekend on the Swanage Railway, with hands-on experiences, open signal boxes and museums, and both steam and diesel trains.",
+  "goodToKnow": [
+   "Hands-on experiences (guard, diesel driver, signal box and TTI) are booked separately",
+   "The demonstration signal box and museum are at Corfe Castle station",
+   "The Purbeck Mining Museum is at Norden"
+  ],
+  "greatFor": [
+   "Train-mad children",
+   "Curious older children",
+   "Anyone thinking of volunteering"
+  ],
+  "id": "railway-community-weekend",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-03-13",
+   "to": "2027-03-14"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-06",
+    "url": "https://www.swanagerailway.co.uk/events/view/community-weekend-1"
+   }
+  ],
+  "src": "Swanage Railway",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Swanage Railway Community Weekend",
+  "url": "https://www.swanagerailway.co.uk/events/view/community-weekend-1",
+  "venue": "Swanage Railway, with activities at Corfe Castle station and the Purbeck Mining Museum"
+ },
+ {
+  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, which last year included alpacas and circus skills. It raises money for the railway.",
+  "area": "corfe",
+  "cat": "trains",
+  "dates": [
+   "2027-06-25",
+   "2027-06-26",
+   "2027-06-27"
+  ],
+  "desc": "A steam rally beside Norden station with traction engines, vintage vehicles, a funfair and extra steam trains on the Swanage Railway.",
+  "goodToKnow": [
+   "The event field is by Norden Station, which has parking",
+   "Combine it with a steam train trip to Corfe Castle or Swanage",
+   "Ground is grass, so pushchairs may struggle if it's wet"
+  ],
+  "greatFor": [
+   "Children who love engines of any kind",
+   "A full summer day out",
+   "Grandparents"
+  ],
+  "id": "railway-roads-to-rail",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-07",
+    "url": "https://www.swanagerailway.co.uk/events/view/roads-to-rail"
+   }
+  ],
+  "src": "Swanage Railway",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Roads to Rail Steam Rally",
+  "url": "https://www.swanagerailway.co.uk/events/view/roads-to-rail",
+  "venue": "Event field by Norden Station, near Corfe Castle"
  },
  {
   "about": "This late-summer festival takes over a farm in the valley between Corfe Castle and Swanage, with music on five stages from Thursday evening to Sunday. Alongside national and international folk and roots acts there's Purbeck Rising for new local talent, and two ceilidhs where everyone joins in.\n\nChildren have their own activities and craft workshops, from candle-making and origami to tutu-making, and families can try instruments at the have-a-go sessions or the busk station. The festival's beard competition even has categories for girls and kids.",
@@ -5332,5 +5351,61 @@
   "title": "Purbeck Valley Folk Festival",
   "url": "https://www.swanage.events/purbeck-valley-folk-festival/",
   "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle"
+ },
+ {
+  "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast.",
+  "area": "swanage",
+  "cat": "markets",
+  "dateInfo": {
+   "2027-06-05": "11am – 7pm",
+   "2027-06-06": "11am – 4pm"
+  },
+  "desc": "A free weekend of local seafood, food stalls, cookery demos and live music above Swanage Bay, with a fishy-themed corner for children.",
+  "goodToKnow": [
+   "Free entry; food and drink are paid for at the stalls",
+   "Children are encouraged to come in fancy dress",
+   "It's outdoors on a grassy field above the bay, so dress for the weather",
+   "Swanage gets busy in June, so allow time to park"
+  ],
+  "greatFor": [
+   "Families who love food",
+   "Younger children",
+   "A sunny weekend afternoon"
+  ],
+  "id": "swanage-fish-festival-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Free to attend",
+  "range": {
+   "from": "2027-06-05",
+   "to": "2027-06-06"
+  },
+  "site": "https://swanfishfest.com/",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-11",
+    "url": "https://www.swanage.events/swanage-fish-festival/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Fish Festival",
+    "seen": "2026-12-11",
+    "url": "https://swanfishfest.com/"
+   },
+   {
+    "kind": "news",
+    "name": "Swanage News",
+    "seen": "2026-12-11",
+    "url": "https://www.swanage.news/perfect-weather-hooks-record-crowd-for-swanage-festival/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "From 11am",
+  "title": "Swanage Fish & Food Festival",
+  "url": "https://www.swanage.events/swanage-fish-festival/",
+  "venue": "Sandpit Field, De Moulham Road, Swanage"
  }
 ]
