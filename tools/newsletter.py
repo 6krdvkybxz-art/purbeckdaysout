@@ -124,7 +124,7 @@ def pick_items(events, prefs, edition, start, end):
 def sections(items, edition, start, end):
     """Weekly: This weekend / Later in the week / On all week. Monthly: On through the month / week by week."""
     out = []
-    ranges = [it for it in items if it["running"]]
+    ranges = sorted((it for it in items if it["running"]), key=lambda it: (not it["ev"].get("pick"), it["ev"]["title"]))
     dated = [it for it in items if not it["running"]]
     if edition == "weekly":
         sat = start + datetime.timedelta(days=(5 - start.weekday()) % 7)
@@ -133,17 +133,35 @@ def sections(items, edition, start, end):
         rest = [it for it in dated if it not in we]
         we.sort(key=lambda it: (not it["ev"].get("pick"), it["days"][0], it["ev"]["title"]))
         name = "This weekend" if start.weekday() >= 3 or start.weekday() == 6 else "At the weekend"
-        out += [(name, we), ("Later in the week" if start.weekday() >= 3 else "During the week", rest)]
-        out.append(("On all week", ranges))
+        out += [(name, we, "weekend events", 6), ("Later in the week" if start.weekday() >= 3 else "During the week", rest, "weekday events", 4)]
+        out.append(("On all week", ranges, "all-week events", 2))
     else:
-        out.append(("On through the month", ranges))
+        out.append(("On through the month", ranges, "events running all month", 3))
         wk = start - datetime.timedelta(days=start.weekday())
         while wk < end:
             nxt = wk + datetime.timedelta(days=7)
             grp = [it for it in dated if wk <= it["days"][0] < nxt]
-            out.append((f"Week of {day_label(max(wk, start))}", grp))
+            out.append((f"Week of {day_label(max(wk, start))}", grp, "events that week", 4))
             wk = nxt
-    return [(n, g) for n, g in out if g]
+    return [x for x in out if x[1]]
+
+
+def trim(secs, budget):
+    """Share the email's places between sections so a busy weekend can't crowd out the weekdays: each section
+    gets up to its own share, spare places go to sections with more to show, and picks win within a section.
+    Returns [(name, shown items, how many more, what they are)]."""
+    alloc = [min(len(g), share) for _, g, _, share in secs]
+    spare = budget - sum(alloc)
+    while spare > 0 and any(a < len(x[1]) for a, x in zip(alloc, secs)):
+        for i, x in enumerate(secs):
+            if spare > 0 and alloc[i] < len(x[1]):
+                alloc[i] += 1
+                spare -= 1
+    out = []
+    for (name, grp, label, _), n in zip(secs, alloc):
+        keep = sorted(grp, key=lambda it: (not it["ev"].get("pick"), it["days"][0], it["ev"]["title"]))[:n]
+        out.append((name, [it for it in grp if it in keep], len(grp) - n, label))
+    return out
 
 
 def when_text(it, edition, end):
@@ -237,12 +255,8 @@ def build(events, holidays, edition, start, prefs):
     if not items:
         fallback = True
         items = [it for it in pick_items(events, {}, edition, start, end) if it["ev"].get("pick")] or pick_items(events, {}, edition, start, end)[:8]
-    cap = 10 if edition == "weekly" else 18
-    more = max(0, len(items) - cap)
-    if more:  # keep picks first, then one-off dates over things running all week, soonest first
-        keep = sorted(items, key=lambda it: (not it["ev"].get("pick"), it["running"], it["days"][0]))[:cap]
-        items = [it for it in items if it in keep]
-    secs = sections(items, edition, start, end)
+    secs = trim(sections(items, edition, start, end), 12 if edition == "weekly" else 20)
+    more = sum(m for _, _, m, _ in secs)
     last = end - datetime.timedelta(days=1)
     span = f"{day_label(start)} to {day_label(last)}"
     if edition == "weekly":
@@ -250,13 +264,13 @@ def build(events, holidays, edition, start, prefs):
     else:
         title, kicker = f"{start.strftime('%B')} in Purbeck", f"Your month ahead · {span}"
     names = [it["ev"]["title"] for it in sorted(items, key=lambda it: not it["ev"].get("pick"))[:2]]
-    rest = len(items) + more - len(names)
+    rest = len(items) - len(names)
     if names:
         subject = (("This week: " if edition == "weekly" else f"{start.strftime('%B')}: ") + " and ".join(names) if rest <= 0
                    else ("This week: " if edition == "weekly" else f"{start.strftime('%B')}: ") + ", ".join(names) + f" and {rest} more")
     else:
         subject = title
-    count = len(items) + more
+    count = len(items)
     preheader = (f"{count} days out for {span}." if count != 1 else f"1 day out for {span}.") + (" " + prefs_line(prefs) if not fallback else "")
     hol = holiday_line(holidays, start, end)
     suggest = f"{SITE}?utm_source=newsletter&utm_medium=email&utm_campaign={campaign}#suggest"
@@ -264,13 +278,14 @@ def build(events, holidays, edition, start, prefs):
     note = ("Nothing matched your choices this time, so here are our picks from across Purbeck." if fallback else prefs_line(prefs))
 
     body = []
-    for name, grp in secs:
-        rows = "".join(row(it, edition, end, campaign, i == len(grp) - 1) for i, it in enumerate(grp))
+    for name, grp, extra, label in secs:
+        rows = "".join(row(it, edition, end, campaign, i == len(grp) - 1 and not extra) for i, it in enumerate(grp))
+        if extra:
+            rows += (f'<tr><td style="padding:8px 0 9px 10px;border-left:3px solid #d8ccb2;font:600 13px/1.4 {BODY}">'
+                     f'<a href="{esc(allurl)}" style="color:#0b5a73;text-decoration:none">+ {extra} more {esc(label if extra > 1 else label.replace("events", "event").replace("things", "thing"))} on the website &rarr;</a></td></tr>')
         body.append(f'<tr><td style="padding:16px 0 6px 0;font:700 12px/1 {DISPLAY};letter-spacing:.08em;text-transform:uppercase;color:#55666b">{esc(name)}</td></tr>'
                     f'<tr><td style="background:#fffdf8;border:1px solid #d8ccb2;border-radius:8px;padding:2px 12px 2px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>')
-    more_line = (f'<a href="{esc(allurl)}" style="color:#0b5a73;font-weight:700">See all {more} more on the website</a>' if more
-                 else f'<a href="{esc(allurl)}" style="color:#0b5a73;font-weight:700">See everything on the website</a>')
-    body.append(f'<tr><td style="padding:10px 0 0 0;font:400 14px/1.5 {BODY};color:#10242b">{more_line}. Tap any event for times, prices and booking.</td></tr>')
+    body.append(f'<tr><td style="padding:10px 0 0 0;font:400 14px/1.5 {BODY};color:#10242b">Tap any event for times, prices and booking, or <a href="{esc(allurl)}" style="color:#0b5a73;font-weight:700">see everything on the website</a>.</td></tr>')
 
     html_out = f'''<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light">
@@ -300,7 +315,7 @@ def build(events, holidays, edition, start, prefs):
     text = [title.upper(), kicker, "", note, "Change your choices: {{ update_profile }}", ""]
     if hol:
         text += [hol, ""]
-    for name, grp in secs:
+    for name, grp, extra, label in secs:
         text += [name.upper(), ""]
         for it in grp:
             ev = it["ev"]
@@ -310,8 +325,8 @@ def build(events, holidays, edition, start, prefs):
             if ev.get("pick") and ev.get("desc"):
                 text.append(str(ev["desc"]))
             text += [link(ev["id"], campaign), ""]
-    if more:
-        text += [f"And {more} more: {allurl}", ""]
+        if extra:
+            text += [f"+ {extra} more {label} on the website: {allurl}", ""]
     text += ["KNOW OF AN EVENT?", "Tell us about anything families would enjoy that isn't here: " + suggest, "",
              "Details can change, so check with the organiser before you set off.",
              "Change areas, ages or how often: {{ update_profile }}", "Unsubscribe: {{ unsubscribe }}"]
