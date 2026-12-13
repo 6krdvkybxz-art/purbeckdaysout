@@ -428,7 +428,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 </div>
 
 <main class="wrap">
-  <div class="ok" id="n-welcome" role="status" hidden style="margin-top:18px">You're subscribed. Thanks for confirming! Your first email will arrive with the next issue.</div>
+  <div class="ok" id="n-welcome" role="status" hidden style="margin-top:18px">You're subscribed. Thanks for confirming! Your first email will arrive with the next issue. To keep it out of your junk folder, add hello@purbeckdaysout.co.uk to your contacts.</div>
   <!-- Owner only: things waiting for a decision come first -->
   <div class="owner-top">
     <section class="block" id="prop-block" hidden>
@@ -1509,7 +1509,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     btn.disabled = false; btn.textContent = "Sign up";
     if (res.ok && j.success !== false) {
       nStatus.hidden = true; f.hidden = true; el("n-signed").hidden = false;
-      el("n-signed-msg").textContent = "Nearly done: we've sent a confirmation email to " + email + ". Tap the button in it to start your newsletter. If it isn't there in a few minutes, check your spam folder.";
+      el("n-signed-msg").textContent = "Nearly done: we've sent a confirmation email to " + email + ". Tap the button in it to start your newsletter. If it isn't there in a few minutes, look in your junk or spam folder and mark it as not junk.";
     } else {
       nSay((j && typeof j.message === "string" && j.message) || "That didn't go through. Check the address and try again.", "warn");
     }

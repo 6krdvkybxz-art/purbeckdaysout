@@ -160,7 +160,7 @@ if nl_action:
 '''
     page = once('\n  <section class="block" id="about">', section + '\n  <section class="block" id="about">', page)
     page = once('<main class="wrap">', '<main class="wrap">\n  <div class="ok" id="n-welcome" role="status" hidden style="margin-top:18px">'
-                "You're subscribed. Thanks for confirming! Your first email will arrive with the next issue.</div>", page)
+                "You're subscribed. Thanks for confirming! Your first email will arrive with the next issue. To keep it out of your junk folder, add hello@purbeckdaysout.co.uk to your contacts.</div>", page)
     page = once('.news a { color: var(--gorse); }', '.news a { color: var(--gorse); }\n'
                 '.nl-set { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }\n'
                 '.nl-set legend { font-weight: 700; font-size: 15px; padding: 0; margin-bottom: 6px; width: 100%; }\n'
@@ -197,7 +197,7 @@ if nl_action:
     btn.disabled = false; btn.textContent = "Sign up";
     if (res.ok && j.success !== false) {
       nStatus.hidden = true; f.hidden = true; el("n-signed").hidden = false;
-      el("n-signed-msg").textContent = "Nearly done: we've sent a confirmation email to " + email + ". Tap the button in it to start your newsletter. If it isn't there in a few minutes, check your spam folder.";
+      el("n-signed-msg").textContent = "Nearly done: we've sent a confirmation email to " + email + ". Tap the button in it to start your newsletter. If it isn't there in a few minutes, look in your junk or spam folder and mark it as not junk.";
     } else {
       nSay((j && typeof j.message === "string" && j.message) || "That didn't go through. Check the address and try again.", "warn");
     }
