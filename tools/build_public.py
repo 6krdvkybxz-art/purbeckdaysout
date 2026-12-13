@@ -170,7 +170,13 @@ if nl_action:
                 '@media (max-width: 479px) { .news-chip { display: none; } }\n'
                 '.news .nl-tick input { width: 18px; height: 18px; margin: 0; accent-color: var(--gorse); flex: none; }\n'
                 '.nl-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }\n'
-                '.news-chip { background: var(--surface); color: var(--ink); }', page)
+                '.news-chip { background: var(--surface); color: var(--ink); }\n'
+                '.plate-signup { display: inline-block; margin-top: 8px; padding: 5px 12px; border-radius: 999px; background: var(--sea); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }\n'
+                '.plate-signup:hover { filter: brightness(1.1); }\n'
+                '@media (max-width: 479px) { .plate-signup { margin-top: 5px; padding: 4px 10px; font-size: 13px; } }', page)
+    page = once('<p class="lede" id="lede">The best of Purbeck for families, picked out each week.</p>',
+                '<p class="lede" id="lede">The best of Purbeck for families, picked out each week.</p>\n'
+                '        <a class="plate-signup" href="#newsletter">Get the weekly email &rarr;</a>', page)
     page = once('Suggest<span class="long"> an event</span></a>',
                 'Suggest<span class="long"> an event</span></a>\n    <a class="suggest-chip news-chip" href="#newsletter" aria-label="Get the newsletter">Newsletter</a>', page)
     m = re.search(r'\n  el\("n-form"\)\.addEventListener\("submit", async e => \{.*?\n  \}\);\n', page, re.S)

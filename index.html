@@ -128,6 +128,9 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 
 .news .nl-tick input { width: 18px; height: 18px; margin: 0; accent-color: var(--gorse); flex: none; }
 .nl-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .news-chip { background: var(--surface); color: var(--ink); }
+.plate-signup { display: inline-block; margin-top: 8px; padding: 5px 12px; border-radius: 999px; background: var(--sea); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+.plate-signup:hover { filter: brightness(1.1); }
+@media (max-width: 479px) { .plate-signup { margin-top: 5px; padding: 4px 10px; font-size: 13px; } }
 .sub-row { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding-block: 8px; font-size: 14px; overflow-wrap: anywhere; }
 .sub-row:first-child { border-top: 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -384,6 +387,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       <div class="plate">
         <h1>Purbeck Days Out</h1>
         <p class="lede" id="lede">The best of Purbeck for families, picked out each week.</p>
+        <a class="plate-signup" href="#newsletter">Get the weekly email &rarr;</a>
       </div>
     </div>
   </div>
