@@ -14,7 +14,7 @@
 #  - dates marked sold out are left out, and an event with no dates left in the window is dropped.
 #  - if nothing matches, the reader gets the picks from across Purbeck instead, saying so.
 # The email footer carries Brevo's {{ update_profile }} and {{ unsubscribe }} links, which Brevo fills in per contact.
-import argparse, datetime, html, json, os, sys
+import argparse, datetime, html, json, os, re, sys
 from urllib.parse import quote
 
 SITE = "https://purbeckdaysout.co.uk/"
@@ -179,26 +179,53 @@ def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
-def card(it, edition, end, campaign):
+TOWNS = ("Swanage", "Wareham", "Corfe Castle", "Studland", "Kimmeridge", "Kingston", "Langton Matravers", "Worth Matravers")
+
+
+def short(text, limit, seps=(" · ", "; ", ", ")):
+    """Trim a listing line to its first part(s) so it fits on one phone line."""
+    t = str(text or "").strip()
+    for sep in seps:
+        if len(t) <= limit:
+            break
+        t = t.split(sep)[0].strip()
+    return t if len(t) <= limit else ""
+
+
+def short_venue(v):
+    v = re.sub(r"\s*\([^)]*\)", "", str(v or "")).strip()
+    if len(v) <= 34 or ", " not in v:
+        return v
+    parts = [x.strip() for x in v.split(", ")]
+    return parts[0] if parts[-1] in TOWNS else parts[-1]
+
+
+def short_price(ev):
+    if ev.get("tier") == "free":
+        return "Free"
+    p = short(ev.get("price"), 22)
+    return "" if p.lower().startswith("see listing") else p
+
+
+def row(it, edition, end, campaign, last):
+    """One event as a compact two-line entry; our picks also get their one-line description."""
     ev = it["ev"]
     colour = CAT_COLOUR.get(ev.get("cat"), "#0b5a73")
-    tags = []
-    if ev.get("pick"):
-        tags.append(("Our pick", "#f2b100", "#2a1d00"))
-    if ev.get("tier") == "free":
-        tags.append(("Free", "#dcf0e2", "#14532d"))
+    pick = '<span style="display:inline-block;margin-right:6px;padding:1px 7px;border-radius:999px;background:#f2b100;color:#2a1d00;font:700 11px/16px ' + BODY + ';vertical-align:2px">Pick</span>' if ev.get("pick") else ""
+    bits = [esc(x) for x in (when_text(it, edition, end), short(ev.get("time"), 26), short_venue(ev.get("venue"))) if x]
+    price = short_price(ev)
+    if price == "Free":
+        bits.append('<b style="color:#14532d">Free</b>')
+    elif price:
+        bits.append(esc(price))
     if it["limited"]:
-        tags.append(("Few places left", "#fff2c7", "#5a4300"))
-    if ev.get("indoor"):
-        tags.append(("Indoors", "#f7f1e3", "#10242b"))
-    tag_html = "".join(f'<span style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;border-radius:999px;background:{b};color:{c};font:700 12px/18px {BODY}">{esc(t)}</span>' for t, b, c in tags)
-    meta = " · ".join(x for x in (when_text(it, edition, end), ev.get("time"), ev.get("venue")) if x)
-    price = ev.get("price") if ev.get("tier") != "free" else ""
-    return f'''<tr><td style="padding:0 0 14px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;background:#fffdf8;border:1px solid #d8ccb2;border-left:5px solid {colour};border-radius:8px"><tr><td style="padding:14px 16px">
-{f'<div>{tag_html}</div>' if tag_html else ''}<a href="{esc(link(ev['id'], campaign))}" style="font:700 19px/1.25 {DISPLAY};color:#0b5a73;text-decoration:none">{esc(ev['title'])}</a>
-<div style="margin-top:4px;font:600 14px/1.4 {BODY};color:#10242b">{esc(meta)}</div>
-{f'<div style="margin-top:2px;font:400 14px/1.4 {BODY};color:#55666b">{esc(price)}</div>' if price else ''}<div style="margin-top:8px;font:400 15px/1.5 {BODY};color:#10242b">{esc(ev.get('desc'))}</div>
-</td></tr></table></td></tr>'''
+        bits.append('<b style="color:#8a5a00">Few places left</b>')
+    desc = f'<div style="margin-top:3px;font:400 14px/1.4 {BODY};color:#3d4f54">{esc(ev.get("desc"))}</div>' if ev.get("pick") and ev.get("desc") else ""
+    line = "" if last else "border-bottom:1px solid #e6dcc6;"
+    return f'''<tr><td style="padding:10px 0 10px 10px;{line}border-left:3px solid {colour}">
+{pick}<a href="{esc(link(ev['id'], campaign))}" style="font:700 16px/1.3 {DISPLAY};color:#0b5a73;text-decoration:none">{esc(ev['title'])}</a>
+<div style="margin-top:2px;font:400 13px/1.4 {BODY};color:#10242b">{" · ".join(bits)}</div>{desc}
+</td></tr>'''
 
 
 def build(events, holidays, edition, start, prefs):
@@ -210,7 +237,7 @@ def build(events, holidays, edition, start, prefs):
     if not items:
         fallback = True
         items = [it for it in pick_items(events, {}, edition, start, end) if it["ev"].get("pick")] or pick_items(events, {}, edition, start, end)[:8]
-    cap = 16 if edition == "weekly" else 30
+    cap = 10 if edition == "weekly" else 18
     more = max(0, len(items) - cap)
     if more:  # keep picks first, then one-off dates over things running all week, soonest first
         keep = sorted(items, key=lambda it: (not it["ev"].get("pick"), it["running"], it["days"][0]))[:cap]
@@ -238,10 +265,12 @@ def build(events, holidays, edition, start, prefs):
 
     body = []
     for name, grp in secs:
-        body.append(f'<tr><td style="padding:18px 0 10px 0;font:700 13px/1 {DISPLAY};letter-spacing:.08em;text-transform:uppercase;color:#55666b">{esc(name)}</td></tr>')
-        body += [card(it, edition, end, campaign) for it in grp]
-    if more:
-        body.append(f'<tr><td style="padding:4px 0 8px 0;font:600 15px/1.5 {BODY};color:#10242b">And {more} more. <a href="{esc(allurl)}" style="color:#0b5a73">See everything on the website</a>.</td></tr>')
+        rows = "".join(row(it, edition, end, campaign, i == len(grp) - 1) for i, it in enumerate(grp))
+        body.append(f'<tr><td style="padding:16px 0 6px 0;font:700 12px/1 {DISPLAY};letter-spacing:.08em;text-transform:uppercase;color:#55666b">{esc(name)}</td></tr>'
+                    f'<tr><td style="background:#fffdf8;border:1px solid #d8ccb2;border-radius:8px;padding:2px 12px 2px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>')
+    more_line = (f'<a href="{esc(allurl)}" style="color:#0b5a73;font-weight:700">See all {more} more on the website</a>' if more
+                 else f'<a href="{esc(allurl)}" style="color:#0b5a73;font-weight:700">See everything on the website</a>')
+    body.append(f'<tr><td style="padding:10px 0 0 0;font:400 14px/1.5 {BODY};color:#10242b">{more_line}. Tap any event for times, prices and booking.</td></tr>')
 
     html_out = f'''<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light">
@@ -252,22 +281,19 @@ def build(events, holidays, edition, start, prefs):
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">{esc(preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ede3cc"><tr><td align="center" style="padding:24px 8px">
 <table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px">
-<tr><td class="pad" style="background:#0b5a73;border-radius:10px 10px 0 0;padding:26px 28px 22px 28px">
+<tr><td class="pad" style="background:#0b5a73;border-radius:10px 10px 0 0;padding:18px 20px 16px 20px">
 <a href="{esc(allurl)}" style="font:700 15px/1 {DISPLAY};letter-spacing:.12em;text-transform:uppercase;color:#f6c445;text-decoration:none">Purbeck Days Out</a>
-<div style="margin-top:12px;font:700 32px/1.1 {DISPLAY};color:#ffffff">{esc(title)}</div>
-<div style="margin-top:8px;font:600 16px/1.4 {BODY};color:#bfe1ea">{esc(kicker)}</div>
+<div style="margin-top:8px;font:700 26px/1.1 {DISPLAY};color:#ffffff">{esc(title)}</div>
+<div style="margin-top:4px;font:600 14px/1.4 {BODY};color:#bfe1ea">{esc(kicker)}</div>
 </td></tr>
 <tr><td style="height:6px;background:#f2b100;font-size:0;line-height:0">&nbsp;</td></tr>
-<tr><td class="pad" style="background:#f7f1e3;padding:16px 28px 22px 28px;border-radius:0 0 10px 10px">
-<div style="font:400 15px/1.5 {BODY};color:#10242b">{esc(note)} <a href="{{{{ update_profile }}}}" style="color:#0b5a73">Change your choices</a></div>
-{f'<div style="margin-top:10px;padding:10px 12px;background:#fff2c7;border-radius:8px;font:600 14px/1.4 {BODY};color:#5a4300">{esc(hol)}</div>' if hol else ''}
+<tr><td class="pad" style="background:#f7f1e3;padding:12px 20px 18px 20px;border-radius:0 0 10px 10px">
+<div style="font:400 14px/1.45 {BODY};color:#10242b">{esc(note)} <a href="{{{{ update_profile }}}}" style="color:#0b5a73">Change your choices</a></div>
+{f'<div style="margin-top:8px;padding:7px 10px;background:#fff2c7;border-radius:6px;font:600 13px/1.4 {BODY};color:#5a4300">{esc(hol)}</div>' if hol else ''}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{''.join(body)}</table>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:10px;background:#0b5a73;border-radius:8px"><tr><td style="padding:18px 20px">
-<div style="font:700 19px/1.25 {DISPLAY};color:#ffffff">Know of an event?</div>
-<div style="margin-top:4px;font:400 15px/1.5 {BODY};color:#e6f3f6">If you know something families would enjoy that isn't here, tell us and we'll add it after a quick check.</div>
-<div style="margin-top:12px"><a href="{esc(suggest)}" style="display:inline-block;padding:10px 18px;border-radius:999px;background:#f2b100;color:#2a1d00;font:700 15px/1 {BODY};text-decoration:none">Suggest it here</a></div>
-</td></tr></table>
-<div style="margin-top:18px;font:400 13px/1.5 {BODY};color:#55666b">Details can change, so check with the organiser before you set off. You're getting this because you signed up at purbeckdaysout.co.uk.<br>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;background:#0b5a73;border-radius:8px"><tr><td style="padding:12px 14px;font:400 14px/1.4 {BODY};color:#ffffff"><b style="font-family:{DISPLAY}">Know of an event?</b> Tell us about anything families would enjoy.</td>
+<td align="right" style="padding:12px 14px 12px 0;white-space:nowrap"><a href="{esc(suggest)}" style="display:inline-block;padding:8px 14px;border-radius:999px;background:#f2b100;color:#2a1d00;font:700 14px/1 {BODY};text-decoration:none">Suggest it</a></td></tr></table>
+<div style="margin-top:14px;font:400 12px/1.5 {BODY};color:#55666b">Details can change, so check with the organiser before you set off. You're getting this because you signed up at purbeckdaysout.co.uk.<br>
 <a href="{{{{ update_profile }}}}" style="color:#55666b">Change areas, ages or how often</a> · <a href="{{{{ unsubscribe }}}}" style="color:#55666b">Unsubscribe</a></div>
 </td></tr></table></td></tr></table></body></html>'''
 
@@ -280,10 +306,10 @@ def build(events, holidays, edition, start, prefs):
             ev = it["ev"]
             flags = ", ".join(x for x in ("Our pick" if ev.get("pick") else "", "Free" if ev.get("tier") == "free" else "", "Few places left" if it["limited"] else "") if x)
             text += [ev["title"] + (f" ({flags})" if flags else ""),
-                     " · ".join(x for x in (when_text(it, edition, end), ev.get("time"), ev.get("venue")) if x)]
-            if ev.get("tier") != "free" and ev.get("price"):
-                text.append(ev["price"])
-            text += [str(ev.get("desc") or ""), link(ev["id"], campaign), ""]
+                     " · ".join(x for x in (when_text(it, edition, end), short(ev.get("time"), 26), short_venue(ev.get("venue")), "" if short_price(ev) == "Free" else short_price(ev)) if x)]
+            if ev.get("pick") and ev.get("desc"):
+                text.append(str(ev["desc"]))
+            text += [link(ev["id"], campaign), ""]
     if more:
         text += [f"And {more} more: {allurl}", ""]
     text += ["KNOW OF AN EVENT?", "Tell us about anything families would enjoy that isn't here: " + suggest, "",
