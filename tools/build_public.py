@@ -111,6 +111,98 @@ if cf:
         sys.exit("build_public: cfToken should be the 32-character token from Cloudflare Web Analytics")
     page = once('const ANALYTICS = { cfToken: "", clickEndpoint: "" };', f'const ANALYTICS = {{ cfToken: "{cf}", clickEndpoint: "" }};', page)
 
+# 3c. Newsletter sign-up: the guide's own (private) sign-up is swapped for one that sends to the Brevo
+#     subscription form named in site.json. Brevo emails a confirmation link (double opt-in) and sends
+#     people back to /?subscribed=1, where a welcome message shows.
+nl_action = (cfg.get("newsletterAction") or "").strip()
+if nl_action:
+    if not re.fullmatch(r"https://[a-z0-9-]+\.sibforms\.com/serve/[A-Za-z0-9_\-=]+", nl_action):
+        sys.exit("build_public: newsletterAction should be the https://….sibforms.com/serve/… address from the Brevo form's HTML")
+    m = re.search(r'\n  <section class="block" id="newsletter" hidden>.*?\n  </section>\n', page, re.S)
+    if not m:
+        sys.exit("build_public: newsletter section not found")
+    page = page.replace(m.group(0), "\n", 1)
+    def box(name, label, checked=False):
+        return (f'<label class="nl-tick"><input type="checkbox" name="{name}" value="1"{" checked" if checked else ""}> '
+                f'<span>{html.escape(label)}</span></label>')
+    areas = [("AREA_SWANAGE", "Swanage & Durlston"), ("AREA_CORFE", "Corfe Castle"), ("AREA_WAREHAM", "Wareham & around"),
+             ("AREA_STUDLAND", "Studland"), ("AREA_KIMMERIDGE", "Kimmeridge & Kingston"), ("AREA_VILLAGES", "Villages")]
+    ages = [("AGE_UNDER5", "Under 5"), ("AGE_5TO11", "5 to 11"), ("AGE_12PLUS", "12 and over")]
+    section = f'''
+  <section class="block" id="newsletter">
+    <div class="news">
+      <h2 style="margin:0">Family days out, by email</h2>
+      <p>The best things for families to do across Purbeck, picked for your areas and your children's ages. Free, short, and you can unsubscribe at any time.</p>
+      <form id="n-form" class="form" method="POST" action="{html.escape(nl_action)}" novalidate>
+        <div class="news-row">
+          <input id="n-email" name="EMAIL" type="email" required maxlength="200" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+        </div>
+        <fieldset class="nl-set"><legend>How often</legend>
+          <label class="nl-tick"><input type="radio" name="FREQUENCY" value="1" checked> <span>Every week</span></label>
+          <label class="nl-tick"><input type="radio" name="FREQUENCY" value="2"> <span>Once a month</span></label>
+        </fieldset>
+        <fieldset class="nl-set"><legend>Areas <span class="nl-hint">(none ticked = all of Purbeck)</span></legend>
+          {"".join(box(n, l) for n, l in areas)}
+        </fieldset>
+        <fieldset class="nl-set"><legend>Ages <span class="nl-hint">(none ticked = any age)</span></legend>
+          {"".join(box(n, l) for n, l in ages)}
+          {box("FREE_ONLY", "Free events only")}
+        </fieldset>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="nl-trap">
+        <input type="hidden" name="locale" value="en">
+        <label class="consent" for="n-consent"><input type="checkbox" id="n-consent"> <span>Email me the Purbeck Days Out newsletter. My address is only used for this, and I can unsubscribe at any time.</span></label>
+        <div><button class="btn btn-gorse" type="submit" id="n-submit">Sign up</button></div>
+        <div id="n-status" role="status" aria-live="polite" hidden></div>
+      </form>
+      <div id="n-signed" hidden><div class="ok" id="n-signed-msg"></div><button type="button" id="n-unsub" hidden></button></div>
+    </div>
+  </section>
+'''
+    page = once('\n  <section class="block" id="about">', section + '\n  <section class="block" id="about">', page)
+    page = once('<main class="wrap">', '<main class="wrap">\n  <div class="ok" id="n-welcome" role="status" hidden style="margin-top:18px">'
+                "You're subscribed. Thanks for confirming! Your first email will arrive with the next issue.</div>", page)
+    page = once('.news a { color: var(--gorse); }', '.news a { color: var(--gorse); }\n'
+                '.nl-set { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }\n'
+                '.nl-set legend { font-weight: 700; font-size: 15px; padding: 0; margin-bottom: 6px; width: 100%; }\n'
+                '.nl-hint { font-weight: 400; opacity: .8; font-size: 14px; }\n'
+                '.news .form label.nl-tick { display: inline-flex; flex-direction: row; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; min-height: 32px; cursor: pointer; }\n'
+                '#newsletter { scroll-margin-top: 130px; }\n'
+                '@media (max-width: 479px) { .news-chip { display: none; } }\n'
+                '.news .nl-tick input { width: 18px; height: 18px; margin: 0; accent-color: var(--gorse); flex: none; }\n'
+                '.nl-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }\n'
+                '.news-chip { background: var(--surface); color: var(--ink); }', page)
+    page = once('Suggest<span class="long"> an event</span></a>',
+                'Suggest<span class="long"> an event</span></a>\n    <a class="suggest-chip news-chip" href="#newsletter" aria-label="Get the newsletter">Newsletter</a>', page)
+    m = re.search(r'\n  el\("n-form"\)\.addEventListener\("submit", async e => \{.*?\n  \}\);\n', page, re.S)
+    if not m:
+        sys.exit("build_public: newsletter sign-up script not found")
+    page = page.replace(m.group(0), '''
+  el("n-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const f = el("n-form");
+    const email = el("n-email").value.trim();
+    if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) { nSay("Enter a full email address, like name@example.com.", "warn"); return; }
+    if (!el("n-consent").checked) { nSay("Tick the box to confirm you'd like the emails.", "warn"); return; }
+    const btn = el("n-submit"); btn.disabled = true; btn.textContent = "Signing up…";
+    let res = null;
+    try { res = await fetch(f.action + "?isAjax=1", { method: "POST", body: new FormData(f) }); } catch (err) { res = null; }
+    if (!res) { btn.disabled = false; btn.textContent = "Sign up"; HTMLFormElement.prototype.submit.call(f); return; }
+    let j = {}; try { j = await res.json(); } catch (err) {}
+    btn.disabled = false; btn.textContent = "Sign up";
+    if (res.ok && j.success !== false) {
+      nStatus.hidden = true; f.hidden = true; el("n-signed").hidden = false;
+      el("n-signed-msg").textContent = "Nearly done: we've sent a confirmation email to " + email + ". Tap the button in it to start your newsletter. If it isn't there in a few minutes, check your spam folder.";
+    } else {
+      nSay((j && typeof j.message === "string" && j.message) || "That didn't go through. Check the address and try again.", "warn");
+    }
+  });
+  if (new URLSearchParams(location.search).get("subscribed") === "1") {
+    el("n-welcome").hidden = false;
+    try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
+  }
+''', 1)
+
+
 # 4. Search engines: event details (schema.org JSON-LD), sitemap.xml, robots.txt
 site_dir = os.path.dirname(os.path.abspath(out))
 base = f"https://{domain}/"
