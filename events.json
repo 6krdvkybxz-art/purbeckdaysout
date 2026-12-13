@@ -1,89 +1,5 @@
 [
  {
-  "id": "pier-fun-12",
-  "title": "Festive Fun Day at Swanage Pier",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-12"
-  ],
-  "time": "10:30am – 4:30pm",
-  "venue": "Swanage Pier",
-  "ages": "Best for ages 2–10",
-  "price": "£15 per child, including one adult · extra adults £3 · booking required",
-  "tier": "high",
-  "indoor": false,
-  "desc": "Meet Father Christmas and his elves, with a winter wonderland, festive photos, crafts and games.",
-  "url": "https://www.virtual-swanage.co.uk/whats-on/45686/festive-fun-day-at-swanage-pier",
-  "src": "Virtual Swanage",
-  "img": "swanage-pier",
-  "about": "The Pier Trust's first Festive Fun Day of the year. A marquee at the Pier is turned into a winter wonderland, and Father Christmas is there with his elves. Children can have a festive photo taken, try the crafts and games, and every paying child goes home with a present.\n\nIt's a gentle, home-grown event run by the people who look after the Pier, and it has a lovely community feel.",
-  "site": "https://www.swanagepiertrust.com/christmas-on-swanage-pier",
-  "greatFor": [
-   "Children aged roughly 2 to 10",
-   "Meeting Father Christmas without a long trip",
-   "Grandparents along for the day"
-  ],
-  "goodToKnow": [
-   "Book ahead through the Pier Trust",
-   "Ticket covers one child and one adult; extra adults pay a small charge",
-   "Each paying child gets a present"
-  ],
-  "sources": [
-   {
-    "name": "Virtual Swanage",
-    "url": "https://www.virtual-swanage.co.uk/whats-on/45686/festive-fun-day-at-swanage-pier",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Pier Trust",
-    "url": "https://www.swanagepiertrust.com/christmas-on-swanage-pier",
-    "kind": "organiser",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/swanage-pier-festive-fun-days/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   },
-   {
-    "name": "Swanage Pier Trust",
-    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
-    "kind": "organiser",
-    "seen": "2026-12-05"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/reindeer-donkeys-and-santa-return-to-swanage-pier-for-christmas/",
-    "kind": "news",
-    "seen": "2026-12-12"
-   }
-  ],
-  "availability": {
-   "checked": "2026-12-12",
-   "from": "Swanage Pier Trust",
-   "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
-   "default": "limited",
-   "note": "8 of the 12 Father Christmas slots are fully booked: only 10am, 3:30pm, 4pm and 4:30pm were left."
-  },
-  "dateInfo": {
-   "2026-12-12": "Christmas donkeys 11am – 4pm · magic shows 10:30am – 4:30pm · Pier Christmas Choir"
-  },
-  "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
   "id": "pier-fun-20",
   "title": "Festive Fun Day with reindeer",
   "area": "swanage",
@@ -151,11 +67,11 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale",
-   "note": "The 10:30am, 11am, 11:30am, 12pm and 3pm Father Christmas slots are fully booked; the other 7 had places."
+   "note": "The 10:30am, 11am, 11:30am, 12pm, 12:30pm and 3pm Father Christmas slots are fully booked; the other 6 had places."
   },
   "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
   "ageBands": [
@@ -241,7 +157,7 @@
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -317,7 +233,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -410,7 +326,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -554,7 +470,8 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
+  ],
+  "newsletter": "occasional"
  },
  {
   "about": "Wessex Astronomical Society opens the observatory at Durlston for an evening under the winter sky. There's a short, beginner-friendly talk first, then a chance to look through the society's telescopes at whatever's up, from the Moon's craters to distant planets.\n\nDurlston is properly dark, and the volunteers love sharing what they know. Curious children usually come away full of questions.",
@@ -1232,7 +1149,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
@@ -1330,7 +1247,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1722,78 +1639,12 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
   },
   "ageBands": [
-   "5to11",
-   "12plus"
-  ]
- },
- {
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A brass band leads the whole audience through favourite carols and Christmas songs, including the 12 Days of Christmas.",
-  "id": "brass-singalong",
-  "indoor": true,
-  "pick": false,
-  "price": "£17 · booking required",
-  "src": "Swanage Events",
-  "tier": "high",
-  "time": "2:30pm",
-  "title": "Christmas Singalong with Bournemouth Concert Brass",
-  "url": "https://www.swanage.events/a-christmas-singalong-with-bournemouth-concert-brass-at-the-mowlem/",
-  "venue": "The Mowlem, Swanage",
-  "about": "Bournemouth Concert Brass fills The Mowlem with carols and Christmas songs, and the audience does the singing. The Twelve Days of Christmas usually gets everyone going.\n\nAn afternoon show, so it's easy with children, and a big brass band is quite something to hear up close.",
-  "greatFor": [
-   "Families who like a sing",
-   "Grandparents' treat",
-   "Children who like music"
-  ],
-  "goodToKnow": [
-   "Booking needed",
-   "Afternoon performance"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/a-christmas-singalong-with-bournemouth-concert-brass-at-the-mowlem/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "The Mowlem",
-    "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
-    "kind": "organiser",
-    "seen": "2026-12-05"
-   }
-  ],
-  "img": "mowlem",
-  "availability": {
-   "checked": "2026-12-12",
-   "from": "The Mowlem",
-   "url": "https://themowlem.com/events/bcb-a-christmas-singalong/",
-   "default": "onsale",
-   "note": "Every performance was still open for booking on the Mowlem's site."
-  },
-  "site": "https://themowlem.com/events/bcb-a-christmas-singalong/",
-  "dateLinks": {
-   "2026-12-12": "https://themowlem.com/book/?instance=2831AMBKDQTSPTVGBVCBVDTLRHRCVTKTR"
-  },
-  "booking": "https://themowlem.com/events/bcb-a-christmas-singalong/",
-  "ageBands": [
-   "under5",
    "5to11",
    "12plus"
   ]
@@ -1911,7 +1762,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1993,7 +1844,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -2058,7 +1909,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2257,7 +2108,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2315,7 +2166,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2528,52 +2379,6 @@
   ]
  },
  {
-  "area": "corfe",
-  "cat": "markets",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A festive afternoon at the arts studios with handmade gifts, Christmas card printing to try, treats and live folk music. Some of it is outdoors, so dress for the weather.",
-  "id": "sandy-hill-wassail",
-  "indoor": false,
-  "pick": false,
-  "price": "Free entry",
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "12pm – 4pm",
-  "title": "Winter Wassail at Sandy Hill Arts",
-  "url": "https://www.swanage.events/sandy-hill-arts-winter-wassail/",
-  "venue": "Sandy Hill Arts",
-  "about": "A festive afternoon at Sandy Hill Arts near Corfe Castle, with handmade gifts from local makers, Christmas card printing to try, seasonal treats and live folk music.\n\nIt's relaxed and creative, and children enjoy having a go at the printing.",
-  "greatFor": [
-   "Creative children",
-   "Christmas shopping from local makers"
-  ],
-  "goodToKnow": [
-   "Free entry",
-   "Some of it is outdoors, so dress for the weather"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/sandy-hill-arts-winter-wassail/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Love It Local Events",
-    "url": "https://loveitlocalevents.co.uk/event/winter-wassail/",
-    "kind": "listing",
-    "seen": "2026-12-08"
-   }
-  ],
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
   "area": "studland",
   "cat": "festive",
   "dates": [
@@ -2727,7 +2532,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2793,64 +2598,12 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
   },
   "booking": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ]
- },
- {
-  "id": "belvedere-singers",
-  "title": "Belvedere Singers Christmas concert",
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-12"
-  ],
-  "time": "7:30pm",
-  "venue": "St Mary's Church, Church Hill, Swanage",
-  "price": "£10 on the door · under-18s free",
-  "tier": "low",
-  "indoor": true,
-  "pick": false,
-  "desc": "The Belvedere Singers' annual Christmas concert of traditional and newer carols and Christmas songs. Under-18s go free.",
-  "about": "The Belvedere Singers' annual Christmas concert in St Mary's mixes traditional carols with newer Christmas songs. It's an annual fixture with a loyal local following.\n\nUnder-18s go free, which makes it an easy one to bring older children or teenagers who enjoy music.",
-  "greatFor": [
-   "Older children and teenagers who like music",
-   "A grown-up feeling night out with the family"
-  ],
-  "goodToKnow": [
-   "Tickets on the door",
-   "Under-18s free"
-  ],
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "src": "Swanage News",
-  "sources": [
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/the-belvedere-singers-christmas-concert/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   },
-   {
-    "name": "Love It Local Events",
-    "url": "https://loveitlocalevents.co.uk/event/christmas-concert-with-the-belvedere-singers/",
-    "kind": "listing",
-    "seen": "2026-12-11"
-   }
-  ],
-  "img": "st-marys-swanage",
   "ageBands": [
    "5to11",
    "12plus"
@@ -2906,7 +2659,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -3115,7 +2868,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
    "note": "Every remaining evening was open for booking except Sun 13 Dec, which isn't offered on Eventbrite. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
@@ -3131,51 +2884,6 @@
   "ageBands": [
    "under5",
    "5to11"
-  ]
- },
- {
-  "about": "The Budapest Café Orchestra play fast, foot-tapping gypsy and folk music in the cosy setting of Corfe Castle village hall. Under-18s get cheaper tickets, so it's a good introduction to live music for older children.",
-  "area": "corfe",
-  "cat": "shows",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A lively evening of gypsy, folk and Balkan-flavoured music in Corfe Castle village hall.",
-  "goodToKnow": [
-   "Under-18s £6"
-  ],
-  "greatFor": [
-   "Older children who like music",
-   "A night out in Corfe"
-  ],
-  "id": "budapest-cafe-orchestra",
-  "img": "corfe-castle",
-  "indoor": true,
-  "pick": false,
-  "price": "Adults £15 · under-18s £6",
-  "sources": [
-   {
-    "kind": "news",
-    "name": "Swanage News",
-    "seen": "2026-12-03",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/"
-   },
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-04",
-    "url": "https://www.swanage.events/the-budapest-cafe-orchestra-at-corfe-castle-village-hall/"
-   }
-  ],
-  "src": "Swanage News",
-  "tier": "high",
-  "time": "7:30pm",
-  "title": "The Budapest Café Orchestra",
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "venue": "Corfe Castle village hall",
-  "ageBands": [
-   "5to11",
-   "12plus"
   ]
  },
  {
@@ -3231,7 +2939,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3308,7 +3016,7 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
@@ -3428,7 +3136,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3791,7 +3499,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3894,7 +3602,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -4009,67 +3717,11 @@
   ]
  },
  {
-  "about": "Join National Trust staff for a practical family conservation day at Studland. You'll learn to use simple hand tools to clear gorse and young pine from an area of heathland and dunes.\n\nKeeping the heath open stops trees shading out rare plants and wildlife, and helps reduce wildfire risk. It's a chance to see a part of Studland you wouldn't normally visit.",
-  "ages": "All ages, with parents",
-  "area": "studland",
-  "availability": {
-   "checked": "2026-12-12",
-   "default": "soldout",
-   "from": "Eventbrite",
-   "limited": [],
-   "onSale": [],
-   "soldOut": [
-    "2026-12-12"
-   ],
-   "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557"
-  },
-  "booking": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
-  "cat": "outdoors",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A hands-on conservation day with the National Trust, clearing gorse and young pine to keep Studland's heath open for wildlife.",
-  "goodToKnow": [
-   "Free, but only for families who live or work in Purbeck or have close ties to it",
-   "Book a free ticket on Eventbrite; there's a waiting list if it's full",
-   "Wear boots or wellies, long trousers and waterproofs; gloves and tools are provided",
-   "Bring water and snacks",
-   "Parking is free for the event"
-  ],
-  "greatFor": [
-   "Active families who don't mind mud",
-   "Learning about heathland wildlife"
-  ],
-  "id": "studland-scrub-bash-dec",
-  "indoor": false,
-  "pick": false,
-  "price": "Free · booking required",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Planet Purbeck on Eventbrite",
-    "seen": "2026-12-07",
-    "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557"
-   }
-  ],
-  "src": "Planet Purbeck (Eventbrite)",
-  "tier": "free",
-  "time": "10am – 2pm",
-  "title": "Family Scrub Bashing at Studland",
-  "url": "https://www.eventbrite.co.uk/e/family-scrub-bashing-tickets-2000014616557",
-  "venue": "Discovery Centre, Knoll Beach, Studland (BH19 3AH)",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
   "about": "Meet just before sunrise on South Beach, wrap up warm and watch the sun appear over the sea together. Anyone feeling brave can go for a winter dip; everyone else can stay cosy on the sand.\n\nAfterwards, warm up with a hot chocolate, a bacon sandwich or cake from Joe's Cafe. No swimming required.",
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4122,7 +3774,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4175,7 +3827,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4240,7 +3892,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4292,7 +3944,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4346,7 +3998,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4401,7 +4053,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4454,7 +4106,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4559,7 +4211,7 @@
   "ages": "1–5",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "from": "Careys Secret Garden",
    "onSale": [],
    "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
@@ -4607,7 +4259,8 @@
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "ageBands": [
    "under5"
-  ]
+  ],
+  "newsletter": "occasional"
  },
  {
   "about": "Durlston sets up a Christmas craft session in the Belvedere Room at the castle, where children can make cards, crackers or ornaments to hang on the tree. It's a drop-in, so you can turn up any time between 11 and 2 and stay as long as you like.\n\nIt's on the first day of the school holidays and fits neatly with the Great Elf Mix Up trail, which starts from the castle reception, and a warm drink in the café afterwards.",
@@ -4655,7 +4308,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4850,7 +4503,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-13",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -5136,46 +4789,6 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
- },
- {
-  "about": "Santa's Wish is a gift drive run by local people. Residents and businesses have donated more than 2,000 new and pre-loved presents, and any Swanage family who could do with some extra help this Christmas can come along and choose gifts for children and grown-ups.\n\nThis year it has moved to Swanage Angling Centre, and there's free festive face painting for children and a free present-wrapping service while you're there.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-12"
-  ],
-  "desc": "A free Christmas gift giveaway for Swanage families who could use a little help this year, with face painting and gift wrapping.",
-  "goodToKnow": [
-   "Completely free, with no forms or proof of income needed",
-   "Free face painting and gift wrapping",
-   "Gifts left over go to local good causes"
-  ],
-  "greatFor": [
-   "Families on a tight budget this Christmas",
-   "Children who'd like their face painted"
-  ],
-  "id": "santas-wish-giveaway",
-  "indoor": true,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "2pm – 5pm",
-  "title": "Santa's Wish: the Great Swanage Giveaway",
-  "url": "https://www.swanage.events/santas-wish-the-great-swanage-giveaway/",
-  "venue": "Swanage Angling Centre",
-  "ageBands": [
-   "under5",
-   "5to11"
   ]
  },
  {
