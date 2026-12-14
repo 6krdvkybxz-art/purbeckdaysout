@@ -67,11 +67,11 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
-   "default": "onsale",
-   "note": "The 10:30am, 11am, 11:30am, 12pm, 12:30pm and 3pm Father Christmas slots are fully booked; the other 6 had places."
+   "default": "limited",
+   "note": "Most Father Christmas slots are fully booked (10am to 1pm and 3pm); the 2pm, 2:30pm, 3:30pm, 4pm and 4:30pm slots still had places."
   },
   "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
   "ageBands": [
@@ -157,7 +157,7 @@
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -233,7 +233,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -326,7 +326,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -1149,7 +1149,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
@@ -1157,7 +1157,7 @@
     "2026-12-17"
    ],
    "limited": [],
-   "note": "Places were left at every arrival time on both remaining evenings when we checked.",
+   "note": "Places were left at every arrival time on the last evening, 17 Dec, when we checked.",
    "soldOut": []
   },
   "booking": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
@@ -1247,7 +1247,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1301,58 +1301,6 @@
    }
   ],
   "img": "harmans-cross",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
-  "id": "carol-service",
-  "title": "Swanage Christmas Together: the town carol service",
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-13"
-  ],
-  "time": "6:30pm",
-  "venue": "St Mary's Church, Church Hill, Swanage",
-  "price": "See listing",
-  "tier": "unknown",
-  "indoor": true,
-  "desc": "The town's annual carol service at St Mary's, with the familiar carols and readings.",
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "src": "Swanage News",
-  "about": "Swanage Christmas Together is the town's carol service, held at St Mary's Parish Church on Church Hill. It's an hour of familiar carols and readings in the old church, with plenty of local families there. Children are very welcome, and singing along is the whole point.\n\nIt's a lovely way to start the last full week before Christmas.",
-  "greatFor": [
-   "Families who like a traditional Christmas",
-   "Singing the well-known carols together"
-  ],
-  "goodToKnow": [
-   "Arrive a little early for a seat",
-   "St Mary's is a short walk up from the town centre"
-  ],
-  "sources": [
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/swanage-town-carol-service/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   }
-  ],
-  "img": "st-marys-swanage",
   "ageBands": [
    "under5",
    "5to11",
@@ -1509,7 +1457,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -1639,7 +1587,7 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
@@ -1762,7 +1710,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1844,7 +1792,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1909,7 +1857,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2108,7 +2056,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2166,7 +2114,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2532,7 +2480,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2549,10 +2497,11 @@
    "note": "The booking calendar had no sessions left on 23 Dec and only a few places on each of the other evenings."
   },
   "dateInfo": {
-   "2026-12-18": "The 5pm session is fully booked",
+   "2026-12-18": "The 5pm session is fully booked; the others are nearly full",
    "2026-12-19": "The 4pm session is fully booked",
-   "2026-12-20": "Only sessions from 5:30pm were left",
-   "2026-12-22": "Only sessions from 5:30pm were left"
+   "2026-12-20": "Only sessions from 5:30pm are left, and they're nearly full",
+   "2026-12-21": "Only a few places left in each session",
+   "2026-12-22": "Only sessions from 5:30pm are left"
   },
   "booking": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
   "ageBands": [
@@ -2598,7 +2547,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -2659,7 +2608,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -2868,7 +2817,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
    "note": "Every remaining evening was open for booking except Sun 13 Dec, which isn't offered on Eventbrite. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
@@ -2939,7 +2888,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -3016,17 +2965,15 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
    "soldOut": [
-    "2026-12-12",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-23"
+    "2026-12-11",
+    "2026-12-12"
    ],
-   "note": "Sold-out evenings can come back when tickets are returned."
+   "note": "The 19, 20 and 23 Dec evenings, sold out earlier, had tickets again when we checked; sold-out evenings can come back when tickets are returned."
   },
   "booking": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
   "dateLinks": {
@@ -3136,7 +3083,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3499,7 +3446,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3602,7 +3549,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3721,7 +3668,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3774,7 +3721,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3827,7 +3774,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3892,7 +3839,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3944,7 +3891,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -3998,7 +3945,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4053,7 +4000,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4106,7 +4053,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4308,7 +4255,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4458,52 +4405,11 @@
   ]
  },
  {
-  "about": "The farm at Norden, just outside Corfe Castle, is holding a Christmas get-together for the day. Children can go and say hello to the farm animals while grown-ups have a look round the craft stalls for presents.\n\nThere's a Christmas raffle and food and drink on sale, so it's easy to make a relaxed couple of hours of it, and it pairs well with a wander round Corfe village to see the lights.",
-  "area": "corfe",
-  "cat": "festive",
-  "dates": [
-   "2026-12-13"
-  ],
-  "desc": "A free Christmas day at the farm at Norden, with farm animals to meet, craft stalls, a raffle and food and drink.",
-  "goodToKnow": [
-   "Free entry",
-   "Food and drink on sale",
-   "Mostly outdoors on a working farm, so wear wellies or sturdy boots"
-  ],
-  "greatFor": [
-   "Younger children who love animals",
-   "A free Sunday outing",
-   "Christmas present shopping"
-  ],
-  "id": "noel-at-norden",
-  "indoor": false,
-  "pick": false,
-  "price": "Free entry",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-08",
-    "url": "https://www.swanage.events/noel-at-norden/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "10am – 4pm",
-  "title": "Noel at Norden",
-  "url": "https://www.swanage.events/noel-at-norden/",
-  "venue": "The farm at Norden, near Corfe Castle",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
   "about": "The team from the Carey Ringing Station carefully handle wild birds, weigh them and fit each one with a ring before letting it go. At these two-hour demonstrations you watch close up, see the birds in the hand, and hear how the records feed into the British Trust for Ornithology's ringing scheme, from tracking migration to checking how populations are doing.\n\nAfterwards your ticket lets you wander the walled gardens at your own pace.",
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -4712,45 +4618,6 @@
   ]
  },
  {
-  "about": "St Edward's is Corfe Castle's village church. On the Sunday morning before Christmas week it holds its Nine Lessons and Carols, with Corfe School choir taking part, so plenty of village children will be singing.",
-  "area": "corfe",
-  "cat": "festive",
-  "dates": [
-   "2026-12-13"
-  ],
-  "desc": "Nine Lessons and Carols in Corfe's village church, with Corfe School choir singing.",
-  "goodToKnow": [
-   "Corfe village gets busy in the run-up to Christmas, so allow time to park"
-  ],
-  "greatFor": [
-   "Families with children at Corfe School",
-   "A traditional Sunday-morning carol service"
-  ],
-  "id": "corfe-st-edwards-carols",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "10:30am",
-  "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
-  "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
-  "venue": "St Edward's Church, Corfe Castle",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
   "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
   "area": "kimmeridge",
   "cat": "festive",
@@ -4930,7 +4797,8 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
+  ],
+  "booking": "https://extours.co.uk/dorset"
  },
  {
   "about": "Wareham's carnival takes over the town for a weekend each July, the week before Swanage's. The highlight is the street procession, with floats and costumes following a different theme each year.\n\nAcross the weekend the Recreation Ground fills with live music, food stalls and entertainment, so it's an easy place to spend a summer afternoon with children, and to cheer on friends or neighbours who've entered the procession.",
@@ -5607,5 +5475,135 @@
   "ageBands": [
    "under5"
   ]
+ },
+ {
+  "about": "Once it's dark, the RSPB team at Arne hand out UV torches and safety glasses and lead a small group through the café garden and nearby woods. Under ultraviolet light, some fungi, lichens and invertebrates glow in colours you can't see by day. It's a newish technique in conservation, and the guides treat each walk as a chance to find something new.\n\nThe walk lasts about an hour and a half and stays close to the café area, so it isn't a long hike. Older children who like bugs and torches tend to love it.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "booking": "https://events.rspb.org.uk/events/185733",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2027-01-22": "https://events.rspb.org.uk/events/185733",
+   "2027-02-05": "https://events.rspb.org.uk/events/185734",
+   "2027-02-12": "https://events.rspb.org.uk/events/185735",
+   "2027-03-05": "https://events.rspb.org.uk/events/185737",
+   "2027-03-12": "https://events.rspb.org.uk/events/185738"
+  },
+  "dates": [
+   "2027-01-22",
+   "2027-02-05",
+   "2027-02-12",
+   "2027-03-05",
+   "2027-03-12"
+  ],
+  "desc": "A guided after-dark walk at Arne with UV torches, picking out fungi, lichens and minibeasts that glow under ultraviolet light.",
+  "goodToKnow": [
+   "Book ahead through the RSPB; each date has its own booking page",
+   "UV torches go to adults only, and everyone wears the safety glasses provided",
+   "Bring an ordinary torch as well, plus sturdy shoes, long clothes and warm or waterproof layers",
+   "Let staff know when booking if anyone is sensitive to light"
+  ],
+  "greatFor": [
+   "Curious older children",
+   "Winter evenings out",
+   "Families who like wildlife"
+  ],
+  "id": "arne-biofluorescence-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "£25",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-13",
+    "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-7/"
+   },
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-13",
+    "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-6/"
+   },
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-13",
+    "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-5/"
+   },
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-13",
+    "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-4/"
+   },
+   {
+    "kind": "listing",
+    "name": "Love It Local Events",
+    "seen": "2026-12-13",
+    "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-3/"
+   }
+  ],
+  "src": "Love It Local Events",
+  "tier": "high",
+  "time": "6:30pm – 8pm",
+  "title": "Biofluorescence night walk at RSPB Arne",
+  "url": "https://loveitlocalevents.co.uk/event/biofluorescence-experience-in-nature-at-rspb-arne-7/",
+  "venue": "RSPB Arne, near Wareham"
+ },
+ {
+  "about": "Schoolhouse Productions bring their touring comedy to the Mowlem for one night. Three performers, one a newcomer to Austen and two self-confessed fans, take on all the heroines, suitors and awkward relatives from the novels, switching parts at speed and squeezing the whole lot into an hour and a half.\n\nIt has played to full houses in Bristol and reviewers have called it laugh-out-loud funny. Teenagers studying Austen at school may get a lot out of it, and you don't need to have read the books to follow the jokes.",
+  "ageBands": [
+   "12plus"
+  ],
+  "ages": "14+",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-14",
+   "default": "onsale",
+   "from": "The Mowlem",
+   "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
+  },
+  "booking": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/",
+  "cat": "shows",
+  "dateLinks": {
+   "2027-03-11": "https://themowlem.com/book/?instance=28002AJQKLGCDRSJRKNDKMNMHDQCPPKNH"
+  },
+  "dates": [
+   "2027-03-11"
+  ],
+  "desc": "Three actors race through every Jane Austen novel in 90 minutes in this quick-fire comedy, recommended for ages 14 and up.",
+  "goodToKnow": [
+   "Recommended for ages 14 and over",
+   "Book through the Mowlem's website",
+   "Runs about 90 minutes"
+  ],
+  "greatFor": [
+   "Teenagers",
+   "A parent-and-teen night out",
+   "Book lovers"
+  ],
+  "id": "mowlem-jane-austen-abridged",
+  "img": "mowlem",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Mowlem",
+    "seen": "2026-12-13",
+    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
+   }
+  ],
+  "src": "The Mowlem",
+  "tier": "unknown",
+  "time": "7:30pm – 9pm",
+  "title": "The Complete Works of Jane Austen, Abridged",
+  "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/",
+  "venue": "The Mowlem, Swanage"
  }
 ]

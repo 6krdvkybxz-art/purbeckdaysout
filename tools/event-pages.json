@@ -9,6 +9,16 @@
   "id": "all-saints-carols",
   "last": "2026-12-21"
  },
+ "arne-biofluorescence-2027": {
+  "title": "Biofluorescence night walk at RSPB Arne",
+  "venue": "RSPB Arne, near Wareham",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A guided after-dark walk at Arne with UV torches, picking out fungi, lichens and minibeasts that glow under ultraviolet light.",
+  "tier": "high",
+  "id": "arne-biofluorescence-2027",
+  "last": "2027-03-12"
+ },
  "arne-family-birdwatch": {
   "title": "Family Big Garden Birdwatch Warm-up at RSPB Arne",
   "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
@@ -559,6 +569,17 @@
   "tier": "low",
   "id": "merry-durlston-walk",
   "last": "2026-12-20"
+ },
+ "mowlem-jane-austen-abridged": {
+  "title": "The Complete Works of Jane Austen, Abridged",
+  "venue": "The Mowlem, Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "img": "mowlem",
+  "desc": "Three actors race through every Jane Austen novel in 90 minutes in this quick-fire comedy, recommended for ages 14 and up.",
+  "tier": "unknown",
+  "id": "mowlem-jane-austen-abridged",
+  "last": "2027-03-11"
  },
  "mowlem-scrooge": {
   "title": "Scrooge",
