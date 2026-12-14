@@ -5605,5 +5605,61 @@
   "title": "The Complete Works of Jane Austen, Abridged",
   "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/",
   "venue": "The Mowlem, Swanage"
+ },
+ {
+  "about": "The Mowlem is screening Ebenezer in its main auditorium over three evenings in the quiet days after Christmas. It's the familiar story: on Christmas Eve the miserly businessman Ebenezer Scrooge is visited by three spirits, who take him through his past, present and future and give him one last chance to change his ways and make things right with the people he has wronged.\n\nThe film runs just under two hours, so it makes a good evening out with teenagers once the presents are opened. Showings start at 7pm and finish just before 9pm, so younger teens are home at a sensible hour.",
+  "ageBands": [
+   "12plus"
+  ],
+  "ages": "12A",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-14",
+   "default": "onsale",
+   "from": "The Mowlem",
+   "url": "https://themowlem.com/events/ebenezer/"
+  },
+  "booking": "https://themowlem.com/events/ebenezer/",
+  "cat": "shows",
+  "dateLinks": {
+   "2026-12-28": "https://themowlem.com/book/?instance=27001AHPHSDCGHGCCRQCHCPMCLLSSSQJG",
+   "2026-12-29": "https://themowlem.com/book/?instance=26601APLTNSPSGDPBRQVGGSRDMVBVVNQK",
+   "2026-12-30": "https://themowlem.com/book/?instance=26602ANRTCRVLJRSLLRQKRLHDLHCDCJQB"
+  },
+  "dates": [
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "desc": "A big-screen showing of Ebenezer, a 12A film of the Scrooge story, on three evenings between Christmas and New Year.",
+  "goodToKnow": [
+   "Rated 12A, so under-12s need to come with an adult",
+   "Book through the Mowlem's website; each evening has its own booking link",
+   "Shown in the Mowlem's main auditorium"
+  ],
+  "greatFor": [
+   "Teenagers",
+   "A post-Christmas evening out",
+   "Rainy days"
+  ],
+  "id": "mowlem-ebenezer",
+  "img": "mowlem",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Mowlem",
+    "seen": "2026-12-14",
+    "url": "https://themowlem.com/events/ebenezer/"
+   }
+  ],
+  "src": "The Mowlem",
+  "tier": "unknown",
+  "time": "7pm – 8:56pm",
+  "title": "Ebenezer",
+  "url": "https://themowlem.com/events/ebenezer/",
+  "venue": "The Mowlem, Swanage"
  }
 ]

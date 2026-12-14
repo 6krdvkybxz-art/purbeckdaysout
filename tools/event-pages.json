@@ -570,6 +570,17 @@
   "id": "merry-durlston-walk",
   "last": "2026-12-20"
  },
+ "mowlem-ebenezer": {
+  "title": "Ebenezer",
+  "venue": "The Mowlem, Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "img": "mowlem",
+  "desc": "A big-screen showing of Ebenezer, a 12A film of the Scrooge story, on three evenings between Christmas and New Year.",
+  "tier": "unknown",
+  "id": "mowlem-ebenezer",
+  "last": "2026-12-30"
+ },
  "mowlem-jane-austen-abridged": {
   "title": "The Complete Works of Jane Austen, Abridged",
   "venue": "The Mowlem, Swanage",
