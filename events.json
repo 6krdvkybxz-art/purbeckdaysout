@@ -5661,5 +5661,105 @@
   "title": "Ebenezer",
   "url": "https://themowlem.com/events/ebenezer/",
   "venue": "The Mowlem, Swanage"
+ },
+ {
+  "about": "Bottlenose dolphins are regularly seen from the cliffs at Durlston, and in this session a ranger introduces children to the lives of the dolphins off the headland. It starts in the Learning Centre and mixes games and crafts with time outside, so it's a hands-on hour rather than a talk.\n\nIt's a good way to fill a morning between Christmas and New Year, and you can carry on afterwards with the Christmas elf trail or the insect exhibition in the castle, which are both on the same day.",
+  "ageBands": [
+   "5to11"
+  ],
+  "ages": "Children, with an adult",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-15",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
+  },
+  "booking": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030",
+  "cat": "outdoors",
+  "dates": [
+   "2026-12-31"
+  ],
+  "desc": "A ranger-led hour for children about the Durlston dolphins, with games and crafts inside and out.",
+  "goodToKnow": [
+   "Booking is required; book on Durlston's website",
+   "Children must be accompanied by an adult",
+   "Part of the session is outdoors, so dress for the weather and wear comfortable shoes"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "Young wildlife fans",
+   "A morning out between Christmas and New Year"
+  ],
+  "id": "durlston-dolphins-deep-blue",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per child",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-15",
+    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 11:30am",
+  "title": "Dolphins and the Deep Blue Sea",
+  "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Every year the National Theatre commissions new plays for youth theatres to stage, and The Swanage School's drama students bring theirs to the Mowlem's main auditorium. This year it's Scissors by Sophie Swithinbank: it's mufti day in 2005, Billie's planned outfit is in the wash, and the one she throws on gets her asked out by a boy on the bus.\n\nThe play follows her through a jittery school day, with a chorus voicing the thoughts in her head, and looks at the moment girls first start worrying about how they look. It's a good one to see with teenagers, especially if they know someone in the cast.",
+  "ageBands": [
+   "12plus"
+  ],
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-15",
+   "default": "onsale",
+   "from": "The Mowlem",
+   "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
+  },
+  "booking": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/",
+  "cat": "shows",
+  "dateLinks": {
+   "2027-03-25": "https://themowlem.com/book/?instance=27801AGBRBTMKNGSLNDRVNGSHQJPSLPHH"
+  },
+  "dates": [
+   "2027-03-25"
+  ],
+  "desc": "Students from The Swanage School perform Scissors, a new play about a teenager's first date, as part of the National Theatre's Connections scheme.",
+  "goodToKnow": [
+   "Book through the Mowlem's website",
+   "Performed by students of The Swanage School",
+   "Deals with teenage body image"
+  ],
+  "greatFor": [
+   "Teenagers",
+   "Supporting local young performers",
+   "Rainy evenings"
+  ],
+  "id": "swanage-school-scissors",
+  "img": "mowlem",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Mowlem",
+    "seen": "2026-12-15",
+    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
+   }
+  ],
+  "src": "The Mowlem",
+  "tier": "unknown",
+  "time": "7pm",
+  "title": "Scissors",
+  "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/",
+  "venue": "The Mowlem, Swanage"
  }
 ]
