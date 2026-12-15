@@ -67,11 +67,11 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "limited",
-   "note": "Most Father Christmas slots are fully booked (10am to 1pm and 3pm); the 2pm, 2:30pm, 3:30pm, 4pm and 4:30pm slots still had places."
+   "note": "Most Father Christmas slots are fully booked; the 10am, 2:30pm, 4pm and 4:30pm slots still had places."
   },
   "booking": "https://www.swanagepiertrust.com/father-christmas-bookings",
   "ageBands": [
@@ -151,13 +151,13 @@
   ],
   "dateInfo": {
    "2026-12-13": "Visits 10am – 5pm · the 4:30pm slot is fully booked",
-   "2026-12-19": "Visits 10am – 5pm · the 11am and 4:30pm slots are fully booked",
+   "2026-12-19": "Visits 10am – 5pm · the 11am, 11:30am and 4:30pm slots are fully booked",
    "2026-12-21": "Visits 10:30am – 4pm",
    "2026-12-22": "Visits 10:30am – 4pm",
    "2026-12-23": "Visits 10:30am – 4pm"
   },
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings",
    "default": "onsale"
@@ -233,7 +233,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
    "note": "Every remaining date had seats when we checked; the busiest trains are the 3:30pm on 19 Dec and the 2pm on Christmas Eve.",
@@ -326,7 +326,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/christmas-carol-trains",
    "onSale": [
@@ -1149,7 +1149,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/enchanted-gardens-light-trail-winter-2026",
    "onSale": [
@@ -1247,7 +1247,7 @@
   ],
   "img": "blue-pool",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Blue Pool",
    "url": "https://bluepooltearooms.co.uk/visit-santa/",
    "default": "limited",
@@ -1587,7 +1587,7 @@
   "site": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "booking": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/have-a-very-merry-durlston-guided-walk--20-12-2026-1130",
    "default": "onsale"
@@ -1710,7 +1710,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1792,7 +1792,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1857,7 +1857,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -2056,7 +2056,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -2114,7 +2114,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -2480,7 +2480,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -2547,7 +2547,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -2608,7 +2608,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/festive-fun-with-peppa-pig/",
    "default": "onsale"
@@ -2817,7 +2817,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Eventbrite",
    "url": "https://www.eventbrite.co.uk/e/woodland-light-trail-tickets-1998635674103",
    "note": "Every remaining evening was open for booking except Sun 13 Dec, which isn't offered on Eventbrite. No refunds within 14 days, but bookings move to another date if bad weather cancels an evening.",
@@ -2888,7 +2888,7 @@
    "Most of the farm is under cover, and Annual Passes are valid for admission"
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "limited",
@@ -2965,7 +2965,7 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
@@ -3083,7 +3083,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -3446,7 +3446,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Fatsoma",
    "note": "Seats are left in every tier at both performances, but the accessibility tickets have sold out.",
@@ -3549,7 +3549,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -3668,7 +3668,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3721,7 +3721,7 @@
   "ages": "All ages",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3774,7 +3774,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3839,7 +3839,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -3891,7 +3891,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -3945,7 +3945,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4000,7 +4000,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -4053,7 +4053,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -4158,7 +4158,7 @@
   "ages": "1–5",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-15",
    "from": "Careys Secret Garden",
    "onSale": [],
    "url": "https://www.careyssecretgarden.co.uk/products/parent-toddler-groups-friday-mornings",
@@ -4255,7 +4255,7 @@
   "about": "To mark the winter solstice and 25 years of the Jurassic Coast as a World Heritage Site, the Lulworth Estate is holding a lantern procession at the Cove. In the afternoon there's a lantern-making session at the visitor centre with all the materials supplied, or you can bring a lantern of your own.\n\nEveryone gathers at the Doll's House, where there are hot drinks and festive treats, and at 5:30pm the procession walks down to the beach and, weather permitting, over the hill towards Stair Hole. It's a short, peaceful hour out in the dark with a trail of lights along the shore.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Eventbrite",
    "note": "Free procession places could be reserved on Eventbrite; lantern-making spaces are limited.",
@@ -4409,7 +4409,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -5562,7 +5562,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -5614,7 +5614,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
