@@ -1051,6 +1051,16 @@
   "id": "swanbrook-carols",
   "last": "2026-12-15"
  },
+ "swanbrook-kids-christmas-party": {
+  "title": "Kids' Christmas Party at The Swanbrook",
+  "venue": "The Swanbrook, Swanage",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "An early-evening Christmas party for children, with party games and prizes, festive food, children's entertainers and a visit from Santa with a small present.",
+  "tier": "low",
+  "id": "swanbrook-kids-christmas-party",
+  "last": "2026-12-21"
+ },
  "tank-museum-bump-baby-toddler-2027": {
   "title": "Bump, Baby & Toddler Day at the Tank Museum",
   "venue": "The Tank Museum, Bovington",
