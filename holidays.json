@@ -1,0 +1,32 @@
+[
+ {
+  "label": "Christmas holidays",
+  "from": "2026-12-19",
+  "to": "2027-01-03",
+  "note": "Most Isle of Wight schools break up on Fri 18 Dec and go back on Mon 4 Jan. Check your own school's dates."
+ },
+ {
+  "label": "February half term",
+  "from": "2027-02-13",
+  "to": "2027-02-21",
+  "note": "Most Isle of Wight schools break up on Fri 12 Feb and go back on Mon 22 Feb. Check your own school's dates."
+ },
+ {
+  "label": "Easter holidays",
+  "from": "2027-03-26",
+  "to": "2027-04-11",
+  "note": "Most Isle of Wight schools break up on Thu 25 Mar (Good Friday is 26 Mar) and go back on Mon 12 Apr. Check your own school's dates."
+ },
+ {
+  "label": "May half term",
+  "from": "2027-05-29",
+  "to": "2027-06-06",
+  "note": "Most Isle of Wight schools break up on Fri 28 May and go back on Mon 7 Jun. Check your own school's dates."
+ },
+ {
+  "label": "Summer holidays",
+  "from": "2027-07-29",
+  "to": "2027-08-31",
+  "note": "Most Isle of Wight schools break up on Wed 28 Jul and go back in early September. Check your own school's dates."
+ }
+]
