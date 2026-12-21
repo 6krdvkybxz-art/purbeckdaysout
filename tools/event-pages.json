@@ -603,6 +603,17 @@
   "id": "mowlem-jane-austen-abridged",
   "last": "2027-03-11"
  },
+ "mowlem-jumanji-open-world": {
+  "title": "Jumanji: Open World",
+  "venue": "The Mowlem, Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "img": "mowlem",
+  "desc": "The new Jumanji adventure on the big screen at the Mowlem, with an afternoon showing on the Monday as well as evening ones.",
+  "tier": "unknown",
+  "id": "mowlem-jumanji-open-world",
+  "last": "2027-01-27"
+ },
  "mowlem-scrooge": {
   "title": "Scrooge",
   "venue": "The Mowlem, Swanage",
@@ -1062,11 +1073,11 @@
   "last": "2026-12-21"
  },
  "tank-museum-bump-baby-toddler-2027": {
-  "title": "Bump, Baby & Toddler Day at the Tank Museum",
+  "title": "Bump, Baby & Toddler Day at the Tank Museum (cancelled)",
   "venue": "The Tank Museum, Bovington",
   "area": "wareham",
   "cat": "heritage",
-  "desc": "A half-price day at the Tank Museum for parents-to-be and families with under-3s, with a nearly-new sale, talks and toddler activities.",
+  "desc": "Cancelled: the Tank Museum has called off its 2027 day for parents-to-be and families with under-3s while it stays closed for roof repairs.",
   "tier": "low",
   "id": "tank-museum-bump-baby-toddler-2027",
   "last": "2027-01-24"
