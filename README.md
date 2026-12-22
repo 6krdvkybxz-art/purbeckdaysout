@@ -11,6 +11,7 @@ The guide is kept up to date in a private claude.ai artifact (the back office, w
 | `index.html` | The public page, built from the private page by `tools/build_public.py`, with event details for search engines and this week's listings written in |
 | `sitemap.xml`, `robots.txt` | For search engines; rebuilt with the page |
 | `events.json`, `holidays.json`, `images.json` | Listings, school holidays and photo credits |
+| `weather.json` | The week's forecast (Open-Meteo), fetched by `tools/weather.py` on every build; it orders each day's events, indoor first when wet and outdoor first when dry |
 | `hero/`, `img/` | Header photos and event photos (openly licensed, credited on the page) |
 | `site.json` | Domain and the address suggestions are emailed to (blank hides the suggestion form) |
 | `CNAME`, `.nojekyll` | GitHub Pages settings |

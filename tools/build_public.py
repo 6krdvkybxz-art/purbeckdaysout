@@ -13,7 +13,7 @@ suggestion form sent by email (or hidden while no address is set in site.json).
 Every replacement is checked, so a change to the source page stops the build instead
 of quietly publishing something broken.
 """
-import json, re, sys, html, os, subprocess, datetime
+import json, re, sys, html, os, subprocess, datetime, importlib.util
 from zoneinfo import ZoneInfo
 
 src, out, cfg_path = sys.argv[1:4]
@@ -209,6 +209,57 @@ if nl_action:
 ''', 1)
 
 
+# 3d. Weather: each day's heading shows the forecast, and that day's events are ordered to suit it
+#     (indoor first when it's wet, outdoor first when it's dry). Fetched afresh on every build.
+def tool(name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(os.path.dirname(os.path.abspath(__file__)), name + ".py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod
+
+weather = tool("weather").refresh(os.path.dirname(os.path.abspath(out)))
+page = once('  function dayHead(d) {', '  const WEATHER = ' + json.dumps(weather["days"], ensure_ascii=False).replace("</", "<\\/") + ''';
+  const WX_ICONS = {
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
+    part: '<path d="M8 3v1.5M3.5 7.5H5M4.8 4.3l1 1M11.2 4.3l-1 1M5.5 9.5a3 3 0 1 1 5-3"/><path d="M8 19h9a3.5 3.5 0 0 0 .4-7A5 5 0 0 0 8 12.5 3.3 3.3 0 0 0 8 19z"/>',
+    cloud: '<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6.3 11 3.5 3.5 0 0 0 7 18z"/>',
+    rain: '<path d="M7 14h10a4 4 0 0 0 .5-8A6 6 0 0 0 6.3 7 3.5 3.5 0 0 0 7 14z"/><path d="M8 17l-1 3M12.5 17l-1 3M17 17l-1 3"/>',
+    snow: '<path d="M7 14h10a4 4 0 0 0 .5-8A6 6 0 0 0 6.3 7 3.5 3.5 0 0 0 7 14z"/><path d="M8 18h.01M12 18h.01M16 18h.01M10 21h.01M14 21h.01"/>',
+    wind: '<path d="M3 9h11a2.5 2.5 0 1 0-2.5-2.5M3 13h15a2.5 2.5 0 1 1-2.5 2.5M3 17h7a2 2 0 1 1-2 2"/>',
+    moon: '<path d="M19 14.5A7.5 7.5 0 0 1 9.5 5 7.5 7.5 0 1 0 19 14.5z"/>'
+  };
+  // 0 for events that suit the day's weather (and aren't sold out), 1 for the rest; all 0 when the forecast favours neither
+  function wxRank(ev, d) {
+    const f = has(WEATHER, d) ? WEATHER[d].favour : "";
+    return f ? (ev.indoor === (f === "in") && statusOf(ev, d) !== "soldout" ? 0 : 1) : 0;
+  }
+  // The small forecast beside a day's heading; says what comes first when that matters (evs: the day's events)
+  function wxTag(d, evs) {
+    if (!has(WEATHER, d)) return null;
+    const w = WEATHER[d], ranks = new Set(evs.map(e => wxRank(e, d))), mixed = ranks.size > 1;
+    const s = h("span", { class: "wx" });
+    s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (WX_ICONS[w.icon] || WX_ICONS.cloud) + "</svg>";
+    s.append(h("span", { class: "sr" }, "Forecast: "), w.label + ", " + w.temp + "\\u00b0C" + (mixed ? " \\u00b7 " + (w.favour === "in" ? "indoor" : "outdoor") + " first" : ""));
+    return s;
+  }
+  function dayHead(d) {''', page)
+page = once('return a.occ[0].localeCompare(b.occ[0]) || a.mins - b.mins',
+            'return a.occ[0].localeCompare(b.occ[0]) || wxRank(a.ev, a.occ[0]) - wxRank(b.ev, b.occ[0]) || a.mins - b.mins', page)
+page = once('return oa - ob || (oa ?', 'return oa - ob || (oa ? 0 : wxRank(a.ev, start) - wxRank(b.ev, start)) || (oa ?', page)
+page = once('.sort((x, y) => startMins(x.ev, d) - startMins(y.ev, d));',
+            '.sort((x, y) => wxRank(x.ev, d) - wxRank(y.ev, d) || startMins(x.ev, d) - startMins(y.ev, d));', page)
+page = once('h("h2", { class: "day-head" }, dayHead(d))',
+            'h("h2", { class: "day-head" }, h("span", {}, dayHead(d)), wxTag(d, (fresh.length ? fresh : also).map(r => r.ev)))', page)
+page = once('.day-head:first-child { margin-top: 0; }',
+            '.day-head:first-child { margin-top: 0; }\n'
+            '.wx { display: inline-flex; align-items: center; gap: 5px; font-family: var(--font-body); font-weight: 400; font-size: 14px; color: var(--muted); }\n'
+            '.wx svg { width: 17px; height: 17px; flex: none; }\n'
+            '@media (max-width: 559px) { .day-head { flex-wrap: wrap; gap: 3px 12px; } }', page)
+if weather["days"]:
+    page = once('<p class="credit" id="hero-credit"></p>',
+                '<p class="credit">Weather forecast by <a href="https://open-meteo.com/">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>'
+                '<p class="credit" id="hero-credit"></p>', page)
+
+
 # 4. Search engines: event details (schema.org JSON-LD), sitemap.xml, robots.txt
 site_dir = os.path.dirname(os.path.abspath(out))
 base = f"https://{domain}/"
@@ -281,9 +332,7 @@ def iso_days(ev):
 def https(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
-import importlib.util
-_spec = importlib.util.spec_from_file_location("event_pages", os.path.join(os.path.dirname(os.path.abspath(__file__)), "event_pages.py"))
-event_pages = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(event_pages)
+event_pages = tool("event_pages")
 
 def organizer(ev):
     """The organiser named in the event's sources, or else the venue hosting it."""
