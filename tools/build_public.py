@@ -232,13 +232,13 @@ page = once('  function dayHead(d) {', '  const WEATHER = ' + json.dumps(weather
     const f = has(WEATHER, d) ? WEATHER[d].favour : "";
     return f ? (ev.indoor === (f === "in") && statusOf(ev, d) !== "soldout" ? 0 : 1) : 0;
   }
-  // The small forecast beside a day's heading; says what comes first when that matters (evs: the day's events)
-  function wxTag(d, evs) {
+  // The small forecast beside a day's heading
+  function wxTag(d) {
     if (!has(WEATHER, d)) return null;
-    const w = WEATHER[d], ranks = new Set(evs.map(e => wxRank(e, d))), mixed = ranks.size > 1;
+    const w = WEATHER[d];
     const s = h("span", { class: "wx" });
     s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (WX_ICONS[w.icon] || WX_ICONS.cloud) + "</svg>";
-    s.append(h("span", { class: "sr" }, "Forecast: "), w.label + ", " + w.temp + "\\u00b0C" + (mixed ? " \\u00b7 " + (w.favour === "in" ? "indoor" : "outdoor") + " first" : ""));
+    s.append(h("span", { class: "sr" }, "Forecast: "), w.label + ", " + w.temp + "\\u00b0C");
     return s;
   }
   function dayHead(d) {''', page)
@@ -248,7 +248,7 @@ page = once('return oa - ob || (oa ?', 'return oa - ob || (oa ? 0 : wxRank(a.ev,
 page = once('.sort((x, y) => startMins(x.ev, d) - startMins(y.ev, d));',
             '.sort((x, y) => wxRank(x.ev, d) - wxRank(y.ev, d) || startMins(x.ev, d) - startMins(y.ev, d));', page)
 page = once('h("h2", { class: "day-head" }, dayHead(d))',
-            'h("h2", { class: "day-head" }, h("span", {}, dayHead(d)), wxTag(d, (fresh.length ? fresh : also).map(r => r.ev)))', page)
+            'h("h2", { class: "day-head" }, h("span", {}, dayHead(d)), wxTag(d))', page)
 page = once('.day-head:first-child { margin-top: 0; }',
             '.day-head:first-child { margin-top: 0; }\n'
             '.wx { display: inline-flex; align-items: center; gap: 5px; font-family: var(--font-body); font-weight: 400; font-size: 14px; color: var(--muted); }\n'
