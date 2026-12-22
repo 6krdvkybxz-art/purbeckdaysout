@@ -50,6 +50,16 @@
   "id": "bandstand-carols",
   "last": "2026-12-16"
  },
+ "bandstand-carols-rearranged": {
+  "title": "Carols on the Bandstand (new date)",
+  "venue": "The Bandstand, Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "Swanage Town Band's outdoor carol evening, moved to the night before Christmas Eve. Song sheets are handed out so everyone can join in.",
+  "tier": "free",
+  "id": "bandstand-carols-rearranged",
+  "last": "2026-12-23"
+ },
  "belvedere-singers": {
   "title": "Belvedere Singers Christmas concert",
   "venue": "St Mary's Church, Church Hill, Swanage",
@@ -411,6 +421,26 @@
   "tier": "high",
   "id": "fp-daytime-christmas",
   "last": "2026-12-23"
+ },
+ "fp-easter-2027": {
+  "title": "Easter at Farmer Palmer's",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Easter egg hunts over the bank holiday weekend and a water-pistol tractor ride against the Bandit Bunnies through the holidays.",
+  "tier": "unknown",
+  "id": "fp-easter-2027",
+  "last": "2027-04-11"
+ },
+ "fp-mothers-day-2027": {
+  "title": "Mother's Day weekend at Farmer Palmer's",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A quarter off admission at the farm park over the Mother's Day weekend, with afternoon tea if you want to make a treat of it.",
+  "tier": "unknown",
+  "id": "fp-mothers-day-2027",
+  "last": "2027-03-07"
  },
  "fp-twilight": {
   "title": "Twilight Christmas at Farmer Palmer's",
@@ -803,7 +833,7 @@
   "area": "swanage",
   "cat": "trains",
   "img": "swanage-railway",
-  "desc": "Five steam and diesel locomotives haul passenger and freight trains along the heritage line across the weekend.",
+  "desc": "Three steam engines, two diesels and a bubble car keep trains running all day, with a rare shuttle down to the River Frome.",
   "tier": "unknown",
   "id": "railway-winter-warmup",
   "last": "2027-01-03"
@@ -1030,6 +1060,16 @@
   "id": "swanage-ghost-walks",
   "last": "2027-04-18"
  },
+ "swanage-lookout-tea-cake": {
+  "title": "New Year's Day tea and cake at the Lookout",
+  "venue": "Swanage Coastwatch Lookout, Peveril Point",
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Swanage Coastwatch serves hot drinks and cake on New Year's Day, a good halfway stop on a walk round Peveril Point.",
+  "tier": "free",
+  "id": "swanage-lookout-tea-cake",
+  "last": "2027-01-01"
+ },
  "swanage-school-hadestown": {
   "title": "Hadestown: Teen Edition",
   "venue": "The Mowlem, Swanage",
@@ -1051,6 +1091,16 @@
   "tier": "unknown",
   "id": "swanage-school-scissors",
   "last": "2027-03-25"
+ },
+ "swanage-urc-candlelight-carols": {
+  "title": "Carols by Candlelight at Swanage URC",
+  "venue": "Swanage United Reformed Church",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
+  "tier": "unknown",
+  "id": "swanage-urc-candlelight-carols",
+  "last": "2026-12-24"
  },
  "swanbrook-carols": {
   "title": "Christmas carols at The Swanbrook",
@@ -1091,6 +1141,16 @@
   "tier": "unknown",
   "id": "tank-museum-spring-model-show-2027",
   "last": "2027-02-07"
+ },
+ "tank-museum-tank-zoo-2027": {
+  "title": "February half term: Tank Zoo",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "A half-term week of forest-animal trails, games, dressing up and soft play among the tanks at Bovington.",
+  "tier": "high",
+  "id": "tank-museum-tank-zoo-2027",
+  "last": "2027-02-21"
  },
  "the-hub-opening": {
   "title": "The Hub grand opening",

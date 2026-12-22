@@ -780,67 +780,68 @@
   ]
  },
  {
-  "area": "swanage",
-  "cat": "trains",
-  "dates": [
-   "2027-01-02",
-   "2027-01-03"
-  ],
-  "desc": "Five steam and diesel locomotives haul passenger and freight trains along the heritage line across the weekend.",
-  "id": "railway-winter-warmup",
-  "indoor": false,
-  "pick": false,
-  "price": "See listing",
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "See listing",
-  "title": "Swanage Railway Winter Warm-Up",
-  "url": "https://www.swanage.events/swanage-railway-winter-warm-up/",
-  "venue": "Swanage Railway",
-  "about": "Swanage Railway starts the new year with a busy weekend on the line. Steam and diesel locomotives take turns hauling passenger and freight trains between Swanage, Harman's Cross, Corfe Castle and Norden, so there's always something on the move.\n\nIt's a good one for train-mad children who've had their fill of Christmas, and for anyone who missed the Santa specials.",
-  "greatFor": [
-   "Train-loving children",
-   "Shaking off the post-Christmas lull"
-  ],
-  "goodToKnow": [
-   "Five locomotives in use over the weekend, a mix of steam and diesel",
-   "Footplate rides on Eddystone can be booked separately",
-   "Corfe Castle station is handy for a walk up to the castle"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/swanage-railway-winter-warm-up/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Railway",
-    "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
-    "kind": "organiser",
-    "seen": "2026-12-05"
-   }
-  ],
-  "img": "swanage-railway",
-  "site": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
-  "booking": "https://www.swanagerailway.co.uk/book-travel-tickets",
+  "about": "Swanage Railway starts the new year with a busy weekend on the line. Three steam locomotives, two diesels and the single-carriage 'bubble car' are due to run each day, so there's something coming or going at Swanage, Harman's Cross, Corfe Castle and Norden from morning until late afternoon.\n\nThe bubble car runs a shuttle to the River Frome, a stretch of line passenger trains don't often use, with big windows for watching the countryside go by. It's a good one for train-mad children who've had their fill of Christmas.",
   "ageBands": [
    "under5",
    "5to11",
    "12plus"
   ],
+  "area": "swanage",
   "availability": {
    "checked": "2026-12-22",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
    "default": "onsale"
-  }
+  },
+  "booking": "https://www.swanagerailway.co.uk/book-travel-tickets",
+  "cat": "trains",
+  "dates": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "desc": "Three steam engines, two diesels and a bubble car keep trains running all day, with a rare shuttle down to the River Frome.",
+  "goodToKnow": [
+   "Book standard travel tickets on the railway's website",
+   "Several trains have a buffet car",
+   "Brake van rides can be booked too, for ages 13 and up, and need a travel ticket as well",
+   "Footplate rides on Eddystone are booked separately"
+  ],
+  "greatFor": [
+   "Train-loving children",
+   "Shaking off the post-Christmas lull"
+  ],
+  "id": "railway-winter-warmup",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "site": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-03",
+    "url": "https://www.swanage.events/swanage-railway-winter-warm-up/"
+   },
+   {
+    "kind": "news",
+    "name": "Swanage News",
+    "seen": "2026-12-03",
+    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-05",
+    "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "Trains from Swanage 9:20am – 4:45pm",
+  "title": "Swanage Railway Winter Warm-Up",
+  "url": "https://www.swanage.events/swanage-railway-winter-warm-up/",
+  "venue": "Swanage Railway"
  },
  {
   "area": "swanage",
@@ -3976,5 +3977,264 @@
   "title": "Jumanji: Open World",
   "url": "https://themowlem.com/events/jumanji-open-world/",
   "venue": "The Mowlem, Swanage"
+ },
+ {
+  "about": "Swanage Town Band plays Christmas carols at the town's old bandstand while everyone gathers round and sings. Song sheets are provided, so nobody has to remember the second verse, and children can make as much noise as they like.\n\nIt was due to happen the week before but was moved because of rain, so it now falls on the evening before Christmas Eve. Bring torches for the children to hold: they help with reading the words and add to the look of the thing.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "shows",
+  "dates": [
+   "2026-12-23"
+  ],
+  "desc": "Swanage Town Band's outdoor carol evening, moved to the night before Christmas Eve. Song sheets are handed out so everyone can join in.",
+  "goodToKnow": [
+   "Free, with donations welcome",
+   "Song sheets provided",
+   "Wrap up warm and bring a torch"
+  ],
+  "greatFor": [
+   "All ages singing together",
+   "A free festive evening"
+  ],
+  "id": "bandstand-carols-rearranged",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · donations welcome",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/carols-on-the-bandstand/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "6:30pm",
+  "title": "Carols on the Bandstand (new date)",
+  "url": "https://www.swanage.events/carols-on-the-bandstand/",
+  "venue": "The Bandstand, Swanage"
+ },
+ {
+  "about": "Swanage United Reformed Church opens its doors on Christmas Eve for an evening of carols sung by candlelight. Everyone is welcome, whether or not you usually go to church.\n\nThe early evening start gives older children something to do once the excitement has really set in, and it's a calm way to spend part of Christmas Eve before stockings go up. Being indoors, it doesn't depend on the weather either.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
+  "goodToKnow": [
+   "All are welcome",
+   "The listing asks people to come along from 6:30pm"
+  ],
+  "greatFor": [
+   "Primary-age children and up",
+   "A calm Christmas Eve outing"
+  ],
+  "id": "swanage-urc-candlelight-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "6:30pm",
+  "title": "Carols by Candlelight at Swanage URC",
+  "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/",
+  "venue": "Swanage United Reformed Church"
+ },
+ {
+  "about": "Swanage Coastwatch volunteers put on tea and cake every New Year's Day. You walk the coast paths around Peveril Point and the Downs, taking in the views along the coast, then stop for a hot drink and a choice of cakes.\n\nThe promise of cake is a handy way to get children out for the first walk of the year, and it's close enough to town for short legs. There are vegan and gluten-free cakes too.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "dates": [
+   "2027-01-01"
+  ],
+  "desc": "Swanage Coastwatch serves hot drinks and cake on New Year's Day, a good halfway stop on a walk round Peveril Point.",
+  "goodToKnow": [
+   "Donations welcomed",
+   "Vegan and gluten-free options available",
+   "The Lookout is reached on foot, so allow time for the walk"
+  ],
+  "greatFor": [
+   "A New Year's Day leg-stretch",
+   "Children who walk better with cake ahead",
+   "Grandparents"
+  ],
+  "id": "swanage-lookout-tea-cake",
+  "indoor": false,
+  "pick": false,
+  "price": "Donations welcomed",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "10:30am – 3pm",
+  "title": "New Year's Day tea and cake at the Lookout",
+  "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/",
+  "venue": "Swanage Coastwatch Lookout, Peveril Point"
+ },
+ {
+  "about": "For half term the Tank Museum mixes animals in with the armour. Children follow a Tank Forest Trail round the halls, finding out about forest animals and taking on challenges, with a prize at the end.\n\nThere are hands-on activities, games and dressing up in each hall, colouring stations, and a tank-shaped soft play for ages 3 to 11 next to the café. With around 300 vehicles to look at as well, the museum suggests allowing four to five hours.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "A half-term week of forest-animal trails, games, dressing up and soft play among the tanks at Bovington.",
+  "goodToKnow": [
+   "Booking online is 20% cheaper than paying at the door",
+   "Standard tickets come with a free annual pass",
+   "Socks needed for the soft play",
+   "The museum is closed while its roof is repaired, so check it has reopened before booking"
+  ],
+  "greatFor": [
+   "Rainy half-term days",
+   "Primary-age children",
+   "Tank and machine fans"
+  ],
+  "id": "tank-museum-tank-zoo-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Online: adults £19.80, children (4–17) £8, family of four £47.96 · under-4s free",
+  "range": {
+   "from": "2027-02-13",
+   "to": "2027-02-21"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-22",
+    "url": "https://tankmuseum.org/events/feb-half-term"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tbc": true,
+  "tier": "high",
+  "time": "10am – 4pm",
+  "title": "February half term: Tank Zoo",
+  "url": "https://tankmuseum.org/events/feb-half-term",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "Farmer Palmer's knocks a quarter off admission for the whole Mother's Day weekend. It's an ordinary farm park day in the best sense: animals to meet, and indoor and outdoor play to wear everyone out.\n\nThe farm is also offering afternoon tea, so mums and grandmothers can sit down with a cake while the children charge about. It's a more relaxed plan with little ones than a smart lunch.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-06",
+   "2027-03-07"
+  ],
+  "desc": "A quarter off admission at the farm park over the Mother's Day weekend, with afternoon tea if you want to make a treat of it.",
+  "goodToKnow": [
+   "Book admission online",
+   "There's indoor play as well as outdoor",
+   "Full details are due on the farm's website nearer the time"
+  ],
+  "greatFor": [
+   "Toddlers and young children",
+   "Mums and grandmothers"
+  ],
+  "id": "fp-mothers-day-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "25% off admission",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2026-12-22",
+    "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Mother's Day weekend at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "The Easter Bunny has been locked up by the Bandit Bunnies, and it's up to the children to get them out. They climb aboard the tractor and trailer, are handed water pistols and set off across the farm, and should expect to be squirted back.\n\nOver the Easter weekend there's a daily egg hunt too, with chocolate and sweets to find and 20 golden tickets hidden among them. The usual animal timetable carries on around it all.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "dateInfo": {
+   "2027-03-26": "Easter egg hunt at 2:30pm",
+   "2027-03-27": "Easter egg hunt at 2:30pm",
+   "2027-03-28": "Easter egg hunt at 2:30pm",
+   "2027-03-29": "Easter egg hunt at 2:30pm"
+  },
+  "desc": "Easter egg hunts over the bank holiday weekend and a water-pistol tractor ride against the Bandit Bunnies through the holidays.",
+  "goodToKnow": [
+   "Pre-booking is essential, including for Annual Pass holders",
+   "The egg hunt is included in admission; bring a small basket or bag",
+   "A change of clothes is handy for the water-pistol ride"
+  ],
+  "greatFor": [
+   "Toddlers and young children",
+   "Easter holiday days out"
+  ],
+  "id": "fp-easter-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Farm admission · tractor ride £2.50 each",
+  "range": {
+   "from": "2027-03-26",
+   "to": "2027-04-11"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2026-12-22",
+    "url": "https://www.farmerpalmers.co.uk/events/easter/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "See listing for opening times",
+  "title": "Easter at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/easter/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
  }
 ]
