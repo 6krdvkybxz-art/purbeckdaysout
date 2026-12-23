@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-22T15:44+00:00",
+ "updated": "2026-12-23T10:57+00:00",
  "days": {
-  "2026-12-22": {
-   "label": "Sunny",
-   "icon": "sun",
-   "temp": 7,
-   "favour": "out"
-  },
   "2026-12-23": {
    "label": "Sunny",
    "icon": "sun",
@@ -22,26 +16,32 @@
   "2026-12-25": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 12,
+   "temp": 13,
    "favour": ""
   },
   "2026-12-26": {
-   "label": "Rain",
+   "label": "Light rain",
    "icon": "rain",
    "temp": 12,
    "favour": "in"
   },
   "2026-12-27": {
+   "label": "Sunny spells",
+   "icon": "part",
+   "temp": 10,
+   "favour": "out"
+  },
+  "2026-12-28": {
+   "label": "Dry, cloudy",
+   "icon": "cloud",
+   "temp": 11,
+   "favour": "out"
+  },
+  "2026-12-29": {
    "label": "Chance of rain",
    "icon": "cloud",
    "temp": 11,
    "favour": ""
-  },
-  "2026-12-28": {
-   "label": "Sunny spells",
-   "icon": "part",
-   "temp": 11,
-   "favour": "out"
   }
  }
 }
