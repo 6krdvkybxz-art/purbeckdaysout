@@ -7,7 +7,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Swanage Pier Trust",
    "url": "https://www.swanagepiertrust.com/father-christmas-bookings"
@@ -18,7 +18,7 @@
    "2026-12-13": "Visits 10am – 5pm · the 4:30pm slot is fully booked",
    "2026-12-19": "Visits 10am – 5pm · the 11am, 11:30am and 4:30pm slots are fully booked",
    "2026-12-21": "The booking page now only lists morning slots, 10:30am – 1pm",
-   "2026-12-23": "Visits 10:30am – 4pm · the 3:30pm slot is fully booked"
+   "2026-12-23": "Visits 10:30am – 4pm, with the festive marquee too · the 11am, 2:30pm, 3pm and 3:30pm slots are fully booked"
   },
   "dates": [
    "2026-12-13",
@@ -151,11 +151,14 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
-   "note": "Seats were left on every remaining date when we checked; the Christmas Eve 2pm train is nearly full.",
-   "default": "onsale"
+   "note": "Every train on 23 Dec had seats when we checked; on Christmas Eve only the 10:30am has plenty left.",
+   "default": "onsale",
+   "limited": [
+    "2026-12-24"
+   ]
   },
   "dateInfo": {
    "2026-12-06": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
@@ -166,7 +169,7 @@
    "2026-12-21": "Trains at 12pm, 1:45pm, 3:30pm, 5:15pm and 7pm",
    "2026-12-22": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
    "2026-12-23": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
-   "2026-12-24": "Trains at 10:30am, 12:15pm and 2pm · the 2pm is nearly full and the 12:15pm is filling up"
+   "2026-12-24": "Trains at 10:30am, 12:15pm and 2pm · the 12:15pm and 2pm are nearly full"
   },
   "dateLinks": {
    "2026-12-06": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=06/dec/26",
@@ -592,6 +595,12 @@
     "url": "https://www.therex.co.uk/",
     "kind": "organiser",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "The Rex",
+    "url": "https://www.therex.co.uk/whatson",
+    "kind": "organiser",
+    "seen": "2026-12-23"
    }
   ],
   "img": "rex-wareham",
@@ -599,7 +608,28 @@
    "under5",
    "5to11",
    "12plus"
-  ]
+  ],
+  "dateInfo": {
+   "2026-12-23": "Hexed (Disney animation) at 3pm",
+   "2026-12-24": "Hexed (Disney animation) at 3pm",
+   "2026-12-26": "Hexed (Disney animation) at 3pm",
+   "2026-12-28": "Hexed (Disney animation) at 3pm",
+   "2026-12-29": "Hexed (Disney animation) at 3pm",
+   "2026-12-30": "Hexed (Disney animation) at 3pm",
+   "2027-01-01": "The Cat in the Hat at 3pm",
+   "2027-01-02": "The Cat in the Hat at 3pm"
+  },
+  "dateLinks": {
+   "2026-12-23": "https://therex.admit-one.eu/seats/?perfCode=7523",
+   "2026-12-24": "https://therex.admit-one.eu/seats/?perfCode=7525",
+   "2026-12-26": "https://therex.admit-one.eu/seats/?perfCode=7527",
+   "2026-12-28": "https://therex.admit-one.eu/seats/?perfCode=7530",
+   "2026-12-29": "https://therex.admit-one.eu/seats/?perfCode=7532",
+   "2026-12-30": "https://therex.admit-one.eu/seats/?perfCode=7535",
+   "2027-01-01": "https://therex.admit-one.eu/seats/?perfCode=7546",
+   "2027-01-02": "https://therex.admit-one.eu/seats/?perfCode=7547"
+  },
+  "booking": "https://www.therex.co.uk/whatson"
  },
  {
   "id": "tyneham-xmas",
@@ -692,6 +722,12 @@
     "url": "https://www.theetchescollection.org/",
     "kind": "organiser",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "The Etches Collection",
+    "url": "https://www.theetchescollection.org/plan-your-visit",
+    "kind": "organiser",
+    "seen": "2026-12-23"
    }
   ],
   "img": "etches",
@@ -788,12 +824,12 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
+   "default": "onsale",
    "from": "Swanage Railway",
-   "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
-   "default": "onsale"
+   "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
   },
-  "booking": "https://www.swanagerailway.co.uk/book-travel-tickets",
+  "booking": "https://ngt.swanagerailway.co.uk/untimed/?templateId=224",
   "cat": "trains",
   "dates": [
    "2027-01-02",
@@ -834,6 +870,12 @@
     "name": "Swanage Railway",
     "seen": "2026-12-05",
     "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/event/winter-warm-up-swanage-railway/363234301/",
+    "kind": "listing",
+    "seen": "2026-12-23"
    }
   ],
   "src": "Swanage Events",
@@ -889,7 +931,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -1087,7 +1129,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1169,7 +1211,7 @@
    "2026-12-24": "10:30am"
   },
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scrooge/",
    "default": "onsale",
@@ -1234,7 +1276,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1391,7 +1433,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1449,7 +1491,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1517,7 +1559,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/father-christmas-experience-december-2026",
    "limited": [
@@ -1582,7 +1624,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1815,7 +1857,7 @@
    "Much of it is undercover, so it goes ahead in bad weather"
   ],
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "Farmer Palmer's",
    "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
    "default": "onsale",
@@ -1824,12 +1866,10 @@
     "2026-12-12",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
-   ],
-   "note": "22 Dec is still on sale and a few tickets have come back for 23 Dec.",
-   "limited": [
+    "2026-12-21",
     "2026-12-23"
-   ]
+   ],
+   "note": "The last evening, 23 Dec, has now sold out."
   },
   "booking": "https://www.farmerpalmers.co.uk/product-category/twilight-christmas-tickets/",
   "dateLinks": {
@@ -1846,10 +1886,7 @@
   "ageBands": [
    "under5",
    "5to11"
-  ],
-  "dateInfo": {
-   "2026-12-23": "Only the last few tickets remain"
-  }
+  ]
  },
  {
   "id": "durlston-elf-trail",
@@ -1942,7 +1979,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -2005,7 +2042,8 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
+  ],
+  "booking": "https://www.ticketsource.com/dorset-cider-farm/wassail-2027/e-laylpkv"
  },
  {
   "about": "Swanage Musical Theatre Company's spring show is Our House, set to the songs of Madness. On his 16th birthday, Camden lad Joe makes a split-second decision, and the story follows two versions of him, Good Joe and Bad Joe, down very different paths.\n\nIt's funny and fast-moving, with songs like Baggy Trousers, It Must Be Love and House of Fun that grown-ups will know, and the Saturday matinée makes it an easy outing with older children.",
@@ -2055,7 +2093,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -2116,7 +2154,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -2181,7 +2219,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -2233,7 +2271,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2287,7 +2325,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2342,7 +2380,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -2395,7 +2433,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2550,7 +2588,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -3043,6 +3081,12 @@
     "name": "Ents24",
     "seen": "2026-12-10",
     "url": "https://www.ents24.com/festival/camp-bestival-dorset-2027/7517565"
+   },
+   {
+    "name": "Camp Bestival",
+    "url": "https://dorset.campbestival.net/weekend-tickets/",
+    "kind": "organiser",
+    "seen": "2026-12-23"
    }
   ],
   "src": "Swanage Events",
@@ -3055,7 +3099,13 @@
    "under5",
    "5to11",
    "12plus"
-  ]
+  ],
+  "availability": {
+   "checked": "2026-12-23",
+   "from": "Camp Bestival",
+   "url": "https://dorset.campbestival.net/weekend-tickets/",
+   "default": "onsale"
+  }
  },
  {
   "about": "For eight days every summer Swanage Carnival fills the town with more than 100 events, nearly all free. The big ones are the carnival procession and the closing fireworks over the bay, and there's usually an air display too.\n\nIn between there's a showground at Sandpit Field with food stalls and children's fairground games, plus sand sculpture competitions, the wheelbarrow race, fun runs and a dog show. Everything raises money for local charities, and each year has its own fancy-dress theme.",
@@ -3417,7 +3467,13 @@
    "under5",
    "5to11",
    "12plus"
-  ]
+  ],
+  "availability": {
+   "checked": "2026-12-23",
+   "from": "Purbeck Valley Folk Festival",
+   "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
+   "default": "onsale"
+  }
  },
  {
   "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast.",
@@ -3719,7 +3775,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3771,7 +3827,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3827,7 +3883,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3875,7 +3931,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3928,7 +3984,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3979,216 +4035,6 @@
   "venue": "The Mowlem, Swanage"
  },
  {
-  "about": "Swanage Town Band plays Christmas carols at the town's old bandstand while everyone gathers round and sings. Song sheets are provided, so nobody has to remember the second verse, and children can make as much noise as they like.\n\nIt was due to happen the week before but was moved because of rain, so it now falls on the evening before Christmas Eve. Bring torches for the children to hold: they help with reading the words and add to the look of the thing.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-23"
-  ],
-  "desc": "Swanage Town Band's outdoor carol evening, moved to the night before Christmas Eve. Song sheets are handed out so everyone can join in.",
-  "goodToKnow": [
-   "Free, with donations welcome",
-   "Song sheets provided",
-   "Wrap up warm and bring a torch"
-  ],
-  "greatFor": [
-   "All ages singing together",
-   "A free festive evening"
-  ],
-  "id": "bandstand-carols-rearranged",
-  "indoor": false,
-  "pick": false,
-  "price": "Free · donations welcome",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-22",
-    "url": "https://www.swanage.events/carols-on-the-bandstand/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "6:30pm",
-  "title": "Carols on the Bandstand (new date)",
-  "url": "https://www.swanage.events/carols-on-the-bandstand/",
-  "venue": "The Bandstand, Swanage"
- },
- {
-  "about": "Swanage United Reformed Church opens its doors on Christmas Eve for an evening of carols sung by candlelight. Everyone is welcome, whether or not you usually go to church.\n\nThe early evening start gives older children something to do once the excitement has really set in, and it's a calm way to spend part of Christmas Eve before stockings go up. Being indoors, it doesn't depend on the weather either.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
-  "goodToKnow": [
-   "All are welcome",
-   "The listing asks people to come along from 6:30pm"
-  ],
-  "greatFor": [
-   "Primary-age children and up",
-   "A calm Christmas Eve outing"
-  ],
-  "id": "swanage-urc-candlelight-carols",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-22",
-    "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "6:30pm",
-  "title": "Carols by Candlelight at Swanage URC",
-  "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/",
-  "venue": "Swanage United Reformed Church"
- },
- {
-  "about": "Swanage Coastwatch volunteers put on tea and cake every New Year's Day. You walk the coast paths around Peveril Point and the Downs, taking in the views along the coast, then stop for a hot drink and a choice of cakes.\n\nThe promise of cake is a handy way to get children out for the first walk of the year, and it's close enough to town for short legs. There are vegan and gluten-free cakes too.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "dates": [
-   "2027-01-01"
-  ],
-  "desc": "Swanage Coastwatch serves hot drinks and cake on New Year's Day, a good halfway stop on a walk round Peveril Point.",
-  "goodToKnow": [
-   "Donations welcomed",
-   "Vegan and gluten-free options available",
-   "The Lookout is reached on foot, so allow time for the walk"
-  ],
-  "greatFor": [
-   "A New Year's Day leg-stretch",
-   "Children who walk better with cake ahead",
-   "Grandparents"
-  ],
-  "id": "swanage-lookout-tea-cake",
-  "indoor": false,
-  "pick": false,
-  "price": "Donations welcomed",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-22",
-    "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "10:30am – 3pm",
-  "title": "New Year's Day tea and cake at the Lookout",
-  "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/",
-  "venue": "Swanage Coastwatch Lookout, Peveril Point"
- },
- {
-  "about": "For half term the Tank Museum mixes animals in with the armour. Children follow a Tank Forest Trail round the halls, finding out about forest animals and taking on challenges, with a prize at the end.\n\nThere are hands-on activities, games and dressing up in each hall, colouring stations, and a tank-shaped soft play for ages 3 to 11 next to the café. With around 300 vehicles to look at as well, the museum suggests allowing four to five hours.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "wareham",
-  "cat": "heritage",
-  "desc": "A half-term week of forest-animal trails, games, dressing up and soft play among the tanks at Bovington.",
-  "goodToKnow": [
-   "Booking online is 20% cheaper than paying at the door",
-   "Standard tickets come with a free annual pass",
-   "Socks needed for the soft play",
-   "The museum is closed while its roof is repaired, so check it has reopened before booking"
-  ],
-  "greatFor": [
-   "Rainy half-term days",
-   "Primary-age children",
-   "Tank and machine fans"
-  ],
-  "id": "tank-museum-tank-zoo-2027",
-  "indoor": true,
-  "pick": false,
-  "price": "Online: adults £19.80, children (4–17) £8, family of four £47.96 · under-4s free",
-  "range": {
-   "from": "2027-02-13",
-   "to": "2027-02-21"
-  },
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "The Tank Museum",
-    "seen": "2026-12-22",
-    "url": "https://tankmuseum.org/events/feb-half-term"
-   }
-  ],
-  "src": "The Tank Museum",
-  "tbc": true,
-  "tier": "high",
-  "time": "10am – 4pm",
-  "title": "February half term: Tank Zoo",
-  "url": "https://tankmuseum.org/events/feb-half-term",
-  "venue": "The Tank Museum, Bovington"
- },
- {
-  "about": "Farmer Palmer's knocks a quarter off admission for the whole Mother's Day weekend. It's an ordinary farm park day in the best sense: animals to meet, and indoor and outdoor play to wear everyone out.\n\nThe farm is also offering afternoon tea, so mums and grandmothers can sit down with a cake while the children charge about. It's a more relaxed plan with little ones than a smart lunch.",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ],
-  "ages": "Best for under-8s",
-  "area": "wareham",
-  "booking": "https://bookings.farmerpalmers.co.uk/",
-  "cat": "outdoors",
-  "dates": [
-   "2027-03-06",
-   "2027-03-07"
-  ],
-  "desc": "A quarter off admission at the farm park over the Mother's Day weekend, with afternoon tea if you want to make a treat of it.",
-  "goodToKnow": [
-   "Book admission online",
-   "There's indoor play as well as outdoor",
-   "Full details are due on the farm's website nearer the time"
-  ],
-  "greatFor": [
-   "Toddlers and young children",
-   "Mums and grandmothers"
-  ],
-  "id": "fp-mothers-day-2027",
-  "indoor": true,
-  "pick": false,
-  "price": "25% off admission",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Farmer Palmer's",
-    "seen": "2026-12-22",
-    "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/"
-   }
-  ],
-  "src": "Farmer Palmer's",
-  "tier": "unknown",
-  "time": "See listing",
-  "title": "Mother's Day weekend at Farmer Palmer's",
-  "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/",
-  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
- },
- {
   "about": "The Easter Bunny has been locked up by the Bandit Bunnies, and it's up to the children to get them out. They climb aboard the tractor and trailer, are handed water pistols and set off across the farm, and should expect to be squirted back.\n\nOver the Easter weekend there's a daily egg hunt too, with chocolate and sweets to find and 20 golden tickets hidden among them. The usual animal timetable carries on around it all.",
   "ageBands": [
    "under5",
@@ -4236,5 +4082,215 @@
   "title": "Easter at Farmer Palmer's",
   "url": "https://www.farmerpalmers.co.uk/events/easter/",
   "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "Farmer Palmer's knocks a quarter off admission for the whole Mother's Day weekend. It's an ordinary farm park day in the best sense: animals to meet, and indoor and outdoor play to wear everyone out.\n\nThe farm is also offering afternoon tea, so mums and grandmothers can sit down with a cake while the children charge about. It's a more relaxed plan with little ones than a smart lunch.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-06",
+   "2027-03-07"
+  ],
+  "desc": "A quarter off admission at the farm park over the Mother's Day weekend, with afternoon tea if you want to make a treat of it.",
+  "goodToKnow": [
+   "Book admission online",
+   "There's indoor play as well as outdoor",
+   "Full details are due on the farm's website nearer the time"
+  ],
+  "greatFor": [
+   "Toddlers and young children",
+   "Mums and grandmothers"
+  ],
+  "id": "fp-mothers-day-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "25% off admission",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2026-12-22",
+    "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Mother's Day weekend at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/mothers-day-save-25/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "For half term the Tank Museum mixes animals in with the armour. Children follow a Tank Forest Trail round the halls, finding out about forest animals and taking on challenges, with a prize at the end.\n\nThere are hands-on activities, games and dressing up in each hall, colouring stations, and a tank-shaped soft play for ages 3 to 11 next to the café. With around 300 vehicles to look at as well, the museum suggests allowing four to five hours.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "A half-term week of forest-animal trails, games, dressing up and soft play among the tanks at Bovington.",
+  "goodToKnow": [
+   "Booking online is 20% cheaper than paying at the door",
+   "Standard tickets come with a free annual pass",
+   "Socks needed for the soft play",
+   "The museum is closed while its roof is repaired, so check it has reopened before booking"
+  ],
+  "greatFor": [
+   "Rainy half-term days",
+   "Primary-age children",
+   "Tank and machine fans"
+  ],
+  "id": "tank-museum-tank-zoo-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Online: adults £19.80, children (4–17) £8, family of four £47.96 · under-4s free",
+  "range": {
+   "from": "2027-02-13",
+   "to": "2027-02-21"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-22",
+    "url": "https://tankmuseum.org/events/feb-half-term"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tbc": true,
+  "tier": "high",
+  "time": "10am – 4pm",
+  "title": "February half term: Tank Zoo",
+  "url": "https://tankmuseum.org/events/feb-half-term",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "Swanage Coastwatch volunteers put on tea and cake every New Year's Day. You walk the coast paths around Peveril Point and the Downs, taking in the views along the coast, then stop for a hot drink and a choice of cakes.\n\nThe promise of cake is a handy way to get children out for the first walk of the year, and it's close enough to town for short legs. There are vegan and gluten-free cakes too.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "dates": [
+   "2027-01-01"
+  ],
+  "desc": "Swanage Coastwatch serves hot drinks and cake on New Year's Day, a good halfway stop on a walk round Peveril Point.",
+  "goodToKnow": [
+   "Donations welcomed",
+   "Vegan and gluten-free options available",
+   "The Lookout is reached on foot, so allow time for the walk"
+  ],
+  "greatFor": [
+   "A New Year's Day leg-stretch",
+   "Children who walk better with cake ahead",
+   "Grandparents"
+  ],
+  "id": "swanage-lookout-tea-cake",
+  "indoor": false,
+  "pick": false,
+  "price": "Donations welcomed",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "10:30am – 3pm",
+  "title": "New Year's Day tea and cake at the Lookout",
+  "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/",
+  "venue": "Swanage Coastwatch Lookout, Peveril Point"
+ },
+ {
+  "about": "Swanage United Reformed Church opens its doors on Christmas Eve for an evening of carols sung by candlelight. Everyone is welcome, whether or not you usually go to church.\n\nThe early evening start gives older children something to do once the excitement has really set in, and it's a calm way to spend part of Christmas Eve before stockings go up. Being indoors, it doesn't depend on the weather either.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "festive",
+  "dates": [
+   "2026-12-24"
+  ],
+  "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
+  "goodToKnow": [
+   "All are welcome",
+   "The listing asks people to come along from 6:30pm"
+  ],
+  "greatFor": [
+   "Primary-age children and up",
+   "A calm Christmas Eve outing"
+  ],
+  "id": "swanage-urc-candlelight-carols",
+  "indoor": true,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "6:30pm",
+  "title": "Carols by Candlelight at Swanage URC",
+  "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/",
+  "venue": "Swanage United Reformed Church"
+ },
+ {
+  "about": "Swanage Town Band plays Christmas carols at the town's old bandstand while everyone gathers round and sings. Song sheets are provided, so nobody has to remember the second verse, and children can make as much noise as they like.\n\nIt was due to happen the week before but was moved because of rain, so it now falls on the evening before Christmas Eve. Bring torches for the children to hold: they help with reading the words and add to the look of the thing.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "shows",
+  "dates": [
+   "2026-12-23"
+  ],
+  "desc": "Swanage Town Band's outdoor carol evening, moved to the night before Christmas Eve. Song sheets are handed out so everyone can join in.",
+  "goodToKnow": [
+   "Free, with donations welcome",
+   "Song sheets provided",
+   "Wrap up warm and bring a torch"
+  ],
+  "greatFor": [
+   "All ages singing together",
+   "A free festive evening"
+  ],
+  "id": "bandstand-carols-rearranged",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · donations welcome",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-22",
+    "url": "https://www.swanage.events/carols-on-the-bandstand/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "free",
+  "time": "6:30pm",
+  "title": "Carols on the Bandstand (new date)",
+  "url": "https://www.swanage.events/carols-on-the-bandstand/",
+  "venue": "The Bandstand, Swanage"
  }
 ]
