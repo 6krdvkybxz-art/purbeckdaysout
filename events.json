@@ -1,108 +1,5 @@
 [
  {
-  "id": "yuletide",
-  "title": "Father Christmas Yuletide Express",
-  "area": "swanage",
-  "cat": "trains",
-  "dates": [
-   "2026-12-05",
-   "2026-12-06",
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-19",
-   "2026-12-20",
-   "2026-12-21",
-   "2026-12-22",
-   "2026-12-23",
-   "2026-12-24"
-  ],
-  "time": "Hour-long return trips · see each date for train times",
-  "venue": "Swanage Railway, Swanage Station",
-  "price": "£29.95 · Under-2s on a lap £14.95 · Family compartment £199.95",
-  "tier": "high",
-  "indoor": true,
-  "pick": true,
-  "desc": "A decorated steam train trip where every child gets a Christmas gift. Prams and pushchairs can't be carried. Tickets sell fast.",
-  "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
-  "src": "Swanage Railway",
-  "img": "swanage-railway",
-  "about": "Swanage Railway's Christmas steam train. You set off from Swanage station on a decorated train for a return trip of about an hour through the Purbeck countryside, past Corfe Castle. Elves keep things lively along the way, and Father Christmas comes through the carriages to say hello. Every child gets a gift.\n\nFor many local families this is the Christmas tradition, and it's easy to see why: steam, sparkle and a castle out of the window.",
-  "greatFor": [
-   "Children of all ages, and grown-ups who love steam",
-   "Grandparents' treat",
-   "A Christmas memory to repeat each year"
-  ],
-  "goodToKnow": [
-   "Arrive at Swanage Station at least 30 minutes before departure",
-   "Prams and pushchairs can't be taken on board, so bring a sling for babies",
-   "A whole family compartment can be booked"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Railway",
-    "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
-    "kind": "organiser",
-    "seen": "2026-12-05"
-   },
-   {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/swanage/blog/post/christmas-and-new-year-in-swanage/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/father-christmas-yuletide-express-at-the-swanage-railway/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   }
-  ],
-  "availability": {
-   "checked": "2026-12-24",
-   "from": "Swanage Railway",
-   "url": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
-   "note": "On Christmas Eve only the 10:30am train has plenty of seats left.",
-   "default": "onsale",
-   "limited": [
-    "2026-12-24"
-   ]
-  },
-  "dateInfo": {
-   "2026-12-06": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
-   "2026-12-12": "Trains at 12pm, 1:45pm, 3:30pm, 5:15pm and 7pm",
-   "2026-12-13": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
-   "2026-12-19": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm · the 3:30pm is filling up",
-   "2026-12-20": "Trains at 12pm, 1:45pm, 3:30pm, 5:15pm and 7pm",
-   "2026-12-21": "Trains at 12pm, 1:45pm, 3:30pm, 5:15pm and 7pm",
-   "2026-12-22": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
-   "2026-12-23": "Trains at 12pm, 1:45pm, 3:30pm and 5:15pm",
-   "2026-12-24": "Trains at 10:30am, 12:15pm and 2pm · the 12:15pm and 2pm are nearly full"
-  },
-  "dateLinks": {
-   "2026-12-06": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=06/dec/26",
-   "2026-12-12": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=12/dec/26",
-   "2026-12-13": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=13/dec/26",
-   "2026-12-19": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=19/dec/26",
-   "2026-12-20": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=20/dec/26",
-   "2026-12-21": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=21/dec/26",
-   "2026-12-22": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=22/dec/26",
-   "2026-12-23": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=23/dec/26",
-   "2026-12-24": "https://buy.myonlinebooking.co.uk/swanagerailway/sessionseating.aspx?tid=252&cdate=24/dec/26"
-  },
-  "booking": "https://www.swanagerailway.co.uk/events/view/father-christmas-yuletide-express",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
   "id": "boxing-swim",
   "title": "Boxing Day Swim",
   "area": "swanage",
@@ -300,7 +197,8 @@
   "url": "https://gostargazing.co.uk/events/stargazing-at-durlston-astronomy-centre-14/",
   "venue": "Durlston Learning Centre, Durlston Country Park",
   "dateInfo": {
-   "2026-12-12": "7pm – 8:30pm with the Wessex Astronomical Society: Saturn and winter deep-sky objects"
+   "2026-12-12": "7pm – 8:30pm with the Wessex Astronomical Society: Saturn and winter deep-sky objects",
+   "2027-01-09": "Saturn and winter deep-sky objects, with Jupiter later in the evening"
   },
   "ageBands": [
    "5to11",
@@ -354,6 +252,12 @@
     "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
     "kind": "news",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/listing/corfe-castle/13042301/",
+    "kind": "listing",
+    "seen": "2026-12-25"
    }
   ],
   "img": "corfe-castle",
@@ -407,6 +311,12 @@
     "url": "https://www.visit-dorset.com/explore/areas-to-visit/purbeck/events/",
     "kind": "listing",
     "seen": "2026-12-06"
+   },
+   {
+    "name": "Visit Dorset",
+    "url": "https://www.visit-dorset.com/listing/corfe-castle/13042301/",
+    "kind": "listing",
+    "seen": "2026-12-25"
    }
   ],
   "img": "corfe-castle",
@@ -476,52 +386,15 @@
   ]
  },
  {
-  "id": "rex-matinees",
-  "title": "Family film matinées at the Rex",
-  "area": "wareham",
-  "cat": "shows",
-  "range": {
-   "from": "2026-12-19",
-   "to": "2027-01-03"
-  },
-  "time": "School holidays · check the programme",
-  "venue": "The Rex Cinema, West Street, Wareham",
-  "price": "See listing",
-  "tier": "unknown",
-  "indoor": true,
-  "desc": "Wareham's small gas-lit cinema runs family matinées in the school holidays. It's small and sells out, so book ahead.",
-  "url": "https://www.therex.co.uk/",
-  "src": "The Rex",
-  "about": "The Rex on West Street has been showing films since the 1920s and is now run by the community. It's small, with gas lighting and a lot of old-fashioned charm. In every school holiday there are family matinées, often with a recent children's film.\n\nGoing to the pictures somewhere this characterful makes it more of an occasion.",
-  "greatFor": [
-   "A cosy afternoon out",
-   "Rainy days",
-   "Film-loving children"
-  ],
-  "goodToKnow": [
-   "Book ahead: there aren't many seats",
-   "Check the Rex's programme for this holiday's films"
-  ],
-  "sources": [
-   {
-    "name": "The Rex",
-    "url": "https://www.therex.co.uk/",
-    "kind": "organiser",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "The Rex",
-    "url": "https://www.therex.co.uk/whatson",
-    "kind": "organiser",
-    "seen": "2026-12-23"
-   }
-  ],
-  "img": "rex-wareham",
+  "about": "The Rex on West Street has been showing films since the 1920s and is now run by the community. It's small, with gas lighting and a lot of old-fashioned charm, so going to the pictures here feels like more of an occasion.\n\nThis holiday's family films are Hexed, Disney's animated story about a teenager who finds she has magical powers and tumbles with her mum into a world of witches, and from New Year's Day the new animated Cat in the Hat.",
   "ageBands": [
    "under5",
    "5to11",
    "12plus"
   ],
+  "area": "wareham",
+  "booking": "https://www.therex.co.uk/whatson",
+  "cat": "shows",
   "dateInfo": {
    "2026-12-23": "Hexed (Disney animation) at 3pm",
    "2026-12-24": "Hexed (Disney animation) at 3pm",
@@ -542,7 +415,68 @@
    "2027-01-01": "https://therex.admit-one.eu/seats/?perfCode=7546",
    "2027-01-02": "https://therex.admit-one.eu/seats/?perfCode=7547"
   },
-  "booking": "https://www.therex.co.uk/whatson"
+  "dates": [
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-26",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "desc": "Disney's Hexed and then The Cat in the Hat, at 3pm on most days of the holidays, in Wareham's small gas-lit cinema.",
+  "goodToKnow": [
+   "Book ahead: there aren't many seats",
+   "Hexed runs for 109 minutes and The Cat in the Hat for 99"
+  ],
+  "greatFor": [
+   "A cosy afternoon out",
+   "Rainy days",
+   "Film-loving children"
+  ],
+  "id": "rex-matinees",
+  "img": "rex-wareham",
+  "indoor": true,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Rex",
+    "seen": "2026-12-03",
+    "url": "https://www.therex.co.uk/"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Rex",
+    "seen": "2026-12-23",
+    "url": "https://www.therex.co.uk/whatson"
+   },
+   {
+    "name": "The Rex",
+    "url": "https://www.therex.co.uk/event/100429",
+    "kind": "organiser",
+    "seen": "2026-12-25"
+   },
+   {
+    "name": "The Rex",
+    "url": "https://www.therex.co.uk/event/112291",
+    "kind": "organiser",
+    "seen": "2026-12-25"
+   }
+  ],
+  "src": "The Rex",
+  "tier": "unknown",
+  "time": "3pm",
+  "title": "Family film matinées at the Rex",
+  "url": "https://www.therex.co.uk/",
+  "venue": "The Rex Cinema, West Street, Wareham",
+  "availability": {
+   "checked": "2026-12-25",
+   "from": "The Rex",
+   "url": "https://www.therex.co.uk/whatson",
+   "default": "onsale"
+  }
  },
  {
   "id": "tyneham-xmas",
@@ -600,55 +534,61 @@
   ]
  },
  {
-  "id": "etches-collection",
-  "title": "The Etches Collection fossil museum",
+  "about": "A modern museum in Kimmeridge, built to show the remarkable fossils found along this stretch of the Jurassic Coast by Steve Etches, a local plumber turned lifelong collector. There are ammonites, ichthyosaurs and the great skull of a pliosaur, along with screens and interactive displays that children enjoy.\n\nAfterwards, Kimmeridge Bay is a short walk down the road for a look along the ledges.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "ages": "All ages",
   "area": "kimmeridge",
   "cat": "heritage",
-  "range": {
-   "from": "2026-12-01",
-   "to": "2027-02-28"
-  },
-  "time": "10am – 5pm",
-  "venue": "The Etches Collection, Kimmeridge",
-  "price": "Family ticket £23.75 (2 adults + 2 children); under-5s free",
-  "tier": "high",
-  "indoor": true,
-  "pick": false,
-  "ages": "All ages",
-  "desc": "A rainy-day favourite: Jurassic sea monsters, ammonites and ichthyosaurs found on Kimmeridge's own beaches by local collector Steve Etches. Closed on some days around Christmas, so check before you go.",
-  "url": "https://www.theetchescollection.org/",
-  "src": "The Etches Collection",
-  "about": "A modern museum in Kimmeridge, built to show the remarkable fossils found along this stretch of the Jurassic Coast by Steve Etches, a local plumber turned lifelong collector. There are ammonites, ichthyosaurs and the great skull of a pliosaur, along with screens and interactive displays that children enjoy.\n\nAfterwards, Kimmeridge Bay is a short walk down the road for a look along the ledges.",
+  "closed": [
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26"
+  ],
+  "desc": "A rainy-day favourite: Jurassic sea monsters, ammonites and ichthyosaurs found on Kimmeridge's own beaches by local collector Steve Etches.",
+  "goodToKnow": [
+   "No need to book, and a ticket lets you return free for a year",
+   "Last admission is 45 minutes before closing: 4:15pm, or 3:15pm in January",
+   "Open over New Year; closed 24 to 26 December",
+   "Combine with a walk at Kimmeridge Bay"
+  ],
   "greatFor": [
    "Dinosaur and fossil fans",
    "Rainy days",
    "All ages"
   ],
-  "goodToKnow": [
-   "Family ticket available; under-5s free",
-   "Check Christmas opening days before you go",
-   "Combine with a walk at Kimmeridge Bay"
-  ],
+  "id": "etches-collection",
+  "img": "etches",
+  "indoor": true,
+  "pick": false,
+  "price": "Adults £9.50 · children (5–16) £4.75 · family of four £23.75 · under-5s free",
+  "range": {
+   "from": "2026-12-01",
+   "to": "2027-02-28"
+  },
   "sources": [
    {
-    "name": "The Etches Collection",
-    "url": "https://www.theetchescollection.org/",
     "kind": "organiser",
-    "seen": "2026-12-03"
+    "name": "The Etches Collection",
+    "seen": "2026-12-03",
+    "url": "https://www.theetchescollection.org/"
    },
    {
-    "name": "The Etches Collection",
-    "url": "https://www.theetchescollection.org/plan-your-visit",
     "kind": "organiser",
-    "seen": "2026-12-23"
+    "name": "The Etches Collection",
+    "seen": "2026-12-23",
+    "url": "https://www.theetchescollection.org/plan-your-visit"
    }
   ],
-  "img": "etches",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
+  "src": "The Etches Collection",
+  "tier": "low",
+  "time": "10am – 5pm · January 10am – 4pm",
+  "title": "The Etches Collection fossil museum",
+  "url": "https://www.theetchescollection.org/",
+  "venue": "The Etches Collection, Kimmeridge"
  },
  {
   "about": "Swanage Railway starts the new year with a busy weekend on the line. Three steam locomotives, two diesels and the single-carriage 'bubble car' are due to run each day, so there's something coming or going at Swanage, Harman's Cross, Corfe Castle and Norden from morning until late afternoon.\n\nThe bubble car runs a shuttle to the River Frome, a stretch of line passenger trains don't often use, with big windows for watching the countryside go by. It's a good one for train-mad children who've had their fill of Christmas.",
@@ -659,7 +599,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
@@ -753,6 +693,12 @@
     "url": "https://www.swanage.events/durlston-castle-tour/",
     "kind": "listing",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Durlston Country Park",
+    "url": "https://www.durlston.co.uk/event/castle-tour--04-02-2027-1100",
+    "kind": "organiser",
+    "seen": "2026-12-25"
    }
   ],
   "img": "durlston",
@@ -766,7 +712,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -970,7 +916,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -982,87 +928,6 @@
    "2027-01-22": "https://themowlem.com/book/?instance=2839ABCLMTJGCVJBLDJPLMBLQVCQRVMNM"
   },
   "booking": "https://themowlem.com/events/robinson-crusoe/",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
-  "area": "swanage",
-  "cat": "shows",
-  "dates": [
-   "2026-12-22",
-   "2026-12-23",
-   "2026-12-24"
-  ],
-  "desc": "A new immersive family take on A Christmas Carol, with Scrooge whisked from London to Victorian Swanage.",
-  "id": "mowlem-scrooge",
-  "indoor": true,
-  "pick": false,
-  "price": "£16 · booking required",
-  "src": "Swanage Events",
-  "tier": "high",
-  "time": "2pm and 7pm · 24 Dec 10:30am",
-  "title": "Scrooge",
-  "url": "https://www.swanage.events/scrooge-by-the-dot-collective-at-the-mowlem/",
-  "venue": "The Mowlem, Swanage",
-  "ages": "Ages 4+",
-  "about": "A new, immersive family version of A Christmas Carol from The Dot Collective, which moves Scrooge's ghostly night to a coastal town. It's designed to draw the audience in, and it's a lovely way to introduce children to the story.\n\nThe 2pm show on 23 December is a relaxed performance, sponsored by Dementia Friendly Purbeck.",
-  "greatFor": [
-   "Children aged 4 and up",
-   "A Christmas week outing",
-   "Grandparents"
-  ],
-  "goodToKnow": [
-   "Booking needed",
-   "Suitable for ages 4+",
-   "The 23 December matinée is a relaxed performance"
-  ],
-  "sources": [
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/scrooge-by-the-dot-collective-at-the-mowlem/",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "The Mowlem",
-    "url": "https://themowlem.com/events/scrooge/",
-    "kind": "organiser",
-    "seen": "2026-12-05"
-   },
-   {
-    "name": "The Mowlem",
-    "url": "https://themowlem.com/events/scrooge-accessible-performance/",
-    "kind": "organiser",
-    "seen": "2026-12-08"
-   }
-  ],
-  "img": "mowlem",
-  "dateInfo": {
-   "2026-12-22": "2pm and 7pm",
-   "2026-12-23": "2pm accessible (relaxed) performance and 7pm",
-   "2026-12-24": "10:30am"
-  },
-  "availability": {
-   "checked": "2026-12-24",
-   "from": "The Mowlem",
-   "url": "https://themowlem.com/events/scrooge/",
-   "default": "onsale",
-   "note": "The last performance, at 10:30am on Christmas Eve, was still open for booking on the Mowlem's site."
-  },
-  "site": "https://themowlem.com/events/scrooge/",
-  "dateLinks": {
-   "2026-12-24": "https://themowlem.com/book/?instance=2835ABNCLQBRDHMVVHPTKRTKBSVQCMJQV"
-  },
-  "booking": "https://themowlem.com/events/scrooge/",
   "ageBands": [
    "under5",
    "5to11",
@@ -1117,7 +982,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1229,6 +1094,12 @@
     "url": "https://www.swanage.events/new-year-parkrun-at-durlston/",
     "kind": "listing",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Durlston Country Park",
+    "url": "https://www.durlston.co.uk/event/new-year-special-parkrun-02-01-2027-0900",
+    "kind": "organiser",
+    "seen": "2026-12-25"
    }
   ],
   "img": "durlston",
@@ -1280,7 +1151,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1338,7 +1209,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1389,7 +1260,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1398,98 +1269,6 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
- },
- {
-  "id": "st-marys-crib-service",
-  "title": "Christmas Eve crib service and carols at St Mary's",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "time": "Crib service 4pm · carols by candlelight 6:30pm",
-  "venue": "St Mary's Church, Church Hill, Swanage",
-  "price": "See listing",
-  "tier": "unknown",
-  "indoor": true,
-  "pick": false,
-  "desc": "A Christmas Eve crib service where children join in the nativity story, with costumes available, then candlelit carols later.",
-  "about": "On Christmas Eve afternoon St Mary's holds a crib service for families, where children join in telling the nativity story, with costumes there to borrow. It's short, a bit chaotic, and very sweet.\n\nLater on there are carols by candlelight at 6.30pm for anyone who wants to come back.",
-  "greatFor": [
-   "Younger children",
-   "A Christmas Eve tradition"
-  ],
-  "goodToKnow": [
-   "Costumes available for the nativity",
-   "Popular, so arrive early"
-  ],
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "src": "Swanage News",
-  "sources": [
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/christmas-services-at-st-marys-church/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   }
-  ],
-  "img": "st-marys-swanage",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
-  "id": "herston-nativity",
-  "title": "Christmas Eve nativity and carols at St Mark's",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "time": "Nativity 3:30pm · carols by candlelight 5pm",
-  "venue": "St Mark's Church, Herston, Swanage",
-  "price": "See listing",
-  "tier": "unknown",
-  "indoor": true,
-  "pick": false,
-  "desc": "A family nativity service on Christmas Eve afternoon, with costumes available, followed by carols by candlelight.",
-  "about": "St Mark's in Herston holds a nativity service for families on Christmas Eve afternoon. Children can dress up (costumes are provided) and take part in the story.\n\nIt's followed at 5pm by carols by candlelight, an early enough time to bring the children before the excitement of bedtime.",
-  "greatFor": [
-   "Younger children",
-   "A Christmas Eve tradition"
-  ],
-  "goodToKnow": [
-   "Costumes available",
-   "The 5pm carols are early enough for little ones"
-  ],
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "src": "Swanage News",
-  "sources": [
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/christmas-services-at-st-marks-church/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   }
-  ],
-  "img": "herston-church",
-  "ageBands": [
-   "under5",
-   "5to11"
   ]
  },
  {
@@ -1583,7 +1362,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1600,18 +1379,23 @@
  },
  {
   "about": "The evening starts with live music in the barn and a traditional play by the local Mummers. Then everyone heads out in a torch-lit procession to the orchards, where the trees are blessed for a good harvest and pots and pans are banged to scare off evil spirits.\n\nAfterwards it's back to the barn for more music. Older children usually love the procession and the noise-making, and it's a good way to see an old Dorset tradition up close.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
   "ages": "Adults and older children",
   "area": "corfe",
+  "booking": "https://www.ticketsource.com/dorset-cider-farm/wassail-2027/e-laylpkv",
   "cat": "heritage",
   "dates": [
    "2027-01-16"
   ],
   "desc": "An old winter custom at the cider farm: music, a Mummers play and a torch-lit procession to bless the apple trees.",
   "goodToKnow": [
+   "Book online through TicketSource",
+   "The ticket covers entry, a procession torch and a donation to two local charities; torches aren't provided for children",
    "Bring pots and pans to bang",
-   "Much of the evening is outside, so dress for the weather and wear sturdy shoes",
-   "Torches aren't provided for children",
-   "No dogs"
+   "Much of the evening is outside, so dress for the weather and wear sturdy shoes; no dogs"
   ],
   "greatFor": [
    "Older children",
@@ -1621,7 +1405,7 @@
   "id": "purbeck-cider-wassail",
   "indoor": false,
   "pick": false,
-  "price": "See listing",
+  "price": "£12.50",
   "site": "https://purbeckcidercompany.co.uk/pages/whats-on",
   "sources": [
    {
@@ -1644,16 +1428,11 @@
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
+  "tier": "low",
   "time": "5pm – 11pm",
   "title": "Wassail at the Dorset Cider Farm",
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
-  "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "booking": "https://www.ticketsource.com/dorset-cider-farm/wassail-2027/e-laylpkv"
+  "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle"
  },
  {
   "about": "Swanage Musical Theatre Company's spring show is Our House, set to the songs of Madness. On his 16th birthday, Camden lad Joe makes a split-second decision, and the story follows two versions of him, Good Joe and Bad Joe, down very different paths.\n\nIt's funny and fast-moving, with songs like Baggy Trousers, It Must Be Love and House of Fun that grown-ups will know, and the Saturday matinée makes it an easy outing with older children.",
@@ -1703,7 +1482,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1764,7 +1543,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1829,7 +1608,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1881,7 +1660,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1935,7 +1714,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1990,7 +1769,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -2043,7 +1822,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2204,7 +1983,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2374,166 +2153,6 @@
   ]
  },
  {
-  "about": "St Edward's is Corfe Castle's village church. On Christmas Eve afternoon it holds a Christingle service, and children are welcome to come dressed as a character from the nativity, whether that's a shepherd, an angel or a sheep.",
-  "area": "corfe",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A Christmas Eve Christingle in Corfe's village church; children can come dressed as nativity characters.",
-  "goodToKnow": [
-   "Children can wear nativity costumes",
-   "Corfe village gets busy in Christmas week, so allow time to park"
-  ],
-  "greatFor": [
-   "Christmas Eve afternoon",
-   "Younger children who like dressing up"
-  ],
-  "id": "corfe-st-edwards-christingle",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "4pm",
-  "title": "Christmas Eve Christingle at St Edward's, Corfe Castle",
-  "url": "https://www.swanage.events/christmas-services-at-st-edwards-church-corfe-castle/",
-  "venue": "St Edward's Church, Corfe Castle",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
-  "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
-  "area": "kimmeridge",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
-  "goodToKnow": [
-   "Starts at 6pm",
-   "A small church, so arrive in good time",
-   "Wrap up for the walk up from the car park"
-  ],
-  "greatFor": [
-   "Christmas Eve",
-   "Older children",
-   "Grandparents"
-  ],
-  "id": "kimmeridge-christmas-eve-carols",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "6pm",
-  "title": "Christmas Eve carol service in Kimmeridge",
-  "url": "https://www.swanage.events/christmas-carol-service-at-st-nicholas-church-kimmeridge/",
-  "venue": "St Nicholas' Church, Kimmeridge",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ]
- },
- {
-  "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
-  "goodToKnow": [
-   "Starts at 4pm",
-   "Popular on Christmas Eve, so arrive a little early"
-  ],
-  "greatFor": [
-   "Younger children",
-   "Christmas Eve afternoon"
-  ],
-  "id": "langton-christingle",
-  "img": "langton-church",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "4pm",
-  "title": "Christmas Eve Christingle at St George's, Langton",
-  "url": "https://www.swanage.events/christmas-services-at-st-georges-church-langton/",
-  "venue": "St George's Church, Langton Matravers",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
-  "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
-  "area": "swanage",
-  "cat": "festive",
-  "dates": [
-   "2026-12-24"
-  ],
-  "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
-  "goodToKnow": [
-   "Starts at 3pm",
-   "Parking in the village is limited"
-  ],
-  "greatFor": [
-   "Younger children",
-   "Christmas Eve afternoon",
-   "Combining with a walk"
-  ],
-  "id": "worth-christingle",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-09",
-    "url": "https://www.swanage.events/christmas-services-in-worth-matravers/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "3pm",
-  "title": "Christingle and crib service in Worth Matravers",
-  "url": "https://www.swanage.events/christmas-services-in-worth-matravers/",
-  "venue": "St Nicholas' Church, Worth Matravers",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
- },
- {
   "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
   "ages": "8+ on the earlier walks",
   "area": "swanage",
@@ -2648,7 +2267,18 @@
  },
  {
   "about": "Camp Bestival is a music festival built around families, held in the parkland around Lulworth Castle. Alongside the main stages there are dedicated areas for children with lots of free activities, from circus skills workshops and children's performances to archery, bushcraft, den-building and tree climbing.\n\nMost people camp for the long weekend, but day tickets are sold too. Past years have mixed headline bands with children's TV favourites, and there's plenty of street food on site.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
   "area": "wareham",
+  "availability": {
+   "checked": "2026-12-25",
+   "default": "onsale",
+   "from": "Camp Bestival",
+   "url": "https://dorset.campbestival.net/weekend-tickets/"
+  },
   "booking": "https://dorset.campbestival.net/weekend-tickets/",
   "cat": "shows",
   "desc": "A four-day family music festival in the grounds of Lulworth Castle, with big-name acts, children's shows and outdoor activities.",
@@ -2667,7 +2297,7 @@
   "img": "lulworth-castle",
   "indoor": false,
   "pick": false,
-  "price": "See listing",
+  "price": "Weekend camping: adults £235, ages 13–17 £160, 10–12 £133, 5–9 £113 · under-5s free",
   "range": {
    "from": "2027-07-29",
    "to": "2027-08-01"
@@ -2699,29 +2329,18 @@
     "url": "https://www.ents24.com/festival/camp-bestival-dorset-2027/7517565"
    },
    {
-    "name": "Camp Bestival",
-    "url": "https://dorset.campbestival.net/weekend-tickets/",
     "kind": "organiser",
-    "seen": "2026-12-23"
+    "name": "Camp Bestival",
+    "seen": "2026-12-23",
+    "url": "https://dorset.campbestival.net/weekend-tickets/"
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
+  "tier": "high",
   "time": "See listing",
   "title": "Camp Bestival Dorset",
   "url": "https://www.swanage.events/camp-bestival/",
-  "venue": "Lulworth Castle, East Lulworth",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "availability": {
-   "checked": "2026-12-24",
-   "from": "Camp Bestival",
-   "url": "https://dorset.campbestival.net/weekend-tickets/",
-   "default": "onsale"
-  }
+  "venue": "Lulworth Castle, East Lulworth"
  },
  {
   "about": "For eight days every summer Swanage Carnival fills the town with more than 100 events, nearly all free. The big ones are the carnival procession and the closing fireworks over the bay, and there's usually an air display too.\n\nIn between there's a showground at Sandpit Field with food stalls and children's fairground games, plus sand sculpture competitions, the wheelbarrow race, fun runs and a dog show. Everything raises money for local charities, and each year has its own fancy-dress theme.",
@@ -3085,7 +2704,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -3391,7 +3010,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3443,7 +3062,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3499,7 +3118,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3547,7 +3166,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3600,7 +3219,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3830,42 +3449,316 @@
   "venue": "Swanage Coastwatch Lookout, Peveril Point"
  },
  {
-  "about": "Swanage United Reformed Church opens its doors on Christmas Eve for an evening of carols sung by candlelight. Everyone is welcome, whether or not you usually go to church.\n\nThe early evening start gives older children something to do once the excitement has really set in, and it's a calm way to spend part of Christmas Eve before stockings go up. Being indoors, it doesn't depend on the weather either.",
+  "about": "Matthew Myerscough is a civil engineer from Cardiff who took up fossil hunting after surviving an avalanche, and went on to become an expert collector. He talks about searching the beaches of South Wales, Somerset and Dorset for the bones of ichthyosaurs and plesiosaurs, and lets on how he made some of his best finds.\n\nThere's practical advice for anyone wanting to start looking themselves, and time for questions afterwards. Book the ticket with museum entry and you can see Kimmeridge's own sea monsters on the same visit.",
   "ageBands": [
    "5to11",
    "12plus"
   ],
+  "area": "kimmeridge",
+  "booking": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
+  "cat": "heritage",
+  "dates": [
+   "2027-02-06"
+  ],
+  "desc": "Fossil hunter Matthew Myerscough tells how he finds ichthyosaurs and plesiosaurs on the beach, and everyone who comes gets a fossil.",
+  "goodToKnow": [
+   "Book ahead: the museum says spaces are limited",
+   "Every ticket comes with a free fossil",
+   "Matthew signs copies of his book at the event",
+   "The museum suggests using the quarry car park just above the village if its own is full"
+  ],
+  "greatFor": [
+   "Fossil-mad children",
+   "Curious teenagers",
+   "A winter afternoon indoors"
+  ],
+  "id": "etches-sea-dragons-talk",
+  "img": "etches",
+  "indoor": true,
+  "pick": false,
+  "price": "£6 talk only · £10.75 – £13.50 with museum entry",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Etches Collection",
+    "seen": "2026-12-23",
+    "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Etches Collection",
+    "seen": "2026-12-23",
+    "url": "https://www.theetchescollection.org/2027-events"
+   }
+  ],
+  "src": "The Etches Collection",
+  "tier": "low",
+  "time": "3pm – 4:30pm",
+  "title": "In Search of Sea Dragons: fossil hunter talk",
+  "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
+  "venue": "The Etches Collection, Kimmeridge",
+  "availability": {
+   "checked": "2026-12-25",
+   "from": "The Etches Collection",
+   "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
+   "default": "onsale"
+  }
+ },
+ {
+  "about": "Farmer Palmer's takes a quarter off admission for grandparents over this October weekend. It's a normal day at the farm otherwise, which means animals to meet, a daily run of animal activities and more than 20 attractions aimed at children of eight and under.\n\nThere's play indoors and out, and a tractor ride for a sit-down between the two. It's a good excuse to hand the children over for the day, or to bring three generations along together.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "dates": [
+   "2027-10-02",
+   "2027-10-03"
+  ],
+  "desc": "Grandparents get a quarter off admission at the farm park for the weekend when they book online.",
+  "goodToKnow": [
+   "Choose the Grandparent Ticket when booking online to get the discount",
+   "Everyone else books the usual admission ticket",
+   "Tickets are only valid for the day you choose"
+  ],
+  "greatFor": [
+   "Grandparents",
+   "Toddlers and young children"
+  ],
+  "id": "fp-grandparents-weekend-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "25% off admission for grandparents",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2026-12-23",
+    "url": "https://www.farmerpalmers.co.uk/events/grandparents-day/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Grandparents Weekend at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/grandparents-day/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "The Tank Museum only runs its famous Tiger 131 twice a year, and this is the autumn outing. It was the first Tiger I captured by the Western Allies, and it takes to the arena with other tanks from the Second World War.\n\nThere are arena talks and Tiger artefacts to see, living history groups around the site, and the rest of the museum's collection to explore. You can also enter a £3 draw for a ride in Tiger 131 itself.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-23",
+   "default": "onsale",
+   "from": "The Tank Museum",
+   "url": "https://tankmuseum.org/events/tiger-day-autumn"
+  },
+  "booking": "https://tickets.tankmuseum.org/#category_39",
+  "cat": "heritage",
+  "dates": [
+   "2027-09-25"
+  ],
+  "desc": "The second of the year's two chances to see Tiger 131 running, alongside other Second World War tanks.",
+  "goodToKnow": [
+   "Advance booking is essential",
+   "Tickets include an annual pass, but existing annual passes don't cover this event",
+   "The tank display is outdoors, so dress for the weather"
+  ],
+  "greatFor": [
+   "Tank and machine fans",
+   "Older children and teenagers",
+   "Grandparents interested in history"
+  ],
+  "id": "tank-museum-tiger-day-autumn-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £34.50 · children (4–17) £12 · under-4s £1",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/tiger-day-autumn"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tier": "high",
+  "time": "8:30am – 5pm",
+  "title": "Tiger Day (autumn) at the Tank Museum",
+  "url": "https://tankmuseum.org/events/tiger-day-autumn",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "Tiger 131 was the first Tiger I tank captured by the Western Allies, and it only runs twice a year. On Tiger Day it's the star of a live display with other Second World War tanks, which is the bit children who like big, loud machinery will talk about on the way home.\n\nAround the site there are living history groups to meet and talks from tank experts, and the museum's own collection to look round as well.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-25",
+   "default": "onsale",
+   "from": "The Tank Museum",
+   "url": "https://tankmuseum.org/events/tiger-day-spring"
+  },
+  "booking": "https://tickets.tankmuseum.org/?#event_5",
+  "cat": "heritage",
+  "dates": [
+   "2027-04-24"
+  ],
+  "desc": "Tiger 131, one of only two running Tiger I tanks in the world, comes out for a Second World War display at Bovington.",
+  "goodToKnow": [
+   "Tickets include a free annual pass to the museum",
+   "Most of the day is outdoors, so dress for the weather",
+   "The museum is closed for roof repairs but says it expects this event to go ahead either way"
+  ],
+  "greatFor": [
+   "Tank and machine fans",
+   "Older children and teenagers",
+   "Grandparents interested in history"
+  ],
+  "id": "tank-museum-tiger-day-spring-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £34.50 · children (4–17) £12 · under-4s £1",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/tiger-day-spring"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tier": "high",
+  "time": "8:30am – 5pm",
+  "title": "Tiger Day (spring) at the Tank Museum",
+  "url": "https://tankmuseum.org/events/tiger-day-spring",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "The Tank Museum's big summer weekend puts historic and modern armour through its paces in the arena, with explosions and pyrotechnics thrown in. Vehicles from the museum's own collection run alongside guests and British Army machines.\n\nThis year's visitor is Tiger 114, known as Bretagne, one of only two running Tiger I tanks in the world and appearing in the UK for the first time. Between displays there are living history camps to wander through, talks, and the museum's own tanks to see.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "availability": {
+   "checked": "2026-12-25",
+   "default": "onsale",
+   "from": "The Tank Museum",
+   "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
+  },
+  "booking": "https://tickets.tankmuseum.org/#category_56",
+  "cat": "heritage",
+  "dates": [
+   "2027-06-25",
+   "2027-06-26",
+   "2027-06-27"
+  ],
+  "desc": "Three days of moving tanks at Bovington, with arena displays, living history camps and a visiting Tiger tank making its first UK appearance.",
+  "goodToKnow": [
+   "All three days have the same arena programme",
+   "It gets loud: the museum recommends ear defenders for anyone who struggles with noise",
+   "Day tickets include an annual pass",
+   "Dogs aren't allowed on site"
+  ],
+  "greatFor": [
+   "Tank and machine fans",
+   "Older children and teenagers",
+   "A big day out"
+  ],
+  "id": "tankfest-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "One day: adults £44.95, children (4–17) £15, under-4s £1",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/tankfest"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-23",
+    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
+   }
+  ],
+  "src": "The Tank Museum",
+  "tier": "high",
+  "time": "8:30am – 6pm",
+  "title": "TANKFEST",
+  "url": "https://tankmuseum.org/events/tankfest",
+  "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "The Village Inn at Ulwell, just outside Swanage, brings back its New Year's Eve party with a live band, dancing and food. Frankie Rudd & Social Affair play through the last three hours of the year, right up to midnight.\n\nYou can come along for the music and dancing without a ticket, or book the buffet, which includes a welcome drink and has a lower price for under-16s. It's one of the few parties in the area that night described as family-friendly, so it's worth knowing about if the children are set on staying up for the countdown.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "All ages",
   "area": "swanage",
   "cat": "festive",
   "dates": [
-   "2026-12-24"
+   "2026-12-31"
   ],
-  "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
+  "desc": "See in the New Year with live music, dancing and a buffet at a pub party that welcomes families.",
   "goodToKnow": [
-   "All are welcome",
-   "The listing asks people to come along from 6:30pm"
+   "Book buffet tickets by phoning the pub on 01929 427644",
+   "General entry is free without the buffet",
+   "Buffet tickets include a welcome drink"
   ],
   "greatFor": [
-   "Primary-age children and up",
-   "A calm Christmas Eve outing"
+   "Older children allowed to stay up",
+   "Families who like dancing",
+   "Seeing in the New Year together"
   ],
-  "id": "swanage-urc-candlelight-carols",
+  "id": "village-inn-new-years-eve",
   "indoor": true,
   "pick": false,
-  "price": "See listing",
+  "price": "Free entry · buffet tickets £45 adults, £30 under-16s",
+  "site": "https://www.village-inn.co.uk/whats-on/",
   "sources": [
    {
     "kind": "listing",
     "name": "Swanage Events",
-    "seen": "2026-12-22",
-    "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/"
+    "seen": "2026-12-24",
+    "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Village Inn",
+    "seen": "2026-12-24",
+    "url": "https://www.village-inn.co.uk/whats-on/"
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
-  "time": "6:30pm",
-  "title": "Carols by Candlelight at Swanage URC",
-  "url": "https://www.swanage.events/carols-by-candlelight-at-swanage-urc/",
-  "venue": "Swanage United Reformed Church"
+  "tier": "free",
+  "time": "7pm – 1am · live music 9pm – midnight",
+  "title": "Family-friendly New Year's Eve party at the Village Inn",
+  "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/",
+  "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)"
  }
 ]

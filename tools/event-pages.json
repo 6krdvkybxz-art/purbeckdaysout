@@ -153,7 +153,7 @@
   "cat": "shows",
   "img": "lulworth-castle",
   "desc": "A four-day family music festival in the grounds of Lulworth Castle, with big-name acts, children's shows and outdoor activities.",
-  "tier": "unknown",
+  "tier": "high",
   "id": "camp-bestival-2027",
   "last": "2027-08-01"
  },
@@ -396,10 +396,21 @@
   "area": "kimmeridge",
   "cat": "heritage",
   "img": "etches",
-  "desc": "A rainy-day favourite: Jurassic sea monsters, ammonites and ichthyosaurs found on Kimmeridge's own beaches by local collector Steve Etches. Closed on some days around Christmas, so check before you go.",
-  "tier": "high",
+  "desc": "A rainy-day favourite: Jurassic sea monsters, ammonites and ichthyosaurs found on Kimmeridge's own beaches by local collector Steve Etches.",
+  "tier": "low",
   "id": "etches-collection",
   "last": "2027-02-28"
+ },
+ "etches-sea-dragons-talk": {
+  "title": "In Search of Sea Dragons: fossil hunter talk",
+  "venue": "The Etches Collection, Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "etches",
+  "desc": "Fossil hunter Matthew Myerscough tells how he finds ichthyosaurs and plesiosaurs on the beach, and everyone who comes gets a fossil.",
+  "tier": "low",
+  "id": "etches-sea-dragons-talk",
+  "last": "2027-02-06"
  },
  "fancy-dress-parkrun": {
   "title": "Festive Fancy Dress parkrun",
@@ -431,6 +442,16 @@
   "tier": "unknown",
   "id": "fp-easter-2027",
   "last": "2027-04-11"
+ },
+ "fp-grandparents-weekend-2027": {
+  "title": "Grandparents Weekend at Farmer Palmer's",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Grandparents get a quarter off admission at the farm park for the weekend when they book online.",
+  "tier": "unknown",
+  "id": "fp-grandparents-weekend-2027",
+  "last": "2027-10-03"
  },
  "fp-mothers-day-2027": {
   "title": "Mother's Day weekend at Farmer Palmer's",
@@ -737,7 +758,7 @@
   "area": "corfe",
   "cat": "heritage",
   "desc": "An old winter custom at the cider farm: music, a Mummers play and a torch-lit procession to bless the apple trees.",
-  "tier": "unknown",
+  "tier": "low",
   "id": "purbeck-cider-wassail",
   "last": "2027-01-16"
  },
@@ -854,10 +875,10 @@
   "area": "wareham",
   "cat": "shows",
   "img": "rex-wareham",
-  "desc": "Wareham's small gas-lit cinema runs family matinées in the school holidays. It's small and sells out, so book ahead.",
+  "desc": "Disney's Hexed and then The Cat in the Hat, at 3pm on most days of the holidays, in Wareham's small gas-lit cinema.",
   "tier": "unknown",
   "id": "rex-matinees",
-  "last": "2027-01-03"
+  "last": "2027-01-02"
  },
  "sandy-hill-wassail": {
   "title": "Winter Wassail at Sandy Hill Arts",
@@ -1152,6 +1173,36 @@
   "id": "tank-museum-tank-zoo-2027",
   "last": "2027-02-21"
  },
+ "tank-museum-tiger-day-autumn-2027": {
+  "title": "Tiger Day (autumn) at the Tank Museum",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "The second of the year's two chances to see Tiger 131 running, alongside other Second World War tanks.",
+  "tier": "high",
+  "id": "tank-museum-tiger-day-autumn-2027",
+  "last": "2027-09-25"
+ },
+ "tank-museum-tiger-day-spring-2027": {
+  "title": "Tiger Day (spring) at the Tank Museum",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "Tiger 131, one of only two running Tiger I tanks in the world, comes out for a Second World War display at Bovington.",
+  "tier": "high",
+  "id": "tank-museum-tiger-day-spring-2027",
+  "last": "2027-04-24"
+ },
+ "tankfest-2027": {
+  "title": "TANKFEST",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "Three days of moving tanks at Bovington, with arena displays, living history camps and a visiting Tiger tank making its first UK appearance.",
+  "tier": "high",
+  "id": "tankfest-2027",
+  "last": "2027-06-27"
+ },
  "the-hub-opening": {
   "title": "The Hub grand opening",
   "venue": "The Hub, Tilly Mead (off Commercial Road), Swanage",
@@ -1215,6 +1266,16 @@
   "tier": "unknown",
   "id": "urc-festive-fayre",
   "last": "2026-12-10"
+ },
+ "village-inn-new-years-eve": {
+  "title": "Family-friendly New Year's Eve party at the Village Inn",
+  "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)",
+  "area": "swanage",
+  "cat": "festive",
+  "desc": "See in the New Year with live music, dancing and a buffet at a pub party that welcomes families.",
+  "tier": "free",
+  "id": "village-inn-new-years-eve",
+  "last": "2026-12-31"
  },
  "wareham-carnival-2027": {
   "title": "Wareham Carnival",
