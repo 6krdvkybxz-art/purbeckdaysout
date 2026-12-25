@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:42+00:00",
+ "updated": "2026-12-25T10:57+00:00",
  "days": {
   "2026-12-25": {
    "label": "Dry, cloudy",
@@ -14,14 +14,14 @@
    "favour": "in"
   },
   "2026-12-27": {
-   "label": "Sunny",
-   "icon": "sun",
-   "temp": 8,
+   "label": "Dry, cloudy",
+   "icon": "cloud",
+   "temp": 9,
    "favour": "out"
   },
   "2026-12-28": {
-   "label": "Sunny",
-   "icon": "sun",
+   "label": "Sunny spells",
+   "icon": "part",
    "temp": 11,
    "favour": "out"
   },
@@ -32,14 +32,14 @@
    "favour": ""
   },
   "2026-12-30": {
-   "label": "Dry, cloudy",
-   "icon": "cloud",
-   "temp": 7,
+   "label": "Sunny spells",
+   "icon": "part",
+   "temp": 8,
    "favour": "out"
   },
   "2026-12-31": {
-   "label": "Sunny",
-   "icon": "sun",
+   "label": "Dry, cloudy",
+   "icon": "cloud",
    "temp": 6,
    "favour": "out"
   }
