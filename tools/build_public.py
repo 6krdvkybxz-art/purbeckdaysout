@@ -273,6 +273,9 @@ def load(name, default):
         return default
 
 events, photos = load("events.json", []), load("images.json", {})
+
+# 3e. Tagline with a live event count, and the compact countdown banner (tools/home_tweaks.py)
+page = tool("home_tweaks").apply(page, once, events, today.isoformat())
 TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
          "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
          "Ulwell", "Herston", "Bovington", "Wool", "Lulworth", "Arne", "Norden"]

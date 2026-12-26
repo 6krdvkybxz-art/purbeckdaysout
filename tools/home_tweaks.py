@@ -1,0 +1,73 @@
+"""Public-page changes to the home page that the private guide doesn't have:
+the tagline with a live count of events, and the compact countdown banner (Swanage Carnival).
+
+build_public.py calls apply(); every replacement is checked by its once(), so a change to the
+source page stops the build instead of quietly publishing something broken.
+"""
+
+TAGLINE = "events across the beautiful Isle of Purbeck"
+OLD_TAGLINE = "The best of Purbeck for families, picked out each week."
+
+CSS = '''
+/* Tagline: shown on phones too */
+@media (max-width: 479px) { .plate .lede { display: block; font-size: 15px; line-height: 1.3; max-width: 24ch; margin-top: 2px; } .plate-signup { margin-top: 7px; } }
+/* The guide's owner-only block is empty here and only left a gap above the first panel */
+.owner-top { display: none; }
+/* Compact countdown banner: title and countdown side by side, the rest behind "More about it" */
+.promo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; align-items: start; padding: 32px 16px 12px; margin-bottom: 16px; }
+.pr-main { display: contents; }
+.pr-kicker { font-size: 1.35rem; margin: 0; grid-column: 1; }
+.promo h2 { font-size: clamp(1.22rem, 4vw, 1.9rem); margin: 0 0 3px; grid-column: 1; }
+.pr-when { font-size: 15px; margin: 0; grid-column: 1; }
+.pr-count { grid-column: 2; grid-row: 1 / span 3; margin: 0; text-align: center; font-size: 14px; }
+.pr-count .n { font-size: 2.6rem; }
+.pr-count .n.word { font-size: 1.5rem; line-height: 1.1; }
+.pr-list { grid-column: 1 / -1; margin: 10px 0 0; }
+.pr-links { grid-column: 1 / -1; margin-top: 10px; gap: 8px; align-items: center; }
+.pr-links a { padding: 6px 13px; font-size: 15px; }
+.pr-more { grid-column: 1 / -1; margin-top: 4px; font-size: 15px; }
+.pr-more summary { cursor: pointer; font-weight: 700; padding: 8px 0 4px; color: var(--promo-gold); }
+.pr-more .pr-text { font-size: 15px; margin: 4px 0 10px; }
+.pr-more .pr-facts { font-size: 15px; }
+@media (max-width: 479px) { .pr-links { gap: 6px; } .pr-links a { padding: 6px 11px; font-size: 14px; white-space: nowrap; } }
+@media (min-width: 760px) { .promo { padding: 36px 24px 16px; } .pr-count .n { font-size: 3.4rem; } .pr-count .n.word { font-size: 2rem; } .pr-count { font-size: 1rem; } }
+</style>
+
+<header class="masthead">'''
+
+
+def count(events, today):
+    """Events still to come (or on now), leaving out cancelled ones. Same rule as countEvents() in the page."""
+    def live(ev):
+        if not isinstance(ev, dict) or "cancelled" in str(ev.get("title", "")).lower():
+            return False
+        if ev.get("dates"):
+            return any(d >= today for d in ev["dates"])
+        return ((ev.get("range") or ev.get("weekly") or {}).get("to") or "") >= today
+    return sum(map(live, events))
+
+
+def apply(page, once, events, today):
+    page = once('</style>\n\n<header class="masthead">', CSS, page)
+    page = once(OLD_TAGLINE, f"{count(events, today)} {TAGLINE}", page)
+    page = once("  function render() {\n    document.querySelectorAll", f'''  // Tagline: how many events are still to come (or on now), leaving out cancelled ones
+  function countEvents() {{
+    const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {{}}).to || "") >= TODAY)).length;
+    if (n) {{ el("lede").textContent = n + " {TAGLINE}"; layoutHeader(); }}
+  }}
+  function render() {{
+    countEvents();
+    document.querySelectorAll''', page)
+    page = once('      <p class="pr-text" id="promo-text"></p>\n', "", page)
+    page = once('''    <div class="pr-side">
+      <p class="pr-count" id="promo-count"></p>
+      <ul class="pr-facts" id="promo-facts"></ul>
+    </div>''', '''    <p class="pr-count" id="promo-count"></p>
+    <details class="pr-more"><summary>More about it</summary>
+      <p class="pr-text" id="promo-text"></p>
+      <ul class="pr-facts" id="promo-facts"></ul>
+    </details>''', page)
+    # Words need smaller type than numbers to fit beside the title
+    page = once('h("span", { class: "n" }, "Day " + dayN)', 'h("span", { class: "n word" }, "Day " + dayN)', page)
+    page = once('h("span", { class: "n" }, "Tomorrow")', 'h("span", { class: "n word" }, "Tomorrow")', page)
+    return page
