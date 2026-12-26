@@ -56,6 +56,30 @@
     "url": "https://www.visit-dorset.com/event/boxing-day-swim/342059301/",
     "kind": "listing",
     "seen": "2026-12-10"
+   },
+   {
+    "name": "#WillDoes",
+    "url": "https://www.willdoes.co.uk/events/willdoes-boxing-day-dip-at-swanage-beach",
+    "kind": "organiser",
+    "seen": "2026-12-26"
+   },
+   {
+    "name": "Swanage Chamber",
+    "url": "https://swanagechamber.co.uk/event/willdoes-boxing-day-dip-at-swanage-beach/",
+    "kind": "listing",
+    "seen": "2026-12-26"
+   },
+   {
+    "name": "Ulwell Holiday Park",
+    "url": "https://www.ulwellholidaypark.co.uk/swanage-boxing-day-dip/",
+    "kind": "listing",
+    "seen": "2026-12-26"
+   },
+   {
+    "name": "Dorset Post",
+    "url": "https://dorsetpost.co.uk/dorset-christmas-new-year-swims/",
+    "kind": "news",
+    "seen": "2026-12-26"
    }
   ],
   "img": "swanage-bay",
@@ -377,6 +401,12 @@
     "url": "https://www.visit-dorset.com/listing/studland-bay/12721301/",
     "kind": "listing",
     "seen": "2026-12-06"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45733/quizmas-trail",
+    "kind": "listing",
+    "seen": "2026-12-26"
    }
   ],
   "img": "studland",
@@ -472,7 +502,7 @@
   "url": "https://www.therex.co.uk/",
   "venue": "The Rex Cinema, West Street, Wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson",
    "default": "onsale"
@@ -599,7 +629,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Swanage Railway",
    "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
@@ -712,7 +742,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -916,7 +946,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -982,7 +1012,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1151,7 +1181,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1209,7 +1239,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1260,7 +1290,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1362,7 +1392,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1482,7 +1512,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1495,7 +1525,10 @@
   "ageBands": [
    "5to11",
    "12plus"
-  ]
+  ],
+  "dateInfo": {
+   "2027-03-20": "2pm matinée and 7:30pm"
+  }
  },
  {
   "about": "The Hub is a new children's space and soft-play café at Tilly Mead in the centre of Swanage, set up by a local teacher. It will run stay-and-play and baby and toddler sessions, craft and cookery workshops, and tuition for older children.\n\nOn opening day there are free activities for children, refreshments, and goody bags to take home. It's a good chance to have a look round and see what's on offer for little ones in town.",
@@ -1543,7 +1576,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1608,7 +1641,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1660,7 +1693,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1714,7 +1747,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1769,7 +1802,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1822,7 +1855,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1983,7 +2016,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2274,7 +2307,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2704,7 +2737,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2757,6 +2790,12 @@
     "name": "Swanage News",
     "seen": "2026-12-11",
     "url": "https://www.swanage.news/perfect-weather-hooks-record-crowd-for-swanage-festival/"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/festival/swanage-fish-festival",
+    "kind": "listing",
+    "seen": "2026-12-26"
    }
   ],
   "src": "Swanage Events",
@@ -3010,7 +3049,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3062,7 +3101,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3118,7 +3157,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3166,7 +3205,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3219,7 +3258,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3498,7 +3537,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3555,7 +3594,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3609,7 +3648,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3663,7 +3702,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
