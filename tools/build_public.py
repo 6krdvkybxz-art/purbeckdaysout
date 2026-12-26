@@ -277,6 +277,10 @@ events, photos = load("events.json", []), load("images.json", {})
 # 3e. Tagline with a live event count, and the compact countdown banner (tools/home_tweaks.py)
 page = tool("home_tweaks").apply(page, once, events, today.isoformat())
 
+# Buttons, after the source page's and the banner's own styles (tools/buttons.py)
+buttons = tool("buttons")
+page = buttons.home(page, once)
+
 # 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
 places_tool = tool("places")
 places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
@@ -343,6 +347,7 @@ def https(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
 event_pages = tool("event_pages")
+event_pages.CSS += buttons.PAGES
 
 def organizer(ev):
     """The organiser named in the event's sources, or else the venue hosting it."""
