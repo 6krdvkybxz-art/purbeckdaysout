@@ -332,6 +332,9 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
             more.append(tips("Great for", ev.get("greatFor")))
             more.append(tips("Good to know", ev.get("goodToKnow")))
         more.append(f'<p class="also">Where: {map_link(ev)}</p>')
+        at = place_of(ev.get("venue"))
+        if at:
+            more.append(f'<p class="also"><a class="map" href="/places/{at["id"]}/">More about {esc(at["name"])}, and what else is on there<span aria-hidden="true"> ›</span></a></p>')
         if not finished:
             more.append(f'<p class="also">Cost: {esc(ev.get("price") or "See listing")}{" · " + esc(ev["ages"]) if ev.get("ages") else ""}</p>')
             links = []
@@ -377,7 +380,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 <link rel="stylesheet" href="/events/event.css?v={CSS_VERSION}">
 {ld}</head>
 <body>
-<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a><a class="bar-link" href="/">What’s on</a></div></header>
+{header("events")}
 <main class="wrap">
 <article class="card{' done' if finished else ''}" data-cat="{cat}">
 {head}
@@ -479,9 +482,25 @@ MAP_JS = """<script>
 })();
 </script>"""
 
+PLACES = []  # set by build_public.py: the year-round places (tools/places.json), once that section is showing
+
+
+def place_of(venue):
+    """The place whose page an event at this venue links to, if it has one."""
+    return next((p for p in PLACES if re.search(p["match"], str(venue or ""), re.I)), None)
+
+
+def header(current=""):
+    here = lambda k: ' aria-current="page"' if k == current == "places" else ""
+    links = '<a class="bar-link" href="/">What’s on</a>'
+    if PLACES:
+        links = f'<nav class="bar-nav" aria-label="Main">{links}<a class="bar-link" href="/places/"{here("places")}>Places to visit</a></nav>'
+    return f'<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a>{links}</div></header>'
+
+
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "3"
+CSS_VERSION = "4"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -514,6 +533,10 @@ a { color: var(--link); text-underline-offset: 2px; }
 .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
 .brand { font-family: var(--font-display); font-weight: 700; font-size: 21px; letter-spacing: .01em; color: #fff; text-decoration: none; padding-top: 3px; }
 .bar-link { color: #fff; font-weight: 700; font-size: 15px; }
+.bar-nav { display: flex; gap: 16px; }
+.bar-nav .bar-link { text-decoration: none; white-space: nowrap; padding: 8px 0 5px; border-bottom: 3px solid transparent; }
+.bar-nav .bar-link:hover, .bar-nav .bar-link[aria-current] { border-bottom-color: var(--gorse); }
+@media (max-width: 479px) { .bar:has(.bar-nav) .brand { font-size: 16px; } .bar-nav { gap: 13px; } }
 
 main { padding-block: 22px 8px; }
 .card { --c: var(--c-festive); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); overflow-wrap: anywhere; }

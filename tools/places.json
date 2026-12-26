@@ -1,0 +1,422 @@
+{
+ "_about": "Year-round places to visit, approved by the site owner on 26 Dec 2026. Read by tools/places.py; the section shows from the 'from' date.",
+ "from": "2026-12-27",
+ "places": [
+  {
+   "id": "farmer-palmers",
+   "name": "Farmer Palmer's",
+   "area": "Organford, near Wareham",
+   "q": "Farmer Palmer's Farm Park BH16 6EU",
+   "cat": "outdoors",
+   "match": "farmer palmer",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "Farm park with animals to meet, tractor rides, and indoor and outdoor play. Best for under-8s.",
+   "about": "A farm park built around younger children, with animals to meet, tractor rides and plenty of space to play. There's soft play and other covered areas as well as the outdoor playgrounds, so a shower needn't end the day.",
+   "when": "Opening days change with the season, so check before you go.",
+   "tips": [
+    "Best for under-8s",
+    "Under-2s get in free",
+    "Water play in summer, so pack spare clothes"
+   ],
+   "url": "https://www.farmerpalmers.co.uk/",
+   "photo": {
+    "thumb": "img/farmer-palmers.webp",
+    "large": "img/farmer-palmers-lg.webp",
+    "credit": "W",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goats_at_Farmer_Palmers_-_geograph.org.uk_-_6284358.jpg"
+   }
+  },
+  {
+   "id": "corfe-castle",
+   "name": "Corfe Castle",
+   "area": "Corfe Castle village",
+   "q": "Corfe Castle National Trust",
+   "cat": "heritage",
+   "match": "corfe castle \\(national trust",
+   "tags": [],
+   "desc": "Clamber round the ruins of a thousand-year-old castle, with views right across Purbeck.",
+   "about": "The ruins stand on a hill above the village, and children can climb right up among the broken towers and tumbled walls. The view from the top takes in the village, the Purbeck Hills and, on running days, the steam trains below.",
+   "when": "Check the National Trust page for the day's times before you go.",
+   "tips": [
+    "Free for National Trust members",
+    "Steep slopes and steps, so wear sturdy shoes",
+    "Easy to pair with a trip on Swanage Railway"
+   ],
+   "url": "https://www.nationaltrust.org.uk/corfe-castle",
+   "photo": {
+    "thumb": "img/corfe-castle.webp",
+    "credit": "Peter Jeffery",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Ruins_of_Corfe_Castle_-_geograph.org.uk_-_6103720.jpg"
+   },
+   "hero": {
+    "file": "hero/corfe.webp",
+    "alt": "Corfe Castle & the Swanage Railway",
+    "credit": "Twosugars47040",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfe_castle_with_Steam_locomotive_approaching_station.jpg"
+   }
+  },
+  {
+   "id": "swanage-railway",
+   "name": "Swanage Railway",
+   "area": "Swanage to Norden",
+   "q": "Swanage Railway Station",
+   "cat": "trains",
+   "match": "swanage railway|harman's cross, corfe castle and norden|norden station",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "Heritage steam and diesel trains between Swanage, Corfe Castle and Norden.",
+   "about": "Heritage trains run through the heart of Purbeck, from the seaside at Swanage past the ruins of Corfe Castle to Norden. You can hop off at Corfe Castle to explore the village, then catch a later train back.",
+   "when": "Trains don't run every day, so check the timetable.",
+   "tips": [
+    "Park at Norden and ride into Swanage to avoid the summer traffic",
+    "Stations at Swanage, Herston, Harman's Cross, Corfe Castle and Norden"
+   ],
+   "url": "https://www.swanagerailway.co.uk/",
+   "photo": {
+    "thumb": "img/swanage-railway.webp",
+    "credit": "Twosugars47040",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfe_castle_with_Steam_locomotive_approaching_station.jpg",
+    "large": "img/swanage-railway-lg.webp"
+   },
+   "hero": {
+    "file": "hero/corfe.webp",
+    "alt": "Corfe Castle & the Swanage Railway",
+    "credit": "Twosugars47040",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corfe_castle_with_Steam_locomotive_approaching_station.jpg"
+   }
+  },
+  {
+   "id": "durlston",
+   "name": "Durlston Country Park",
+   "area": "Swanage",
+   "q": "Durlston Country Park BH19 2JL",
+   "cat": "outdoors",
+   "match": "durlston",
+   "tags": [
+    "under5"
+   ],
+   "desc": "Clifftop walks, the Great Globe, and a castle with a café and free exhibitions.",
+   "about": "A nature reserve on the cliffs just south of Swanage. Walk down to the Great Globe, look out for seabirds and dolphins, then warm up in Durlston Castle, which has a café and changing exhibitions.",
+   "when": "Park open sunrise to sunset all year. Castle open 10am to 4pm from November to March, and to 5pm from April to October.",
+   "tips": [
+    "The castle visitor centre is free",
+    "The castle is closed on Christmas Day and Boxing Day",
+    "Free parkrun every Saturday morning"
+   ],
+   "url": "https://www.durlston.co.uk/visit",
+   "photo": {
+    "thumb": "img/durlston.webp",
+    "credit": "Stevekraken",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Durlston_Head_Castle.jpg"
+   },
+   "hero": {
+    "file": "hero/durlston.webp",
+    "alt": "Durlston Castle, Swanage",
+    "credit": "Des Blenkinsopp",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Durlston_Head_Castle_-_geograph.org.uk_-_4176332.jpg"
+   }
+  },
+  {
+   "id": "monkey-world",
+   "name": "Monkey World",
+   "area": "Near Wool",
+   "q": "Monkey World Ape Rescue Centre, Wareham",
+   "cat": "outdoors",
+   "match": "monkey world",
+   "tags": [
+    "under5"
+   ],
+   "desc": "Rescued chimps, orangutans and monkeys in big outdoor enclosures, with play areas between them.",
+   "about": "A rescue centre for apes and monkeys from around the world, many saved from the pet trade. Paths lead between large enclosures, and there are play areas for children to do some climbing of their own.",
+   "when": "Open 10am to 5pm every day except Christmas Day.",
+   "tips": [
+    "Mostly outdoors, so dress for the weather"
+   ],
+   "url": "https://monkeyworld.org/",
+   "photo": {
+    "thumb": "img/monkey-world.webp",
+    "credit": "Lewis Clarke",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monkey_World_,_Playpark_-_geograph.org.uk_-_1992647.jpg"
+   }
+  },
+  {
+   "id": "etches-collection",
+   "name": "The Etches Collection",
+   "area": "Kimmeridge",
+   "q": "The Etches Collection, Kimmeridge",
+   "cat": "heritage",
+   "match": "etches collection",
+   "tags": [
+    "indoor"
+   ],
+   "desc": "Jurassic sea monsters found on Kimmeridge's own beaches.",
+   "about": "A small museum of fossils collected along this coast by local man Steve Etches, from ammonites to ichthyosaurs. Combine it with a walk down at Kimmeridge Bay.",
+   "when": "Open 10am to 5pm, or 4pm in January. Last admission is 45 minutes before closing.",
+   "tips": [
+    "Adults £9.50, children (5 to 16) £4.75, under-5s free",
+    "A ticket lets you come back free for a year",
+    "No need to book"
+   ],
+   "url": "https://www.theetchescollection.org/",
+   "notEvents": [
+    "etches-collection"
+   ],
+   "photo": {
+    "thumb": "img/etches.webp",
+    "credit": "Jpbowen",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Etches_Collection_building,_Kimmeridge,_Dorset.jpg"
+   }
+  },
+  {
+   "id": "rspb-arne",
+   "name": "RSPB Arne",
+   "area": "Near Wareham",
+   "q": "RSPB Arne BH20 5BJ",
+   "cat": "outdoors",
+   "match": "rspb arne",
+   "tags": [
+    "under5"
+   ],
+   "desc": "Woodland and heath trails down to Poole Harbour, with a good chance of spotting deer.",
+   "about": "A nature reserve of heath, old woodland and shoreline on the edge of Poole Harbour. The trails suit little legs, and there's a visitor centre and café by the car park.",
+   "when": "Check the RSPB page for seasonal times.",
+   "tips": [
+    "Look out for sika deer",
+    "Bring binoculars if you have them"
+   ],
+   "url": "https://www.rspb.org.uk/days-out/reserves/arne",
+   "photo": {
+    "thumb": "img/rspb-arne.webp",
+    "large": "img/rspb-arne-lg.webp",
+    "credit": "Mike Faherty",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arne,_viewpoint_-_geograph.org.uk_-_4987927.jpg"
+   }
+  },
+  {
+   "id": "studland-bay",
+   "name": "Studland Bay",
+   "area": "Studland",
+   "q": "Knoll Beach, Studland BH19 3AQ",
+   "cat": "outdoors",
+   "match": "studland bay|knoll beach",
+   "tags": [
+    "under5"
+   ],
+   "desc": "Miles of sandy beach backed by dunes and heath, with Old Harry Rocks at the far end.",
+   "about": "Long sandy beaches looked after by the National Trust, with shallow water for paddling and dunes to explore behind. A clifftop walk from the village leads out to the chalk stacks of Old Harry Rocks.",
+   "when": "The beach is open all year.",
+   "tips": [
+    "Parking is free for National Trust members",
+    "Keep children well back from the cliff edge at Old Harry"
+   ],
+   "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay",
+   "photo": {
+    "thumb": "img/studland.webp",
+    "credit": "Michael Garlick",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Studland,_Old_Harry_Rocks_-_geograph.org.uk_-_8051329.jpg"
+   },
+   "hero": {
+    "file": "hero/studland.webp",
+    "alt": "The dunes at Knoll Beach, Studland",
+    "credit": "Jorge Franganillo",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Studland_-_Knoll_Beach.jpg"
+   }
+  },
+  {
+   "id": "blue-pool",
+   "name": "The Blue Pool",
+   "area": "Furzebrook, near Wareham",
+   "q": "The Blue Pool, Furzebrook, Wareham",
+   "cat": "outdoors",
+   "match": "blue pool",
+   "tags": [
+    "under5"
+   ],
+   "desc": "Woodland trails around a lake that changes colour, with a tearoom and play area.",
+   "about": "An old clay pit that's now a lake in the woods, known for changing between blue and green with the light. Follow the paths around it, look for the little enchanted doors, then stop at the tearooms.",
+   "when": "Listed as open every day. Check the website for times.",
+   "tips": [
+    "Dogs are welcome",
+    "Wear shoes that can get sandy or muddy"
+   ],
+   "url": "https://bluepooltearooms.co.uk/",
+   "photo": {
+    "thumb": "img/blue-pool.webp",
+    "credit": "Andrew Hackney",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Pool,_Furzebrook_-_geograph.org.uk_-_1504305.jpg"
+   }
+  },
+  {
+   "id": "salt-pig-farm",
+   "name": "Salt Pig the Farm",
+   "area": "Langton Matravers, near Swanage",
+   "q": "Putlake Adventure Farm, Langton Matravers BH19 3EU",
+   "cat": "outdoors",
+   "match": "putlake|salt pig",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "The farm park that used to be Putlake, with animals to meet, a big indoor soft play and a café.",
+   "about": "Many families still know it as Putlake. There are goats, pigs, rabbits, donkeys and alpacas to meet, outdoor play with sandpits and pedal go-karts, and a large indoor soft play for wet days.",
+   "when": "Farm and café open daily, 9am to 4:30pm.",
+   "tips": [
+    "Adults £6.50, children £12.99, under-2s free",
+    "Dogs can come to the café but not the farm area"
+   ],
+   "url": "https://www.thesaltpig.co.uk/salt-pig-farm/",
+   "photo": {
+    "thumb": "img/salt-pig-farm.webp",
+    "large": "img/salt-pig-farm-lg.webp",
+    "credit": "Stephen Fulljames",
+    "license": "CC BY-SA 2.0",
+    "page": "https://www.flickr.com/photos/emptyjames/3679660314/"
+   }
+  },
+  {
+   "id": "swanage-pier",
+   "name": "Swanage Pier",
+   "area": "Swanage",
+   "q": "Swanage Pier",
+   "cat": "heritage",
+   "match": "swanage pier",
+   "tags": [
+    "under5"
+   ],
+   "desc": "A restored Victorian pier for a stroll over the water, with views across the bay.",
+   "about": "A Victorian pier looked after by a local trust. Walk out over the water, read the little brass plaques in the planks, and see who's fishing or diving that day.",
+   "when": "Usually 9am to 4pm from November to March, and to 5pm from April. Closed on Christmas Day, Boxing Day and New Year's Day.",
+   "tips": [
+    "Some winter days close at 3pm",
+    "A quick outing that pairs well with the beach"
+   ],
+   "url": "https://www.swanagepiertrust.com/opening-and-parking",
+   "photo": {
+    "thumb": "img/swanage-pier.webp",
+    "credit": "Daniel Schmidt",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_Pier.jpg",
+    "large": "img/swanage-pier-lg.webp"
+   }
+  },
+  {
+   "id": "tyneham",
+   "name": "Tyneham village",
+   "area": "Near Kimmeridge",
+   "q": "Tyneham Village, Dorset",
+   "cat": "heritage",
+   "match": "tyneham",
+   "tags": [],
+   "desc": "The village left behind in 1943, with its old schoolroom, church and a walk to the sea.",
+   "about": "Everyone in Tyneham had to leave in 1943 so the army could train here, and nobody moved back. You can wander among the empty cottages, see the schoolroom and church, and walk down to Worbarrow Bay.",
+   "when": "Open most weekends and all the main school holidays, from 9am. Exhibitions open 10am to 4pm. It closes when the army is training, so check first.",
+   "tips": [
+    "Free to visit; the car park takes donations",
+    "Stay on the marked paths, as this is an army range"
+   ],
+   "url": "https://tynehamopc.org.uk/visiting-tyneham/opening-times/",
+   "photo": {
+    "thumb": "img/tyneham.webp",
+    "credit": "Graham Horn",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tyneham_village_-_geograph.org.uk_-_2043640.jpg"
+   }
+  },
+  {
+   "id": "lulworth-castle",
+   "name": "Lulworth Castle",
+   "area": "East Lulworth",
+   "q": "Lulworth Castle BH20 5QS",
+   "cat": "heritage",
+   "match": "lulworth castle",
+   "tags": [
+    "under5"
+   ],
+   "desc": "A grand castle in open parkland, with a playground and tearoom.",
+   "about": "A 17th-century castle built like something from a storybook. Climb the tower for the view, then let everyone loose in the park and playground.",
+   "when": "The castle and chapel are closed for the winter until Sunday 14 February 2027. The park and playground are open Sunday to Friday.",
+   "season": "Castle reopens 14 February",
+   "seasonTo": "2027-02-14",
+   "whenAfter": "Check the website for opening times before you go.",
+   "tips": [
+    "Adults £9, children (4 to 15) £6, under-4s free",
+    "Parking is £4 all day",
+    "Closed on Saturdays"
+   ],
+   "url": "https://lulworth.com/visit/places-to-visit/castle-and-park/",
+   "photo": {
+    "thumb": "img/lulworth-castle.webp",
+    "credit": "Hadrianus1959",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lulworth_Castle,_East_Lulworth.jpg"
+   }
+  },
+  {
+   "id": "adventure-park",
+   "name": "Dorset Adventure Park",
+   "area": "Near Corfe Castle",
+   "q": "Dorset Adventure Park, Corfe Castle",
+   "cat": "outdoors",
+   "match": "dorset adventure park",
+   "tags": [],
+   "desc": "Inflatable water park, mud trail and slip and slide for a summer's day.",
+   "about": "Two lakes of giant inflatables, a very muddy trail and a slip and slide, plus a Splash Castle for little ones. Best for children who are happy to get soaked.",
+   "when": "Closed for the winter. The family attractions reopen in spring 2027, and the slip and slide in May.",
+   "season": "Reopens spring 2027",
+   "seasonTo": "2027-06-01",
+   "whenAfter": "Check the website for opening times before you go.",
+   "tips": [
+    "Water park from age 6",
+    "Mud trail and slip and slide from age 4",
+    "Splash Castle for ages 2 to 6",
+    "Book online before you go"
+   ],
+   "url": "https://dorsetadventurepark.com/"
+  },
+  {
+   "id": "tank-museum",
+   "name": "The Tank Museum",
+   "area": "Bovington",
+   "q": "The Tank Museum, Bovington",
+   "cat": "heritage",
+   "match": "tank museum",
+   "tags": [
+    "indoor"
+   ],
+   "desc": "Tanks from the First World War to today, plus soft play and trails in the school holidays.",
+   "about": "Halls full of tanks from the First World War to today, with soft play and holiday trails for younger visitors.",
+   "when": "Closed until further notice while the roof is repaired. Check before you travel, including for the events below.",
+   "closed": true,
+   "tips": [
+    "Booking online is 20% cheaper than paying at the door",
+    "Standard tickets include a free annual pass"
+   ],
+   "url": "https://tankmuseum.org/",
+   "photo": {
+    "thumb": "img/tank-museum.webp",
+    "large": "img/tank-museum-lg.webp",
+    "credit": "Bill Nicholls",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bovington_Tank_Museum_-_geograph.org.uk_-_3414921.jpg"
+   }
+  }
+ ]
+}

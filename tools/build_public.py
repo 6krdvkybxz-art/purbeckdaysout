@@ -276,6 +276,13 @@ events, photos = load("events.json", []), load("images.json", {})
 
 # 3e. Tagline with a live event count, and the compact countdown banner (tools/home_tweaks.py)
 page = tool("home_tweaks").apply(page, once, events, today.isoformat())
+
+# 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
+places_tool = tool("places")
+places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
+if places:
+    page = places_tool.home(page, once, places, events, today)
+
 TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
          "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
          "Ulwell", "Herston", "Bovington", "Wool", "Lulworth", "Arne", "Norden"]
@@ -414,7 +421,9 @@ page = once("@@JSONLD@@", f'<script type="application/ld+json">{jsonld}</script>
 if cf:
     event_pages.ANALYTICS_JS = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                                 f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>")
+event_pages.PLACES = places
 live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, today, os.path.dirname(os.path.abspath(__file__)), ld_by_id)
+place_pages = places_tool.build(site_dir, domain, places, events, today, event_pages) if places else []
 open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
@@ -422,7 +431,7 @@ open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     + ICON_LINKS +
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">\n'
     f'<link rel="stylesheet" href="/events/event.css?v={event_pages.CSS_VERSION}">\n</head>\n<body>\n'
-    '<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a><a class="bar-link" href="/">What’s on</a></div></header>\n'
+    + event_pages.header() + '\n'
     '<main class="wrap"><article class="card"><div class="head"><h1>We couldn’t find that page</h1>'
     '<p class="desc">It may be an old link. Everything that’s on for families across Purbeck is on the main guide.</p></div></article>\n'
     '<p class="else"><a class="btn-gorse" href="/">See what’s on in Purbeck<span aria-hidden="true"> ›</span></a></p></main>\n'
@@ -432,6 +441,7 @@ open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n"
     + "".join(f"  <url><loc>{base}events/{i}/</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in live_pages)
+    + "".join(f"  <url><loc>{base}places/{i}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in ([""] + [p + "/" for p in place_pages] if place_pages else []))
     + "</urlset>\n")
 # Search engines are welcome; crawlers that gather pages for AI training are asked to stay out.
 AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended",
@@ -471,5 +481,5 @@ except Exception as e:  # the page still works without it: listings load as befo
 
 open(out, "w", encoding="utf-8").write(page)
 print(f"build_public: wrote {out} ({len(page)} bytes, {len(graph)} event dates for search engines, {pre_note}, "
-      f"{len(live_pages)} event pages and {gone_pages} finished ones, "
+      f"{len(live_pages)} event pages and {gone_pages} finished ones, {len(place_pages)} place pages, "
       f"suggestions {'by email to ' + email if email else 'hidden'})")
