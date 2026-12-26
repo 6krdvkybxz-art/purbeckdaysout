@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:42+00:00",
+ "updated": "2026-12-26T10:58+00:00",
  "days": {
   "2026-12-26": {
    "label": "Showers",
@@ -14,8 +14,8 @@
    "favour": "out"
   },
   "2026-12-28": {
-   "label": "Dry, cloudy",
-   "icon": "cloud",
+   "label": "Sunny spells",
+   "icon": "part",
    "temp": 10,
    "favour": "out"
   },
@@ -28,19 +28,19 @@
   "2026-12-30": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 7,
+   "temp": 8,
    "favour": ""
   },
   "2026-12-31": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 6,
+   "temp": 7,
    "favour": ""
   },
   "2027-01-01": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 7,
+   "temp": 8,
    "favour": ""
   }
  }

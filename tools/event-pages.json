@@ -314,6 +314,28 @@
   "id": "corfe-xmas",
   "last": "2027-01-03"
  },
+ "durlston-and-the-sea-exhibition": {
+  "title": "Durlston and the Sea exhibition",
+  "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "A free look at the wildlife and history hidden under the waves off Durlston.",
+  "tier": "free",
+  "id": "durlston-and-the-sea-exhibition",
+  "last": "2027-03-18"
+ },
+ "durlston-beginners-birdwatching": {
+  "title": "Beginners’ birdwatching walk at Durlston",
+  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Borrow some binoculars and learn to spot birds with a Durlston ranger in the Easter holidays.",
+  "tier": "low",
+  "id": "durlston-beginners-birdwatching",
+  "last": "2027-03-30"
+ },
  "durlston-castle-tour": {
   "title": "Durlston Castle guided tour",
   "venue": "Durlston Castle, Durlston Country Park",
@@ -335,6 +357,17 @@
   "tier": "free",
   "id": "durlston-christmas-craft",
   "last": "2026-12-21"
+ },
+ "durlston-dinosaur-discovery-2027": {
+  "title": "Dinosaur Discovery at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "An hour with a Durlston ranger finding out about the park's prehistoric past, with games and crafts.",
+  "tier": "low",
+  "id": "durlston-dinosaur-discovery-2027",
+  "last": "2027-04-08"
  },
  "durlston-dolphins-deep-blue": {
   "title": "Dolphins and the Deep Blue Sea",
@@ -369,6 +402,72 @@
   "id": "durlston-insects",
   "last": "2027-01-12"
  },
+ "durlston-kite-making-2027": {
+  "title": "Let's Go Fly a Kite at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Children design and make their own kite with a Durlston ranger, then take it outside to test it.",
+  "tier": "low",
+  "id": "durlston-kite-making-2027",
+  "last": "2027-04-01"
+ },
+ "durlston-meet-a-moth-2027": {
+  "title": "Meet a Moth at Durlston",
+  "venue": "Durlston Castle reception, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Watch a Durlston volunteer open last night's moth traps and see which species turned up.",
+  "tier": "free",
+  "id": "durlston-meet-a-moth-2027",
+  "last": "2027-04-09"
+ },
+ "durlston-nature-scrapbooking": {
+  "title": "Nature scrapbooking for children at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Children make their own nature scrapbook with a Durlston ranger, using the sort of things you find around the park.",
+  "tier": "low",
+  "id": "durlston-nature-scrapbooking",
+  "last": "2027-02-18"
+ },
+ "durlston-new-years-walk": {
+  "title": "New Year's guided walk at Durlston",
+  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "An hour or so with a Durlston ranger, looking at the park's history and rocks and at the wildlife about in January.",
+  "tier": "low",
+  "id": "durlston-new-years-walk",
+  "last": "2027-01-17"
+ },
+ "durlston-park-to-pier-walk": {
+  "title": "Park to Pier guided walk",
+  "venue": "Starts at Durlston Castle, finishes at Swanage Pier",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "A two-hour guided walk from Durlston Castle down to Swanage Pier, with stories about the wildlife, rocks and town on the way.",
+  "tier": "low",
+  "id": "durlston-park-to-pier-walk",
+  "last": "2027-04-25"
+ },
+ "durlston-ranger-scrub-bash": {
+  "title": "Family Scrub Bash with the Durlston ranger",
+  "venue": "Meet at the Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Help a Durlston ranger clear bushes in half term, to open up the ground for wildflowers.",
+  "tier": "free",
+  "id": "durlston-ranger-scrub-bash",
+  "last": "2027-02-16"
+ },
  "durlston-scrub-bash": {
   "title": "Family Scrub Bash at Durlston",
   "venue": "Learning Centre, Durlston Country Park, Swanage (BH19 2JL)",
@@ -377,6 +476,39 @@
   "desc": "Help a Durlston ranger clear scrub with hand tools so the country park's famous wildflowers can thrive, with free hot drinks.",
   "tier": "free",
   "id": "durlston-scrub-bash",
+  "last": "2027-02-17"
+ },
+ "durlston-themed-parkruns-2027": {
+  "title": "Dress-up parkruns at Durlston",
+  "venue": "Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Durlston's Saturday 5k with a dress-up theme for Valentine's, the event's fifth birthday and Easter.",
+  "tier": "free",
+  "id": "durlston-themed-parkruns-2027",
+  "last": "2027-03-27"
+ },
+ "durlston-victorian-exhibition": {
+  "title": "Victorian Durlston exhibition",
+  "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "heritage",
+  "img": "durlston",
+  "desc": "A free exhibition about Durlston's past and two of the men behind it, George Burt and John Mowlem.",
+  "tier": "free",
+  "id": "durlston-victorian-exhibition",
+  "last": "2027-02-11"
+ },
+ "durlston-wild-wednesday-feb-2027": {
+  "title": "Wild Wednesday at Durlston: February half term",
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Drop in to Durlston's Learning Centre for free painting, crafts and activities on the Wednesday of half term.",
+  "tier": "free",
+  "id": "durlston-wild-wednesday-feb-2027",
   "last": "2027-02-17"
  },
  "durlston-wild-wednesdays": {
@@ -389,6 +521,17 @@
   "tier": "free",
   "id": "durlston-wild-wednesdays",
   "last": "2026-12-30"
+ },
+ "durlston-wild-wednesdays-easter-2027": {
+  "title": "Wild Wednesdays at Durlston: Easter holidays",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Free drop-in painting, crafts and activities at Durlston's Learning Centre on both Easter holiday Wednesdays.",
+  "tier": "free",
+  "id": "durlston-wild-wednesdays-easter-2027",
+  "last": "2027-04-07"
  },
  "etches-collection": {
   "title": "The Etches Collection fossil museum",
@@ -589,6 +732,17 @@
   "id": "longthorns-light-trail",
   "last": "2026-12-20"
  },
+ "lulworth-castle-trail-run-2027": {
+  "title": "Lulworth Castle Trail Run and charity walk",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "img": "lulworth-castle",
+  "desc": "A Mother's Day charity run through the Lulworth Estate, with a 5k walk for anyone who'd rather take it steady.",
+  "tier": "high",
+  "id": "lulworth-castle-trail-run-2027",
+  "last": "2027-03-07"
+ },
  "lulworth-lantern-parade": {
   "title": "Lulworth Lanterns: solstice lantern parade",
   "venue": "The Doll's House, West Lulworth (Lulworth Cove)",
@@ -762,6 +916,16 @@
   "id": "purbeck-cider-wassail",
   "last": "2027-01-16"
  },
+ "purbeck-photography-festival-2027": {
+  "title": "Purbeck Photography Festival",
+  "venue": "Sandy Hill Arts, Corfe Castle, plus the Mowlem and the seafront in Swanage",
+  "area": "corfe",
+  "cat": "heritage",
+  "desc": "A new festival with free photography exhibitions in Corfe Castle, at the Mowlem and along Swanage seafront.",
+  "tier": "free",
+  "id": "purbeck-photography-festival-2027",
+  "last": "2027-04-11"
+ },
  "purbeck-valley-folk-festival-2027": {
   "title": "Purbeck Valley Folk Festival",
   "venue": "Purbeck Valley Farm, Valley Road, Corfe Castle",
@@ -875,10 +1039,10 @@
   "area": "wareham",
   "cat": "shows",
   "img": "rex-wareham",
-  "desc": "Disney's Hexed and then The Cat in the Hat, at 3pm on most days of the holidays, in Wareham's small gas-lit cinema.",
+  "desc": "Disney's Hexed and then The Cat in the Hat, on most afternoons from Boxing Day to 7 January, in Wareham's small gas-lit cinema.",
   "tier": "unknown",
   "id": "rex-matinees",
-  "last": "2027-01-02"
+  "last": "2027-01-07"
  },
  "sandy-hill-wassail": {
   "title": "Winter Wassail at Sandy Hill Arts",
@@ -984,7 +1148,7 @@
   "desc": "The Wessex Astronomical Society opens its observatory for an evening of looking at the winter sky. Wrap up warm; clear skies needed.",
   "tier": "low",
   "id": "stargazing",
-  "last": "2027-01-09"
+  "last": "2027-04-10"
  },
  "studland-carols": {
   "title": "Carol Service at St Nicholas' Church",
@@ -1081,6 +1245,16 @@
   "id": "swanage-ghost-walks",
   "last": "2027-04-18"
  },
+ "swanage-library-board-games": {
+  "title": "Board Game Café at Swanage Library",
+  "venue": "Swanage Library, High Street, Swanage",
+  "area": "swanage",
+  "cat": "heritage",
+  "desc": "A free after-school games session at the library every Wednesday, with refreshments and opponents of all ages.",
+  "tier": "free",
+  "id": "swanage-library-board-games",
+  "last": "2027-03-24"
+ },
  "swanage-lookout-tea-cake": {
   "title": "New Year's Day tea and cake at the Lookout",
   "venue": "Swanage Coastwatch Lookout, Peveril Point",
@@ -1152,6 +1326,16 @@
   "tier": "low",
   "id": "tank-museum-bump-baby-toddler-2027",
   "last": "2027-01-24"
+ },
+ "tank-museum-sleepover-2027": {
+  "title": "A Night at the Tank Museum: sleepover",
+  "venue": "The Tank Museum, Bovington",
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "Sleep among the tanks at Bovington, with an after-dark trenches tour, activities, a film, dinner and breakfast.",
+  "tier": "high",
+  "id": "tank-museum-sleepover-2027",
+  "last": "2027-10-02"
  },
  "tank-museum-spring-model-show-2027": {
   "title": "South West Model Show (spring)",
