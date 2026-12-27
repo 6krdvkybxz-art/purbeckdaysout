@@ -3,10 +3,8 @@
 h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 6px 0 8px; }
 .pl-sub { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
 .pl-back { display: inline-block; padding: 6px 0; font-weight: 700; }
-.pl-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.pl-chips { display: flex; flex-wrap: wrap; margin: 0 0 16px; }
 .pl-chips[hidden], .pl-card[hidden] { display: none; }
-.chip { font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px; cursor: pointer; }
-.chip[aria-pressed="true"] { background: var(--sea); border-color: var(--sea); color: var(--sea-ink); }
 .pl-list { display: grid; gap: 12px; }
 .pl-card { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 14px; background: var(--surface); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 3px; padding: 14px 16px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); }
 .pl-card:hover h2 { text-decoration: underline; text-underline-offset: 3px; }

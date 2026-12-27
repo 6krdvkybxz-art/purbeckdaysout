@@ -124,3 +124,16 @@ footer p { margin: 0 0 6px; }
   .details { padding: 2px 16px 16px; }
   .when { font-size: 18px; }
 }
+
+/* Buttons: enamel railway signs (tools/buttons.py) */
+.btn, .btn-gorse, .go { --b: var(--sea); --k: rgba(255,255,255,.75); color: var(--sea-ink); background: var(--b); border: 1px solid var(--k); border-radius: 1px; box-shadow: 0 0 0 2.5px var(--b); margin: 2.5px; font-family: var(--font-display); font-weight: 700; font-size: 16.5px; line-height: 1.2; padding: 10px 13px 7px; }
+.btn-gorse { --b: var(--gorse); --k: rgba(42,29,0,.55); color: var(--gorse-ink); }
+.go span[aria-hidden], .btn-gorse span[aria-hidden] { white-space: nowrap; }
+.btn:focus-visible, .btn-gorse:focus-visible, .go:focus-visible { outline-offset: 4px; }
+.chip { font-family: var(--font-display); font-weight: 700; font-size: 16px; line-height: 1.2; white-space: nowrap; padding: 10px 13px 7px; margin-left: -1px; border: 1px solid var(--ink); border-radius: 0; background: var(--surface); color: var(--ink); cursor: pointer; }
+.chip:hover { background: var(--bg); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.chip:focus-visible { position: relative; z-index: 1; outline-offset: -4px; outline-color: currentColor; box-shadow: none; }
+.pass-btn { color: var(--ink); background: var(--surface); border: 1px solid var(--ink); border-radius: 1px; margin: 2.5px; font-family: var(--font-display); font-size: 16px; line-height: 1.2; padding: 10px 13px 7px; }
+.pass-btn svg { margin-top: -3px; }
+.pl-chips { gap: 8px 0; padding-left: 1px; }
