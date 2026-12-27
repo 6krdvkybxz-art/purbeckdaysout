@@ -47,13 +47,18 @@ def count(events, today):
     return sum(map(live, events))
 
 
+def tagline(n):
+    """"Over 70 events…": the count rounded down to a ten it is really over (80 gives 70). Same rule as countEvents() in the page."""
+    return f"Over {(n - 1) // 10 * 10} {TAGLINE}" if n > 10 else f"{n} {TAGLINE}"
+
+
 def apply(page, once, events, today):
     page = once('</style>\n\n<header class="masthead">', CSS, page)
-    page = once(OLD_TAGLINE, f"{count(events, today)} {TAGLINE}", page)
+    page = once(OLD_TAGLINE, tagline(count(events, today)), page)
     page = once("  function render() {\n    document.querySelectorAll", f'''  // Tagline: how many events are still to come (or on now), leaving out cancelled ones
   function countEvents() {{
     const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {{}}).to || "") >= TODAY)).length;
-    if (n) {{ el("lede").textContent = n + " {TAGLINE}"; layoutHeader(); }}
+    if (n) {{ el("lede").textContent = (n > 10 ? "Over " + Math.floor((n - 1) / 10) * 10 : n) + " {TAGLINE}"; layoutHeader(); }}
   }}
   function render() {{
     countEvents();
