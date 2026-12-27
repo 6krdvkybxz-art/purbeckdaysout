@@ -1,95 +1,5 @@
 [
  {
-  "id": "boxing-swim",
-  "title": "Boxing Day Swim",
-  "area": "swanage",
-  "cat": "outdoors",
-  "dates": [
-   "2026-12-26"
-  ],
-  "time": "11am",
-  "venue": "Swanage Beach",
-  "price": "Free to watch",
-  "tier": "free",
-  "indoor": false,
-  "desc": "Brave swimmers, many in fancy dress, take a Boxing Day dip. A fun one for kids to cheer on from the prom.",
-  "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-  "src": "Swanage News",
-  "about": "Every Boxing Day, a cheerful crowd runs into the sea at Swanage, many of them in fancy dress, to raise money for charity. Lots more come to watch, and the atmosphere on the beach and the promenade is a great way to blow off the Christmas cobwebs.\n\nChildren love spotting the costumes and cheering everyone in (and back out again, quite quickly).",
-  "greatFor": [
-   "Everyone: you don't need to get wet to join in",
-   "A fresh-air outing after Christmas Day",
-   "Spotting the fancy dress"
-  ],
-  "goodToKnow": [
-   "Free to watch",
-   "Lifeguards have been in the water in recent years",
-   "Swimmers: bring a towel, a warm layer and a hot drink"
-  ],
-  "sources": [
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/swanage/whats-on/events-and-festivals-calendar",
-    "kind": "listing",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/whats-on-christmas-in-swanage-2026/",
-    "kind": "news",
-    "seen": "2026-12-03"
-   },
-   {
-    "name": "Swanage Events",
-    "url": "https://www.swanage.events/boxing-day-swim/",
-    "kind": "listing",
-    "seen": "2026-12-04"
-   },
-   {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/event/boxing-day-swim/342059301/",
-    "kind": "listing",
-    "seen": "2026-12-10"
-   },
-   {
-    "name": "#WillDoes",
-    "url": "https://www.willdoes.co.uk/events/willdoes-boxing-day-dip-at-swanage-beach",
-    "kind": "organiser",
-    "seen": "2026-12-26"
-   },
-   {
-    "name": "Swanage Chamber",
-    "url": "https://swanagechamber.co.uk/event/willdoes-boxing-day-dip-at-swanage-beach/",
-    "kind": "listing",
-    "seen": "2026-12-26"
-   },
-   {
-    "name": "Ulwell Holiday Park",
-    "url": "https://www.ulwellholidaypark.co.uk/swanage-boxing-day-dip/",
-    "kind": "listing",
-    "seen": "2026-12-26"
-   },
-   {
-    "name": "Dorset Post",
-    "url": "https://dorsetpost.co.uk/dorset-christmas-new-year-swims/",
-    "kind": "news",
-    "seen": "2026-12-26"
-   }
-  ],
-  "img": "swanage-bay",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
- },
- {
   "id": "parkrun",
   "title": "parkrun at Durlston",
   "area": "swanage",
@@ -161,8 +71,10 @@
   "area": "swanage",
   "cat": "outdoors",
   "dateInfo": {
-   "2026-12-12": "7pm – 8:30pm with the Wessex Astronomical Society: Saturn and winter deep-sky objects",
-   "2027-01-09": "Saturn and winter deep-sky objects, with Jupiter later in the evening"
+   "2027-01-09": "Saturn and winter deep-sky objects, with Jupiter later in the evening",
+   "2027-02-27": "Jupiter, Mars and winter deep-sky objects",
+   "2027-03-13": "The Moon close to the Pleiades cluster, Jupiter with its moon Io crossing in front, and Mars",
+   "2027-04-10": "Later start, 8:15pm – 9:45pm: a slender Moon with earthshine, and Mars close to Jupiter"
   },
   "dateLinks": {
    "2027-01-09": "https://www.durlston.co.uk/event/stargazing-09-01-2027-1900",
@@ -450,32 +362,36 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
+   "default": "onsale",
    "from": "The Rex",
-   "url": "https://www.therex.co.uk/whatson",
-   "default": "onsale"
+   "url": "https://www.therex.co.uk/whatson"
   },
   "booking": "https://www.therex.co.uk/whatson",
   "cat": "shows",
   "dateInfo": {
-   "2026-12-23": "Hexed (Disney animation) at 3pm",
-   "2026-12-24": "Hexed (Disney animation) at 3pm",
    "2026-12-26": "Hexed (Disney animation) at 3pm",
    "2026-12-28": "Hexed (Disney animation) at 3pm",
    "2026-12-29": "Hexed (Disney animation) at 3pm",
    "2026-12-30": "Hexed (Disney animation) at 3pm",
    "2027-01-01": "The Cat in the Hat at 3pm",
-   "2027-01-02": "The Cat in the Hat at 3pm"
+   "2027-01-02": "The Cat in the Hat at 3pm",
+   "2027-01-04": "The Cat in the Hat at 3pm",
+   "2027-01-05": "The Cat in the Hat at 3pm",
+   "2027-01-06": "The Cat in the Hat at 3:30pm",
+   "2027-01-07": "The Cat in the Hat at 3:30pm"
   },
   "dateLinks": {
-   "2026-12-23": "https://therex.admit-one.eu/seats/?perfCode=7523",
-   "2026-12-24": "https://therex.admit-one.eu/seats/?perfCode=7525",
    "2026-12-26": "https://therex.admit-one.eu/seats/?perfCode=7527",
    "2026-12-28": "https://therex.admit-one.eu/seats/?perfCode=7530",
    "2026-12-29": "https://therex.admit-one.eu/seats/?perfCode=7532",
    "2026-12-30": "https://therex.admit-one.eu/seats/?perfCode=7535",
    "2027-01-01": "https://therex.admit-one.eu/seats/?perfCode=7546",
-   "2027-01-02": "https://therex.admit-one.eu/seats/?perfCode=7547"
+   "2027-01-02": "https://therex.admit-one.eu/seats/?perfCode=7547",
+   "2027-01-04": "https://therex.admit-one.eu/seats/?perfCode=7548",
+   "2027-01-05": "https://therex.admit-one.eu/seats/?perfCode=7549",
+   "2027-01-06": "https://therex.admit-one.eu/seats/?perfCode=7550",
+   "2027-01-07": "https://therex.admit-one.eu/seats/?perfCode=7551"
   },
   "dates": [
    "2026-12-26",
@@ -658,10 +574,14 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Swanage Railway",
-   "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
+   "url": "https://ngt.swanagerailway.co.uk/untimed/?templateId=224",
+   "onSale": [
+    "2027-01-02",
+    "2027-01-03"
+   ]
   },
   "booking": "https://ngt.swanagerailway.co.uk/untimed/?templateId=224",
   "cat": "trains",
@@ -975,7 +895,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1041,7 +961,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1210,7 +1130,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1268,7 +1188,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1319,7 +1239,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1421,7 +1341,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1541,7 +1461,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1605,7 +1525,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1670,7 +1590,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1722,7 +1642,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1776,7 +1696,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1831,7 +1751,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1884,7 +1804,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2045,7 +1965,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2336,7 +2256,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2766,7 +2686,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -3078,7 +2998,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3130,7 +3050,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3186,7 +3106,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3234,7 +3154,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3287,7 +3207,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3566,7 +3486,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3623,7 +3543,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3677,7 +3597,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3731,7 +3651,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3824,97 +3744,234 @@
   "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)"
  },
  {
-  "about": "Swanage Library sets aside two hours every Wednesday afternoon for board games and refreshments. You can learn something new or bring an old favourite from home, and there are players of all ages to take on.\n\nIt starts at half past three, so it fits in after school. It's a nice change from screens on a dark winter afternoon, and you can choose some library books while you're there.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "ages": "All ages",
-  "area": "swanage",
-  "cat": "heritage",
-  "desc": "A free after-school games session at the library every Wednesday, with refreshments and opponents of all ages.",
-  "goodToKnow": [
-   "Free to join",
-   "You can bring your own games",
-   "The library's number is 01929 423485 if you want to check a particular week"
-  ],
-  "greatFor": [
-   "After school",
-   "Rainy afternoons",
-   "Grandparents and grandchildren together"
-  ],
-  "id": "swanage-library-board-games",
-  "indoor": true,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Swanage Library",
-    "seen": "2026-12-26",
-    "url": "https://www.dorsetcouncil.gov.uk/libraries-history-culture/libraries/find-your-local-library/dorset-libraries/-/ddl_display/ddl/279450/432951/maximized"
-   },
-   {
-    "kind": "news",
-    "name": "Swanage News",
-    "seen": "2026-12-26",
-    "url": "https://www.swanage.news/new-chapter-for-swanage-library-after-reorganisation/"
-   }
-  ],
-  "src": "Swanage Library",
-  "tier": "free",
-  "time": "Wednesdays, 3:30pm – 5:30pm",
-  "title": "Board Game Café at Swanage Library",
-  "url": "https://www.dorsetcouncil.gov.uk/libraries-history-culture/libraries/find-your-local-library/dorset-libraries/-/ddl_display/ddl/279450/432951/maximized",
-  "venue": "Swanage Library, High Street, Swanage",
-  "weekly": {
-   "day": 3,
-   "from": "2027-01-06",
-   "to": "2027-03-24"
-  }
- },
- {
-  "about": "This one is about how Durlston came to be, and about George Burt and John Mowlem, whose names you'll keep spotting around Swanage once you know them. The displays are in the Fine Foundation Gallery at the country park.\n\nIt's free and open daily for four weeks, so there's no need to plan a day around it. Have a look round when you're up there for a walk, then send the children outside to find some of the history for themselves.",
+  "about": "If your children have started noticing birds but nobody in the family can name them, this is a gentle way in. A ranger takes you round Durlston and shows you how to go about finding and recognising what's there.\n\nYou don't need any kit, as the park has binoculars to lend. The walk usually takes about an hour, a little longer if there's a lot to see.",
   "ageBands": [
    "5to11",
    "12plus"
   ],
   "area": "swanage",
-  "cat": "heritage",
-  "desc": "A free exhibition about Durlston's past and two of the men behind it, George Burt and John Mowlem.",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-30"
+  ],
+  "desc": "Borrow some binoculars and learn to spot birds with a Durlston ranger in the Easter holidays.",
   "goodToKnow": [
-   "Free, with no need to book",
-   "Open daily for the whole run",
-   "Easy to combine with a walk around the park"
+   "No need to book: turn up at Castle Reception",
+   "Binoculars can be borrowed, or bring your own",
+   "Wear comfortable shoes; there may be hills and uneven ground"
   ],
   "greatFor": [
-   "Children doing the Victorians at school",
-   "Rainy days",
-   "Grandparents interested in local history"
+   "Beginners of any age",
+   "Children who love wildlife",
+   "The Easter holidays"
   ],
-  "id": "durlston-victorian-exhibition",
+  "id": "durlston-beginners-birdwatching",
   "img": "durlston",
-  "indoor": true,
+  "indoor": false,
   "pick": false,
-  "price": "Free",
-  "range": {
-   "from": "2027-01-14",
-   "to": "2027-02-11"
-  },
+  "price": "£3.50 per person",
   "sources": [
    {
     "kind": "organiser",
     "name": "Durlston Country Park",
     "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/victorian-durlston-exhibition-14-01-2027-1000"
+    "url": "https://www.durlston.co.uk/event/beginners-birdwatching-guided-walk-30-03-2027-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 11:30am",
+  "title": "Beginners’ birdwatching walk at Durlston",
+  "url": "https://www.durlston.co.uk/event/beginners-birdwatching-guided-walk-30-03-2027-1030",
+  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Durlston sits on the Jurassic Coast, and in this session a ranger takes children back to its prehistoric past. There are games and crafts to do, partly in the Learning Centre and partly outside, so nobody has to sit still for long.\n\nIt's in the afternoon, in the second week of the Easter holidays, so you could have a walk or a picnic in the park first.",
+  "ageBands": [
+   "5to11"
+  ],
+  "ages": "Children, with an adult",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
+  },
+  "booking": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430",
+  "cat": "outdoors",
+  "dates": [
+   "2027-04-08"
+  ],
+  "desc": "An hour with a Durlston ranger finding out about the park's prehistoric past, with games and crafts.",
+  "goodToKnow": [
+   "Booking is required, on Durlston's website",
+   "Children must be accompanied by an adult",
+   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
+  ],
+  "greatFor": [
+   "Dinosaur fans",
+   "Primary-age children",
+   "Easter holidays"
+  ],
+  "id": "durlston-dinosaur-discovery-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per child",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-26",
+    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "2:30pm – 3:30pm",
+  "title": "Dinosaur Discovery at Durlston",
+  "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "In this Easter holiday session a ranger helps children design a kite, put it together and then find out whether it flies. There are games and crafts as well, some in the Learning Centre and some outside.\n\nThe clifftop at Durlston is a good place to try out a kite, and a homemade one that gets off the ground is hard to beat. It lasts an hour, so there's time to explore the park afterwards.",
+  "ageBands": [
+   "5to11"
+  ],
+  "ages": "Children, with an adult",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
+  },
+  "booking": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030",
+  "cat": "outdoors",
+  "dates": [
+   "2027-04-01"
+  ],
+  "desc": "Children design and make their own kite with a Durlston ranger, then take it outside to test it.",
+  "goodToKnow": [
+   "Booking is required, on Durlston's website",
+   "Children must be accompanied by an adult",
+   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "Children who like making things",
+   "Easter holidays"
+  ],
+  "id": "durlston-kite-making-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per child",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-26",
+    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 11:30am",
+  "title": "Let's Go Fly a Kite at Durlston",
+  "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Volunteers at Durlston leave moth traps out overnight, and at this session one of them opens the traps to see what has flown in. More than 650 kinds of moth have been recorded in the park, so there's no telling what you'll find.\n\nIt only takes half an hour, which is about right for children, and it's a chance to look closely at creatures that are normally out while they're asleep.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "dates": [
+   "2027-04-09"
+  ],
+  "desc": "Watch a Durlston volunteer open last night's moth traps and see which species turned up.",
+  "goodToKnow": [
+   "No need to book",
+   "Meet at Durlston Castle reception",
+   "Free, but donations are welcome"
+  ],
+  "greatFor": [
+   "Young bug fans",
+   "A free half hour in the Easter holidays"
+  ],
+  "id": "durlston-meet-a-moth-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · donations welcome",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-26",
+    "url": "https://www.durlston.co.uk/event/meet-a-moth-09-04-2027-1100"
    }
   ],
   "src": "Durlston Country Park",
   "tier": "free",
-  "time": "10am – 4pm",
-  "title": "Victorian Durlston exhibition",
-  "url": "https://www.durlston.co.uk/event/victorian-durlston-exhibition-14-01-2027-1000",
-  "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage"
+  "time": "11am – 11:30am",
+  "title": "Meet a Moth at Durlston",
+  "url": "https://www.durlston.co.uk/event/meet-a-moth-09-04-2027-1100",
+  "venue": "Durlston Castle reception, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "A ranger helps children put together a nature scrapbook from the kind of things they might find around Durlston. There are games as well as crafts, and the hour is split between the Learning Centre and outdoors.\n\nThey come away with something they've made and can keep adding to, which is handy for the rest of half term. A walk round the park afterwards is a good chance to hunt for the next few pages.",
+  "ageBands": [
+   "5to11"
+  ],
+  "ages": "Children, with an adult",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
+  },
+  "booking": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-18"
+  ],
+  "desc": "Children make their own nature scrapbook with a Durlston ranger, using the sort of things you find around the park.",
+  "goodToKnow": [
+   "Book ahead on Durlston's website",
+   "Children must be with an adult",
+   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "Crafty children",
+   "February half term"
+  ],
+  "id": "durlston-nature-scrapbooking",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per child",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-25",
+    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 11:30am",
+  "title": "Nature scrapbooking for children at Durlston",
+  "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "A ranger leads this Sunday morning walk around Durlston, with a bit of everything along the way: how the place came to look as it does, what the cliffs are made of, and which wildlife is about at the start of the year.\n\nIt usually takes about an hour, though it can stretch if there's plenty to see. That's a manageable length for school-age children, and having someone to put questions to makes it more interesting than the same walk on your own.",
@@ -3957,6 +4014,161 @@
   "title": "New Year's guided walk at Durlston",
   "url": "https://www.durlston.co.uk/event/new-years-guided-walk--17-01-2027-1100",
   "venue": "Meet at Castle Reception, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "The walk begins up at Durlston Castle and ends on the seafront at Swanage Pier. Along the way the guide talks about the country park's wildlife, geology and history, then the story of the pier and the town.\n\nWalking from one place to another keeps children going better than a loop does, and there's the pier to aim for. You finish down in Swanage, close to the beach and somewhere to get lunch.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2027-02-21": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030",
+   "2027-03-21": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-03-2027-1030",
+   "2027-04-25": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-25-04-2027-1030"
+  },
+  "dates": [
+   "2027-02-21",
+   "2027-03-21",
+   "2027-04-25"
+  ],
+  "desc": "A two-hour guided walk from Durlston Castle down to Swanage Pier, with stories about the wildlife, rocks and town on the way.",
+  "goodToKnow": [
+   "No need to book: turn up at Durlston Castle reception",
+   "Walking boots are recommended",
+   "The route includes hills and some steps",
+   "It finishes at the pier, so plan how you will get back to Durlston if you park there"
+  ],
+  "greatFor": [
+   "Children happy to walk for two hours",
+   "Visitors getting to know Swanage",
+   "A Sunday morning out"
+  ],
+  "id": "durlston-park-to-pier-walk",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £7 · children £3",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-25",
+    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-25",
+    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-03-2027-1030"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-26",
+    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-25-04-2027-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 12:30pm",
+  "title": "Park to Pier guided walk",
+  "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030",
+  "venue": "Starts at Durlston Castle, finishes at Swanage Pier"
+ },
+ {
+  "about": "Half-term work for children who'd rather be doing something than looking at it. You join the ranger to clear some of the bushes at Durlston, which lets light and space back onto the ground so that wildflowers can grow there.\n\nIt's a proper job that the park needs doing, and you can come back later in the year to see what has come up in the patch you cleared. Expect everyone to go home muddy and hungry.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
+  },
+  "booking": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000",
+  "cat": "outdoors",
+  "dates": [
+   "2027-02-16"
+  ],
+  "desc": "Help a Durlston ranger clear bushes in half term, to open up the ground for wildflowers.",
+  "goodToKnow": [
+   "Free, but you need to book on Durlston's website",
+   "Wear sturdy clothing",
+   "Meet at the Learning Centre"
+  ],
+  "greatFor": [
+   "Active families",
+   "Children who like a real job to do",
+   "February half term"
+  ],
+  "id": "durlston-ranger-scrub-bash",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "Free · booking required",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-25",
+    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "free",
+  "time": "10am – 12:30pm",
+  "title": "Family Scrub Bash with the Durlston ranger",
+  "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000",
+  "venue": "Meet at the Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Most of what people come to Durlston for is above the water. This exhibition is about the rest of it: the wildlife that lives beneath the waves off the headland, and the history that's down there too.\n\nIt opens in time for February half term and is on every day into the middle of March. It's free, so it works well as a warm-up stop before or after a walk along the cliffs, when the children can look out at the same stretch of sea.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "A free look at the wildlife and history hidden under the waves off Durlston.",
+  "goodToKnow": [
+   "Free, with no need to book",
+   "Open daily for the whole run",
+   "In the Fine Foundation Gallery"
+  ],
+  "greatFor": [
+   "Sea-life fans",
+   "February half term",
+   "Rainy days"
+  ],
+  "id": "durlston-and-the-sea-exhibition",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-02-15",
+   "to": "2027-03-18"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-25",
+    "url": "https://www.durlston.co.uk/event/durlston-and-the-sea-exhibition-15-02-2027-1000"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "free",
+  "time": "10am – 4pm",
+  "title": "Durlston and the Sea exhibition",
+  "url": "https://www.durlston.co.uk/event/durlston-and-the-sea-exhibition-15-02-2027-1000",
+  "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage"
  },
  {
   "about": "Three of Durlston's spring parkruns come with a theme. For Valentine's it's hearts and red outfits, for the parkrun's fifth birthday it's your best party clothes, and for Easter it's bunny ears.\n\nThe event itself is the usual friendly Saturday morning 5k, and you can walk, jog or run it. Dressing up is a good way to talk a reluctant child into a long walk, and there will be plenty of costumes to spot as you go.",
@@ -4024,97 +4236,47 @@
   "venue": "Durlston Country Park, Swanage"
  },
  {
-  "about": "Most of what people come to Durlston for is above the water. This exhibition is about the rest of it: the wildlife that lives beneath the waves off the headland, and the history that's down there too.\n\nIt opens in time for February half term and is on every day into the middle of March. It's free, so it works well as a warm-up stop before or after a walk along the cliffs, when the children can look out at the same stretch of sea.",
+  "about": "This one is about how Durlston came to be, and about George Burt and John Mowlem, whose names you'll keep spotting around Swanage once you know them. The displays are in the Fine Foundation Gallery at the country park.\n\nIt's free and open daily for four weeks, so there's no need to plan a day around it. Have a look round when you're up there for a walk, then send the children outside to find some of the history for themselves.",
   "ageBands": [
-   "under5",
    "5to11",
    "12plus"
   ],
   "area": "swanage",
-  "cat": "outdoors",
-  "desc": "A free look at the wildlife and history hidden under the waves off Durlston.",
+  "cat": "heritage",
+  "desc": "A free exhibition about Durlston's past and two of the men behind it, George Burt and John Mowlem.",
   "goodToKnow": [
    "Free, with no need to book",
    "Open daily for the whole run",
-   "In the Fine Foundation Gallery"
+   "Easy to combine with a walk around the park"
   ],
   "greatFor": [
-   "Sea-life fans",
-   "February half term",
-   "Rainy days"
+   "Children doing the Victorians at school",
+   "Rainy days",
+   "Grandparents interested in local history"
   ],
-  "id": "durlston-and-the-sea-exhibition",
+  "id": "durlston-victorian-exhibition",
   "img": "durlston",
   "indoor": true,
   "pick": false,
   "price": "Free",
   "range": {
-   "from": "2027-02-15",
-   "to": "2027-03-18"
+   "from": "2027-01-14",
+   "to": "2027-02-11"
   },
   "sources": [
    {
     "kind": "organiser",
     "name": "Durlston Country Park",
     "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/durlston-and-the-sea-exhibition-15-02-2027-1000"
+    "url": "https://www.durlston.co.uk/event/victorian-durlston-exhibition-14-01-2027-1000"
    }
   ],
   "src": "Durlston Country Park",
   "tier": "free",
   "time": "10am – 4pm",
-  "title": "Durlston and the Sea exhibition",
-  "url": "https://www.durlston.co.uk/event/durlston-and-the-sea-exhibition-15-02-2027-1000",
+  "title": "Victorian Durlston exhibition",
+  "url": "https://www.durlston.co.uk/event/victorian-durlston-exhibition-14-01-2027-1000",
   "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage"
- },
- {
-  "about": "Half-term work for children who'd rather be doing something than looking at it. You join the ranger to clear some of the bushes at Durlston, which lets light and space back onto the ground so that wildflowers can grow there.\n\nIt's a proper job that the park needs doing, and you can come back later in the year to see what has come up in the patch you cleared. Expect everyone to go home muddy and hungry.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-26",
-   "default": "onsale",
-   "from": "Durlston Country Park",
-   "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
-  },
-  "booking": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000",
-  "cat": "outdoors",
-  "dates": [
-   "2027-02-16"
-  ],
-  "desc": "Help a Durlston ranger clear bushes in half term, to open up the ground for wildflowers.",
-  "goodToKnow": [
-   "Free, but you need to book on Durlston's website",
-   "Wear sturdy clothing",
-   "Meet at the Learning Centre"
-  ],
-  "greatFor": [
-   "Active families",
-   "Children who like a real job to do",
-   "February half term"
-  ],
-  "id": "durlston-ranger-scrub-bash",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "Free · booking required",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "free",
-  "time": "10am – 12:30pm",
-  "title": "Family Scrub Bash with the Durlston ranger",
-  "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000",
-  "venue": "Meet at the Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "Durlston opens up its Learning Centre on Wednesdays in the school holidays so children can come in and get stuck into painting, crafts and other activities. This is the February half-term one.\n\nThere's no set start, so you can arrive when it suits you and stay for as long as interest lasts. The Durlston and the Sea exhibition is also on that day, which gives you a second indoor stop if the weather is grim.",
@@ -4159,115 +4321,57 @@
   "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
  },
  {
-  "about": "A ranger helps children put together a nature scrapbook from the kind of things they might find around Durlston. There are games as well as crafts, and the hour is split between the Learning Centre and outdoors.\n\nThey come away with something they've made and can keep adding to, which is handy for the rest of half term. A walk round the park afterwards is a good chance to hunt for the next few pages.",
+  "about": "Durlston opens its Learning Centre on school-holiday Wednesdays so children can drop in for painting, crafts and other activities. You choose when to arrive and how long to stay, which helps if you have little ones or an unpredictable morning.\n\nThe rest of the country park is right outside, so it's easy to fit in a walk along the cliffs before or after.",
   "ageBands": [
+   "under5",
    "5to11"
-  ],
-  "ages": "Children, with an adult",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-26",
-   "default": "onsale",
-   "from": "Durlston Country Park",
-   "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
-  },
-  "booking": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030",
-  "cat": "outdoors",
-  "dates": [
-   "2027-02-18"
-  ],
-  "desc": "Children make their own nature scrapbook with a Durlston ranger, using the sort of things you find around the park.",
-  "goodToKnow": [
-   "Book ahead on Durlston's website",
-   "Children must be with an adult",
-   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
-  ],
-  "greatFor": [
-   "Primary-age children",
-   "Crafty children",
-   "February half term"
-  ],
-  "id": "durlston-nature-scrapbooking",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per child",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "10:30am – 11:30am",
-  "title": "Nature scrapbooking for children at Durlston",
-  "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030",
-  "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
-  "about": "The walk begins up at Durlston Castle and ends on the seafront at Swanage Pier. Along the way the guide talks about the country park's wildlife, geology and history, then the story of the pier and the town.\n\nWalking from one place to another keeps children going better than a loop does, and there's the pier to aim for. You finish down in Swanage, close to the beach and somewhere to get lunch.",
-  "ageBands": [
-   "5to11",
-   "12plus"
   ],
   "area": "swanage",
   "cat": "outdoors",
   "dateLinks": {
-   "2027-02-21": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030",
-   "2027-03-21": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-03-2027-1030",
-   "2027-04-25": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-25-04-2027-1030"
+   "2027-03-31": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100",
+   "2027-04-07": "https://www.durlston.co.uk/event/wild-wednesdays--07-04-2027-1100"
   },
   "dates": [
-   "2027-02-21",
-   "2027-03-21",
-   "2027-04-25"
+   "2027-03-31",
+   "2027-04-07"
   ],
-  "desc": "A two-hour guided walk from Durlston Castle down to Swanage Pier, with stories about the wildlife, rocks and town on the way.",
+  "desc": "Free drop-in painting, crafts and activities at Durlston's Learning Centre on both Easter holiday Wednesdays.",
   "goodToKnow": [
-   "No need to book: turn up at Durlston Castle reception",
-   "Walking boots are recommended",
-   "The route includes hills and some steps",
-   "It finishes at the pier, so plan how you will get back to Durlston if you park there"
+   "No need to book",
+   "Donations by cash or card are appreciated",
+   "Dress for mess"
   ],
   "greatFor": [
-   "Children happy to walk for two hours",
-   "Visitors getting to know Swanage",
-   "A Sunday morning out"
+   "Younger children",
+   "Rainy holiday days",
+   "A free outing"
   ],
-  "id": "durlston-park-to-pier-walk",
+  "id": "durlston-wild-wednesdays-easter-2027",
   "img": "durlston",
-  "indoor": false,
+  "indoor": true,
   "pick": false,
-  "price": "Adults £7 · children £3",
+  "price": "Free · donations welcome",
   "sources": [
    {
     "kind": "organiser",
     "name": "Durlston Country Park",
-    "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030"
-   },
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-03-2027-1030"
+    "seen": "2026-12-26",
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100"
    },
    {
     "kind": "organiser",
     "name": "Durlston Country Park",
     "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-25-04-2027-1030"
+    "url": "https://www.durlston.co.uk/event/wild-wednesdays--07-04-2027-1100"
    }
   ],
   "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "10:30am – 12:30pm",
-  "title": "Park to Pier guided walk",
-  "url": "https://www.durlston.co.uk/event/park-to-pier-guided-walk-21-02-2027-1030",
-  "venue": "Starts at Durlston Castle, finishes at Swanage Pier"
+  "tier": "free",
+  "time": "11am – 3pm",
+  "title": "Wild Wednesdays at Durlston: Easter holidays",
+  "url": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "The Lulworth Trail Run sets off from the castle and loops through the estate. There's a 5k, a 10k that goes round twice, and a 5k walk that leaves just behind the runners, so a family can take part at different speeds.\n\nEveryone gets a medal, and there are cakes and treats at the finish. It's in aid of charity, dogs can join in too, and as it falls on Mother's Day you could make a day of it.",
@@ -4276,7 +4380,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "default": "onsale",
    "from": "#WillDoes",
    "url": "https://www.willdoes.co.uk/events/lulworth-trail-run-2027"
@@ -4337,150 +4441,6 @@
   "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
  },
  {
-  "about": "If your children have started noticing birds but nobody in the family can name them, this is a gentle way in. A ranger takes you round Durlston and shows you how to go about finding and recognising what's there.\n\nYou don't need any kit, as the park has binoculars to lend. The walk usually takes about an hour, a little longer if there's a lot to see.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "dates": [
-   "2027-03-30"
-  ],
-  "desc": "Borrow some binoculars and learn to spot birds with a Durlston ranger in the Easter holidays.",
-  "goodToKnow": [
-   "No need to book: turn up at Castle Reception",
-   "Binoculars can be borrowed, or bring your own",
-   "Wear comfortable shoes; there may be hills and uneven ground"
-  ],
-  "greatFor": [
-   "Beginners of any age",
-   "Children who love wildlife",
-   "The Easter holidays"
-  ],
-  "id": "durlston-beginners-birdwatching",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per person",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-25",
-    "url": "https://www.durlston.co.uk/event/beginners-birdwatching-guided-walk-30-03-2027-1030"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "10:30am – 11:30am",
-  "title": "Beginners’ birdwatching walk at Durlston",
-  "url": "https://www.durlston.co.uk/event/beginners-birdwatching-guided-walk-30-03-2027-1030",
-  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage"
- },
- {
-  "about": "Durlston opens its Learning Centre on school-holiday Wednesdays so children can drop in for painting, crafts and other activities. You choose when to arrive and how long to stay, which helps if you have little ones or an unpredictable morning.\n\nThe rest of the country park is right outside, so it's easy to fit in a walk along the cliffs before or after.",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "dateLinks": {
-   "2027-03-31": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100",
-   "2027-04-07": "https://www.durlston.co.uk/event/wild-wednesdays--07-04-2027-1100"
-  },
-  "dates": [
-   "2027-03-31",
-   "2027-04-07"
-  ],
-  "desc": "Free drop-in painting, crafts and activities at Durlston's Learning Centre on both Easter holiday Wednesdays.",
-  "goodToKnow": [
-   "No need to book",
-   "Donations by cash or card are appreciated",
-   "Dress for mess"
-  ],
-  "greatFor": [
-   "Younger children",
-   "Rainy holiday days",
-   "A free outing"
-  ],
-  "id": "durlston-wild-wednesdays-easter-2027",
-  "img": "durlston",
-  "indoor": true,
-  "pick": false,
-  "price": "Free · donations welcome",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100"
-   },
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--07-04-2027-1100"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "free",
-  "time": "11am – 3pm",
-  "title": "Wild Wednesdays at Durlston: Easter holidays",
-  "url": "https://www.durlston.co.uk/event/wild-wednesdays--31-03-2027-1100",
-  "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
-  "about": "In this Easter holiday session a ranger helps children design a kite, put it together and then find out whether it flies. There are games and crafts as well, some in the Learning Centre and some outside.\n\nThe clifftop at Durlston is a good place to try out a kite, and a homemade one that gets off the ground is hard to beat. It lasts an hour, so there's time to explore the park afterwards.",
-  "ageBands": [
-   "5to11"
-  ],
-  "ages": "Children, with an adult",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-26",
-   "default": "onsale",
-   "from": "Durlston Country Park",
-   "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
-  },
-  "booking": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030",
-  "cat": "outdoors",
-  "dates": [
-   "2027-04-01"
-  ],
-  "desc": "Children design and make their own kite with a Durlston ranger, then take it outside to test it.",
-  "goodToKnow": [
-   "Booking is required, on Durlston's website",
-   "Children must be accompanied by an adult",
-   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
-  ],
-  "greatFor": [
-   "Primary-age children",
-   "Children who like making things",
-   "Easter holidays"
-  ],
-  "id": "durlston-kite-making-2027",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per child",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "10:30am – 11:30am",
-  "title": "Let's Go Fly a Kite at Durlston",
-  "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030",
-  "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
   "about": "This is the first Purbeck Photography Festival, organised with Sandy Hill Arts in Corfe Castle. Its theme is Beyond the Pale, and the pictures are about landscape and who gets to walk in it. Local photographers show alongside national and international artists.\n\nSome of the exhibitions are out on Swanage seafront, so you can look at them on the way to the beach. There are also plans for workshops in cyanotypes and sun-printing, a photography competition and a local school project.",
   "ageBands": [
    "5to11",
@@ -4536,94 +4496,54 @@
   "venue": "Sandy Hill Arts, Corfe Castle, plus the Mowlem and the seafront in Swanage"
  },
  {
-  "about": "Durlston sits on the Jurassic Coast, and in this session a ranger takes children back to its prehistoric past. There are games and crafts to do, partly in the Learning Centre and partly outside, so nobody has to sit still for long.\n\nIt's in the afternoon, in the second week of the Easter holidays, so you could have a walk or a picnic in the park first.",
-  "ageBands": [
-   "5to11"
-  ],
-  "ages": "Children, with an adult",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-26",
-   "default": "onsale",
-   "from": "Durlston Country Park",
-   "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
-  },
-  "booking": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430",
-  "cat": "outdoors",
-  "dates": [
-   "2027-04-08"
-  ],
-  "desc": "An hour with a Durlston ranger finding out about the park's prehistoric past, with games and crafts.",
-  "goodToKnow": [
-   "Booking is required, on Durlston's website",
-   "Children must be accompanied by an adult",
-   "Part of it is outdoors, so dress for the weather and wear comfortable shoes"
-  ],
-  "greatFor": [
-   "Dinosaur fans",
-   "Primary-age children",
-   "Easter holidays"
-  ],
-  "id": "durlston-dinosaur-discovery-2027",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per child",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "2:30pm – 3:30pm",
-  "title": "Dinosaur Discovery at Durlston",
-  "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430",
-  "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
-  "about": "Volunteers at Durlston leave moth traps out overnight, and at this session one of them opens the traps to see what has flown in. More than 650 kinds of moth have been recorded in the park, so there's no telling what you'll find.\n\nIt only takes half an hour, which is about right for children, and it's a chance to look closely at creatures that are normally out while they're asleep.",
+  "about": "Swanage Library sets aside two hours every Wednesday afternoon for board games and refreshments. You can learn something new or bring an old favourite from home, and there are players of all ages to take on.\n\nIt starts at half past three, so it fits in after school. It's a nice change from screens on a dark winter afternoon, and you can choose some library books while you're there.",
   "ageBands": [
    "5to11",
    "12plus"
   ],
+  "ages": "All ages",
   "area": "swanage",
-  "cat": "outdoors",
-  "dates": [
-   "2027-04-09"
-  ],
-  "desc": "Watch a Durlston volunteer open last night's moth traps and see which species turned up.",
+  "cat": "heritage",
+  "desc": "A free after-school games session at the library every Wednesday, with refreshments and opponents of all ages.",
   "goodToKnow": [
-   "No need to book",
-   "Meet at Durlston Castle reception",
-   "Free, but donations are welcome"
+   "Free to join",
+   "You can bring your own games",
+   "The library's number is 01929 423485 if you want to check a particular week"
   ],
   "greatFor": [
-   "Young bug fans",
-   "A free half hour in the Easter holidays"
+   "After school",
+   "Rainy afternoons",
+   "Grandparents and grandchildren together"
   ],
-  "id": "durlston-meet-a-moth-2027",
-  "img": "durlston",
-  "indoor": false,
+  "id": "swanage-library-board-games",
+  "indoor": true,
   "pick": false,
-  "price": "Free · donations welcome",
+  "price": "Free",
   "sources": [
    {
     "kind": "organiser",
-    "name": "Durlston Country Park",
+    "name": "Swanage Library",
     "seen": "2026-12-26",
-    "url": "https://www.durlston.co.uk/event/meet-a-moth-09-04-2027-1100"
+    "url": "https://www.dorsetcouncil.gov.uk/libraries-history-culture/libraries/find-your-local-library/dorset-libraries/-/ddl_display/ddl/279450/432951/maximized"
+   },
+   {
+    "kind": "news",
+    "name": "Swanage News",
+    "seen": "2026-12-26",
+    "url": "https://www.swanage.news/new-chapter-for-swanage-library-after-reorganisation/"
    }
   ],
-  "src": "Durlston Country Park",
+  "src": "Swanage Library",
   "tier": "free",
-  "time": "11am – 11:30am",
-  "title": "Meet a Moth at Durlston",
-  "url": "https://www.durlston.co.uk/event/meet-a-moth-09-04-2027-1100",
-  "venue": "Durlston Castle reception, Durlston Country Park, Swanage"
+  "time": "Wednesdays, 3:30pm – 5:30pm",
+  "title": "Board Game Café at Swanage Library",
+  "url": "https://www.dorsetcouncil.gov.uk/libraries-history-culture/libraries/find-your-local-library/dorset-libraries/-/ddl_display/ddl/279450/432951/maximized",
+  "venue": "Swanage Library, High Street, Swanage",
+  "weekly": {
+   "day": 3,
+   "from": "2027-01-06",
+   "to": "2027-03-24"
+  }
  },
  {
   "about": "Once the day visitors have gone, you stay. The Tank Museum opens overnight for people who want to bed down among the tanks and other military vehicles, with the halls to explore after dark.\n\nThere's a tour of the trenches in the dark, activities and a tank film before lights out, then breakfast in the morning. It's a big-ticket treat, the sort of thing to save for a birthday, and a tank-mad child will be telling people about it for a long time.",
