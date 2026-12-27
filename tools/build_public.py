@@ -274,16 +274,16 @@ def load(name, default):
 
 events, photos = load("events.json", []), load("images.json", {})
 
-# 3e. Tagline with a live event count, and the compact countdown banner (tools/home_tweaks.py)
-page = tool("home_tweaks").apply(page, once, events, today.isoformat())
+# 3e. Tagline with a live count of events and places, and the compact countdown banner (tools/home_tweaks.py)
+places_tool = tool("places")
+places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
+page = tool("home_tweaks").apply(page, once, events, today.isoformat(), len(places))
 
 # Buttons, after the source page's and the banner's own styles (tools/buttons.py)
 buttons = tool("buttons")
 page = buttons.home(page, once)
 
 # 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
-places_tool = tool("places")
-places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
 if places:
     page = places_tool.home(page, once, places, events, today)
 

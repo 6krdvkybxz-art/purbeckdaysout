@@ -5,7 +5,7 @@ build_public.py calls apply(); every replacement is checked by its once(), so a 
 source page stops the build instead of quietly publishing something broken.
 """
 
-TAGLINE = "events across the beautiful Isle of Purbeck"
+ACROSS = "across the beautiful Isle of Purbeck"
 OLD_TAGLINE = "The best of Purbeck for families, picked out each week."
 
 CSS = '''
@@ -47,18 +47,24 @@ def count(events, today):
     return sum(map(live, events))
 
 
-def tagline(n):
-    """"Over 70 events…": the count rounded down to a ten it is really over (80 gives 70). Same rule as countEvents() in the page."""
-    return f"Over {(n - 1) // 10 * 10} {TAGLINE}" if n > 10 else f"{n} {TAGLINE}"
+def words(places):
+    return f"events and places to visit {ACROSS}" if places else f"events {ACROSS}"
 
 
-def apply(page, once, events, today):
+def tagline(n, places):
+    """"Over 90 events and places to visit…": one total, rounded down to a ten it is really over (90 gives 80).
+    Same rule as countEvents() in the page."""
+    n += places
+    return (f"Over {(n - 1) // 10 * 10} " if n > 10 else f"{n} ") + words(places)
+
+
+def apply(page, once, events, today, places=0):
     page = once('</style>\n\n<header class="masthead">', CSS, page)
-    page = once(OLD_TAGLINE, tagline(count(events, today)), page)
-    page = once("  function render() {\n    document.querySelectorAll", f'''  // Tagline: how many events are still to come (or on now), leaving out cancelled ones
+    page = once(OLD_TAGLINE, tagline(count(events, today), places), page)
+    page = once("  function render() {\n    document.querySelectorAll", f'''  // Tagline: events still to come (or on now), leaving out cancelled ones, plus the places to visit
   function countEvents() {{
-    const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {{}}).to || "") >= TODAY)).length;
-    if (n) {{ el("lede").textContent = (n > 10 ? "Over " + Math.floor((n - 1) / 10) * 10 : n) + " {TAGLINE}"; layoutHeader(); }}
+    const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {{}}).to || "") >= TODAY)).length + {places};
+    if (n) {{ el("lede").textContent = (n > 10 ? "Over " + Math.floor((n - 1) / 10) * 10 : n) + " {words(places)}"; layoutHeader(); }}
   }}
   function render() {{
     countEvents();
