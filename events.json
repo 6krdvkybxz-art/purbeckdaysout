@@ -591,7 +591,7 @@
   ],
   "desc": "Three steam engines, two diesels and a bubble car keep trains running all day, with a rare shuttle down to the River Frome.",
   "goodToKnow": [
-   "Book standard travel tickets on the railway's website",
+   "Book travel tickets on the railway's website; single and short-hop tickets cost less if you only want one ride",
    "Several trains have a buffet car",
    "Brake van rides can be booked too, for ages 13 and up, and need a travel ticket as well",
    "Footplate rides on Eddystone are booked separately"
@@ -604,7 +604,7 @@
   "img": "swanage-railway",
   "indoor": false,
   "pick": false,
-  "price": "See listing",
+  "price": "All-day tickets: adults £30.25, children £15.40, family £85.25 · under-5s free",
   "site": "https://www.swanagerailway.co.uk/events/view/winter-warm-up",
   "sources": [
    {
@@ -626,14 +626,14 @@
     "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
    },
    {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/event/winter-warm-up-swanage-railway/363234301/",
     "kind": "listing",
-    "seen": "2026-12-23"
+    "name": "Visit Dorset",
+    "seen": "2026-12-23",
+    "url": "https://www.visit-dorset.com/event/winter-warm-up-swanage-railway/363234301/"
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
+  "tier": "high",
   "time": "Trains from Swanage 9:20am – 4:45pm",
   "title": "Swanage Railway Winter Warm-Up",
   "url": "https://www.swanage.events/swanage-railway-winter-warm-up/",
@@ -2279,7 +2279,7 @@
   "img": "lulworth-castle",
   "indoor": false,
   "pick": false,
-  "price": "Weekend camping: adults £235, ages 13–17 £160, 10–12 £133, 5–9 £113 · under-5s free",
+  "price": "Weekend camping: adults £255, ages 13–17 £165, 10–12 £138, 5–9 £118 · under-5s free",
   "range": {
    "from": "2027-07-29",
    "to": "2027-08-01"
@@ -4598,5 +4598,147 @@
   "title": "A Night at the Tank Museum: sleepover",
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington"
+ },
+ {
+  "about": "Artist Madelaine Devenay shows you how to draw the sea and boats in pen and pencil. It's pitched at complete beginners as well as people who already draw a bit, so nobody needs to arrive feeling good at art.\n\nChildren of 8 and over can join in alongside the grown-ups, which makes it a nice thing to do together rather than a session you sit and watch. Everything you need is provided, and you're a short walk from the cliffs if anyone wants to look at the real thing afterwards.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "8+",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
+  },
+  "booking": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-27"
+  ],
+  "desc": "A two-hour drawing workshop with artist Madelaine Devenay, for adults and children aged 8 and over.",
+  "goodToKnow": [
+   "Book on Durlston's website",
+   "Materials are included",
+   "Wear old clothes, as paint may stain"
+  ],
+  "greatFor": [
+   "Children who love drawing",
+   "A parent-and-child morning",
+   "Easter holidays"
+  ],
+  "id": "durlston-seascape-art-workshop-2027",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "£25 per person, materials provided",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-27",
+    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "high",
+  "time": "11am – 1pm",
+  "title": "Draw seascapes and boats at Durlston",
+  "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "This stretch of land between Ridge and Arne has never been open to the public before. Over the past few years it has been turned from grassland into salt marsh, mudflats and pools, and the sea now flows in and out with the tide.\n\nNew paths lead round the wetland to viewing points and platforms, and they join up with the Hyde's Heath trail, so you can walk across to the main Arne reserve. Ospreys have been visiting, and marsh harriers and white-tailed eagles are among the birds linked with the area. It's due to open in the Easter holidays.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "outdoors",
+  "dates": [
+   "2027-04-01"
+  ],
+  "desc": "First day for a big new wetland reserve next to RSPB Arne, with more than two miles of new paths and places to watch birds.",
+  "goodToKnow": [
+   "Park at the existing RSPB Arne or Ridge car parks",
+   "Some routes will have disabled access, with disabled parking on site",
+   "Bring binoculars if you have them"
+  ],
+  "greatFor": [
+   "Young birdwatchers",
+   "A new family walk",
+   "Easter holidays"
+  ],
+  "id": "arne-moors-opening-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "news",
+    "name": "Swanage News",
+    "seen": "2026-12-27",
+    "url": "https://www.swanage.news/long-awaited-arne-moors-nature-reserve-to-open-in-april-2027/"
+   }
+  ],
+  "src": "Swanage News",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Arne Moors nature reserve opens",
+  "url": "https://www.swanage.news/long-awaited-arne-moors-nature-reserve-to-open-in-april-2027/",
+  "venue": "RSPB Arne Moors, between Ridge and Arne, near Wareham"
+ },
+ {
+  "about": "Most guided walks are for people. This one is for dogs as well, so nobody has to be left at home. You set off from the castle and learn about Durlston as you go round, with other dogs and their owners for company.\n\nIt usually takes about an hour, or a little longer if there's plenty to see. That's a good length for school-age children, and meeting everyone else's dogs is likely to be half the fun for them.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-27",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
+  },
+  "booking": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030",
+  "cat": "outdoors",
+  "dates": [
+   "2027-04-04"
+  ],
+  "desc": "Bring the dog along for an hour-long guided walk round Durlston in the Easter holidays.",
+  "goodToKnow": [
+   "Booking is required, on Durlston's website",
+   "Wear comfortable shoes and dress for the weather",
+   "There may be hills and uneven ground"
+  ],
+  "greatFor": [
+   "Families with a dog",
+   "Dog-mad children",
+   "Easter holidays"
+  ],
+  "id": "durlston-guided-walkies-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per person",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-27",
+    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "10:30am – 11:30am",
+  "title": "Guided 'Walkies' at Durlston",
+  "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030",
+  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage"
  }
 ]

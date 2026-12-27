@@ -29,6 +29,16 @@
   "id": "arne-family-birdwatch",
   "last": "2027-01-24"
  },
+ "arne-moors-opening-2027": {
+  "title": "Arne Moors nature reserve opens",
+  "venue": "RSPB Arne Moors, between Ridge and Arne, near Wareham",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "First day for a big new wetland reserve next to RSPB Arne, with more than two miles of new paths and places to watch birds.",
+  "tier": "unknown",
+  "id": "arne-moors-opening-2027",
+  "last": "2027-04-01"
+ },
  "arne-solstice-sunrise": {
   "title": "Winter Solstice Sunrise Walk at RSPB Arne",
   "venue": "RSPB Arne, Arne Road, near Wareham (BH20 5BJ)",
@@ -391,6 +401,17 @@
   "id": "durlston-elf-trail",
   "last": "2027-01-04"
  },
+ "durlston-guided-walkies-2027": {
+  "title": "Guided 'Walkies' at Durlston",
+  "venue": "Meet at Castle Reception, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Bring the dog along for an hour-long guided walk round Durlston in the Easter holidays.",
+  "tier": "low",
+  "id": "durlston-guided-walkies-2027",
+  "last": "2027-04-04"
+ },
  "durlston-insects": {
   "title": "Incredible Insects of Durlston",
   "venue": "Fine Foundation Gallery, Durlston Country Park",
@@ -477,6 +498,17 @@
   "tier": "free",
   "id": "durlston-scrub-bash",
   "last": "2027-02-17"
+ },
+ "durlston-seascape-art-workshop-2027": {
+  "title": "Draw seascapes and boats at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "A two-hour drawing workshop with artist Madelaine Devenay, for adults and children aged 8 and over.",
+  "tier": "high",
+  "id": "durlston-seascape-art-workshop-2027",
+  "last": "2027-03-27"
  },
  "durlston-themed-parkruns-2027": {
   "title": "Dress-up parkruns at Durlston",
@@ -1019,7 +1051,7 @@
   "cat": "trains",
   "img": "swanage-railway",
   "desc": "Three steam engines, two diesels and a bubble car keep trains running all day, with a rare shuttle down to the River Frome.",
-  "tier": "unknown",
+  "tier": "high",
   "id": "railway-winter-warmup",
   "last": "2027-01-03"
  },
