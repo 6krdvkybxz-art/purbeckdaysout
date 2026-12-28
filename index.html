@@ -1548,6 +1548,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     const count = el("promo-count"); count.textContent = "";
     if (on) count.append(h("span", { class: "n word" }, "Day " + dayN), "of " + len);
     else if (until === 1) count.append(h("span", { class: "n word" }, "Tomorrow"), "it all starts");
+    else if (until >= 91) count.append(h("span", { class: "n" }, String(Math.round(until / 30.44))), "months to go");
     else if (until > 56) count.append(h("span", { class: "n" }, String(Math.floor(until / 7))), "weeks to go");
     else count.append(h("span", { class: "n" }, String(until)), "days to go");
     const facts = el("promo-facts"); facts.textContent = "";

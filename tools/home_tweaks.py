@@ -103,4 +103,7 @@ def apply(page, once, events, today, places=0):
     # Words need smaller type than numbers to fit beside the title
     page = once('h("span", { class: "n" }, "Day " + dayN)', 'h("span", { class: "n word" }, "Day " + dayN)', page)
     page = once('h("span", { class: "n" }, "Tomorrow")', 'h("span", { class: "n word" }, "Tomorrow")', page)
+    # Whole months while the event is three months or more away; then weeks, and days for the last eight weeks
+    page = once("    else if (until > 56) count.append(", '''    else if (until >= 91) count.append(h("span", { class: "n" }, String(Math.round(until / 30.44))), "months to go");
+    else if (until > 56) count.append(''', page)
     return page
