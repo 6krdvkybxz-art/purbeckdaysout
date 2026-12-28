@@ -49,6 +49,9 @@ def purpose(page, once):
     return once('</style>\n\n<header class="masthead">', '''
 .plate .site-name { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1.02; letter-spacing: -0.01em; margin: 0; }
 .plate h1 { font-size: 17px; line-height: 1.15; margin: 3px 0 0; color: var(--sea); }
+/* The tagline runs the full width of the title box; on phones it doesn't make the box wider */
+.plate .lede { max-width: none; }
+@media (max-width: 639px) { .plate .lede { width: 0; min-width: 100%; } }
 @media (min-width: 480px) { .plate .site-name { font-size: clamp(2rem, 6vw, 3.25rem); } .plate h1 { font-size: clamp(1.2rem, 2.6vw, 1.6rem); margin-top: 4px; } }
 </style>
 
