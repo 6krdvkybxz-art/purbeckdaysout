@@ -445,6 +445,7 @@ open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
 open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     f"  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n"
+    + f"  <url><loc>{base}events/</loc><lastmod>{today.isoformat()}</lastmod></url>\n"
     + "".join(f"  <url><loc>{base}events/{i}/</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in live_pages)
     + "".join(f"  <url><loc>{base}places/{i}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in ([""] + [p + "/" for p in place_pages] if place_pages else []))
     + "</urlset>\n")

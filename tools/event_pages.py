@@ -17,6 +17,7 @@ AV_LABEL = {"onsale": "Tickets available", "limited": "Selling fast", "soldout":
 DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 MAX_ROWS = 21
 # Same choice of illustrative photo as the main page (genericPhoto in index.html)
 GENERIC_BY_WORD = [
@@ -83,6 +84,36 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
             if d in (a.get(key) or []):
                 return st
         return a.get("default") if a.get("default") in AV_LABEL else ""
+
+    def title_dates(ev, upcoming):
+        """The dates for a page title: "2027, 31 Jul to 7 Aug", "until 3 Jan 2027" or "Sat 9 Jan 2027".
+
+        Blank for weekly regulars and places open all year (their end date is only how far ahead we list them),
+        and for cancelled events."""
+        if not upcoming or ev.get("weekly") or regular(ev) or "cancelled" in ev["title"].lower():
+            return ""
+        first, last = D(upcoming[0]), D(upcoming[-1])
+        dm = lambda d: f"{d.day} {MON[d.month - 1]}"
+        r = ev.get("range")
+        if r and r["from"] <= T:
+            return f"until {dm(D(r['to']))} {D(r['to']).year}"
+        if first == last:
+            return f"{DOW[first.weekday()]} {dm(first)} {first.year}"
+        if not r and (last - first).days != len(upcoming) - 1:  # separate dates, not one run of days
+            if (first.year, first.month) == (last.year, last.month):
+                return f"{MON[first.month - 1]} {first.year}"
+            return f"{MON[first.month - 1]}{'' if first.year == last.year else f' {first.year}'} to {MON[last.month - 1]} {last.year}"
+        if first.year != last.year:
+            return f"{dm(first)} {first.year} to {dm(last)} {last.year}"
+        start = str(first.day) if first.month == last.month else dm(first)
+        run = f"{start} {'and' if len(upcoming) == 2 else 'to'} {dm(last)}"
+        return f"{first.year}, {run}" if r and ":" not in ev["title"] else f"{run} {last.year}"
+
+    def full_title(ev, upcoming):
+        """The page's <title>, with its dates; the site name is left off when Google would cut it short anyway."""
+        when = title_dates(ev, upcoming)
+        out = ev["title"] + (("" if when[:4].isdigit() or ev["title"][-1] in "?!" else ",") + " " + when if when else "")
+        return out if len(out) > 60 else f"{out} | Purbeck Days Out"
 
     def booking_for(ev, d):
         return https((ev.get("dateLinks") or {}).get(d)) or https(ev.get("booking")) or https((ev.get("availability") or {}).get("url"))
@@ -354,7 +385,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
                   + json.dumps({"@context": "https://schema.org", "@graph": ld_by_id[eid]}, ensure_ascii=False).replace("</", "<\\/")
                   + "</script>\n")
 
-        page_title = f"{title} | Purbeck Days Out"
+        page_title = full_title(ev, upcoming) if not finished else f"{title} | Purbeck Days Out"
         robots = '<meta name="robots" content="noindex">\n' if finished else ""
         return f"""<!doctype html>
 <html lang="en-GB">
@@ -410,10 +441,73 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
     ev_dir = os.path.join(site_dir, "events")
     os.makedirs(ev_dir, exist_ok=True)
     open(os.path.join(ev_dir, "event.css"), "w", encoding="utf-8").write(CSS)
-    open(os.path.join(ev_dir, "index.html"), "w", encoding="utf-8").write(
-        '<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Purbeck Days Out</title>'
-        f'<link rel="canonical" href="{base}"><meta http-equiv="refresh" content="0; url=/"></head>'
-        '<body><a href="/">Purbeck Days Out: what’s on</a></body></html>\n')
+    def all_events():
+        """/events/: a plain list with a link to every upcoming event, by month, so people and search engines can find them all."""
+        day = lambda s: f"{D(s).day} {MON[D(s).month - 1]}"
+        groups = {}
+        for ev in events:
+            if not isinstance(ev, dict) or ev.get("id") not in live:
+                continue
+            up, r, w = [d for d in occurrences(ev) if d >= T], ev.get("range"), ev.get("weekly")
+            if not up:
+                continue
+            if w or regular(ev):
+                key, when = "9", f"{DAY_NAMES[w.get('day', 0)]}s" if w else "Open now"
+            elif r and r["from"] <= T:
+                key, when = "0", f"Until {day(r['to'])}"
+            else:
+                key = up[0][:7]
+                when = f"{day(up[0])} to {day(up[-1])}" if r and len(up) > 1 else f"{DOW[D(up[0]).weekday()]} {day(up[0])}"
+            more = f" · plus {len(up) - 1} more date{'s' if len(up) > 2 else ''}" if not r and not w and len(up) > 1 else ""
+            place = str(ev.get("venue") or "").split(",")[0]
+            order = r["to"] if key == "0" else up[0]
+            groups.setdefault(key, []).append((order, ev["title"], (
+                f'<li><a href="/events/{ev["id"]}/"><span class="d">{when}</span><span><span class="t">{esc(ev["title"])}</span>'
+                f'<small>{esc(place)}{more}{" · To be confirmed" if ev.get("tbc") else ""}</small></span><span aria-hidden="true">›</span></a></li>')))
+        name = lambda k: {"0": "On now", "9": "Regulars"}.get(k) or f"{MONTHS[int(k[5:]) - 1]} {k[:4]}"
+        lists = "".join(f'<section class="month"><h2>{name(k)}</h2><ul class="ev-list">{"".join(x[2] for x in sorted(groups[k]))}</ul></section>\n'
+                        for k in sorted(groups))
+        title = "All upcoming family events in Purbeck"
+        desc = ("Every family event coming up in Swanage, Wareham, Corfe Castle and across Purbeck, month by month: "
+                "festivals, steam trains, shows, walks and markets.")
+        og = f'<meta property="og:image" content="{base}{default_og[0]}">\n' if default_og else ""
+        return f"""<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title} | Purbeck Days Out</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{base}events/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b5a73">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Purbeck Days Out">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{base}events/">
+{og}<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/events/event.css?v={CSS_VERSION}">
+</head>
+<body>
+{header("events")}
+<main class="wrap">
+<h1 class="all-head">All upcoming events</h1>
+<p class="all-sub">Everything on our list, soonest first. To pick by day, place or price, use <a href="/">the main guide</a>.</p>
+{lists}</main>
+<footer><div class="wrap">
+<p>Listings checked every morning. Always confirm details with organisers before heading out.</p>
+<p class="credit">Listings compiled and written by Purbeck Days Out. If you’d like to reuse them, please ask first: hello@purbeckdaysout.co.uk</p>
+</div></footer>
+{ANALYTICS_JS}
+</body>
+</html>
+"""
 
     live, written = [], set()
     for ev in events:
@@ -429,6 +523,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
         memory[ev["id"]]["id"], memory[ev["id"]]["last"] = ev["id"], last
         if not finished:
             live.append(ev["id"])
+    open(os.path.join(ev_dir, "index.html"), "w", encoding="utf-8").write(all_events())
     gone = 0
     for eid, mem in memory.items():
         if eid in written or not ID_OK.match(eid):
@@ -490,6 +585,11 @@ def place_of(venue):
     return next((p for p in PLACES if re.search(p["match"], str(venue or ""), re.I)), None)
 
 
+def regular(ev):
+    """A place that's open all year but listed as an event (its "notEvents" in tools/places.json)."""
+    return any(ev.get("id") in p.get("notEvents", []) for p in PLACES)
+
+
 def header(current=""):
     here = lambda k: ' aria-current="page"' if k == current == "places" else ""
     links = '<a class="bar-link" href="/">What’s on</a>'
@@ -500,7 +600,7 @@ def header(current=""):
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "5"
+CSS_VERSION = "6"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -609,6 +709,17 @@ a.map svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 3px; 
 .card.done h1, .card.done .when { color: var(--muted); }
 
 .else { margin: 22px 0 8px; text-align: center; }
+
+/* All upcoming events (/events/) */
+.all-head { margin: 22px 0 8px; }
+.all-sub { margin: 0 0 6px; max-width: 60ch; }
+.month h2 { font-size: 1.35rem; line-height: 1.15; margin: 24px 0 8px; }
+.ev-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.ev-list a { display: grid; grid-template-columns: 7.4em minmax(0,1fr) auto; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; line-height: 1.35; }
+.ev-list a:hover .t { text-decoration: underline; text-underline-offset: 3px; }
+.ev-list .d { font-weight: 700; }
+.ev-list .t { color: var(--link); font-weight: 600; }
+.ev-list small { display: block; font-size: 14px; color: var(--muted); }
 .btn-gorse { display: inline-block; background: var(--gorse); color: var(--gorse-ink); font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 999px; padding: 12px 22px; }
 .btn-gorse:hover { filter: brightness(1.05); }
 footer { color: var(--muted); font-size: 14px; padding-block: 20px calc(36px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); margin-top: 24px; }

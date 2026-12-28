@@ -106,6 +106,17 @@ a.map svg { width: 14px; height: 14px; vertical-align: -2px; margin-right: 3px; 
 .card.done h1, .card.done .when { color: var(--muted); }
 
 .else { margin: 22px 0 8px; text-align: center; }
+
+/* All upcoming events (/events/) */
+.all-head { margin: 22px 0 8px; }
+.all-sub { margin: 0 0 6px; max-width: 60ch; }
+.month h2 { font-size: 1.35rem; line-height: 1.15; margin: 24px 0 8px; }
+.ev-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.ev-list a { display: grid; grid-template-columns: 7.4em minmax(0,1fr) auto; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; line-height: 1.35; }
+.ev-list a:hover .t { text-decoration: underline; text-underline-offset: 3px; }
+.ev-list .d { font-weight: 700; }
+.ev-list .t { color: var(--link); font-weight: 600; }
+.ev-list small { display: block; font-size: 14px; color: var(--muted); }
 .btn-gorse { display: inline-block; background: var(--gorse); color: var(--gorse-ink); font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 999px; padding: 12px 22px; }
 .btn-gorse:hover { filter: brightness(1.05); }
 footer { color: var(--muted); font-size: 14px; padding-block: 20px calc(36px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); margin-top: 24px; }

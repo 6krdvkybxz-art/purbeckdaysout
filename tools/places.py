@@ -117,7 +117,7 @@ def home(page, once, places, events, today):
 
   <section class="block" id="about">''', page)
     page = once('  <section class="block" id="newsletter">',
-                '  <p class="pl-pointer">Nothing here that suits? <a href="/places/">See places you can visit any time of year</a></p>\n\n'
+                '  <p class="pl-pointer">Looking further ahead? <a href="/events/">See all upcoming events</a><br>Nothing here that suits? <a href="/places/">See places you can visit any time of year</a></p>\n\n'
                 '  <section class="block" id="newsletter">', page)
     # Event cards: the venue links to its place page
     data = json.dumps([{"id": p["id"], "name": p["name"], "match": p["match"]} for p in places], ensure_ascii=False).replace("</", "<\\/")
