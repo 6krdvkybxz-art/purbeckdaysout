@@ -417,6 +417,71 @@
     "license": "CC BY-SA 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Bovington_Tank_Museum_-_geograph.org.uk_-_3414921.jpg"
    }
+  },
+  {
+   "id": "purbeck-sports-centre",
+   "name": "Purbeck Sports Centre",
+   "area": "Wareham",
+   "q": "Purbeck Sports Centre, Worgret Road, Wareham BH20 4PH",
+   "cat": "swimming",
+   "match": "purbeck sports cent|wareham (leisure|sports) cent",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "Wareham's leisure centre, with family swims, inflatable pool sessions and soft play.",
+   "about": "The leisure centre in Wareham has an indoor pool with plenty of sessions for children. Family swims come with floats and balls, and there are separate sessions with a big inflatable for confident swimmers. Away from the water there's Playzone, with slides, a ball pit and puzzles, and a café that overlooks the pool.",
+   "when": "The centre is open every day except over Christmas and New Year. Family swims are at set times that change in the school holidays, so check the swimming timetable before you go.",
+   "tips": [
+    "Under-3s swim free",
+    "One adult can take two under-8s in the pool",
+    "Inflatable sessions are for children aged 5 and over who can swim 25 metres",
+    "Splash and swim session for under-5s on Friday mornings in term time"
+   ],
+   "url": "https://www.dorsetcouncil.gov.uk/sport-leisure/leisure-centres/purbeck-sports-centre/purbeck-sports-centre"
+  },
+  {
+   "id": "ulwell-pool",
+   "name": "Ulwell swimming pool",
+   "area": "Ulwell, near Swanage",
+   "q": "Ulwell Holiday Park, Swanage",
+   "cat": "swimming",
+   "match": "ulwell (cottage|holiday park|swimming|pool)",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "Heated indoor pool with a waterslide and toddler pool, open to everyone.",
+   "about": "The indoor pool at Ulwell Holiday Park is open to the public as well as people staying there. It's heated, with a small waterslide and a separate toddler pool, and there's a viewing area for anyone who'd rather stay dry.",
+   "when": "Open to the public all year, but pool times change and it closes on some term-time afternoons for lessons. Call 01929 422823 before you go.",
+   "tips": [
+    "No need to book",
+    "£5 for adults and £4 for children, free for ages 4 and under",
+    "One adult for every two children under 12",
+    "Some early morning swims are for adults only"
+   ],
+   "url": "https://www.ulwellholidaypark.co.uk/play/facilities/indoor-swimming-pool/"
+  },
+  {
+   "id": "bay-view-pool",
+   "name": "Swanage Bay View swimming pool",
+   "area": "Swanage",
+   "q": "Swanage Bay View Holiday Park, Panorama Road, Swanage BH19 2QS",
+   "cat": "swimming",
+   "match": "bay view",
+   "tags": [
+    "indoor",
+    "under5"
+   ],
+   "desc": "Heated indoor pool at a holiday park above the town, with views of Swanage Bay.",
+   "about": "The indoor pool at Swanage Bay View Holiday Park is heated and looks out towards the bay. It's listed as open to the public for swimming sessions as well as to people staying at the park.",
+   "when": "Public swimming times aren't published online, so call 01929 422130 before you go.",
+   "tips": [
+    "Ask about prices and public sessions when you call",
+    "One adult can take two children aged 4 to 7",
+    "Under-4s need to stay within arm's reach of an adult"
+   ],
+   "url": "https://www.awayresorts.co.uk/parks/dorset/swanage-bay/facilities/"
   }
  ]
 }

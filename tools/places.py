@@ -11,10 +11,11 @@ from urllib.parse import quote
 DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 FILTERS = [("all", "All places"), ("indoor", "Rainy day"), ("under5", "Under 5s"), ("events", "With special events")]
-# The guide's own category drawings (ICONS in index.html), for a place with no photo
+# The guide's own category drawings (ICONS in index.html) plus a swimmer, for a place with no photo
 ICONS = {"trains": '<rect x="3" y="10" width="11" height="6" rx="1"/><rect x="13" y="6" width="7" height="10" rx="1"/><path d="M6 10V6h3v4M5.5 4c1-1 2.5-1 3.5 0"/><circle cx="7" cy="18" r="2"/><circle cx="16" cy="18" r="2"/>',
          "outdoors": '<circle cx="17" cy="7" r="2.5"/><path d="M2 19l6-8 4 5 3-3 7 6z"/>',
-         "heritage": '<path d="M4 20V8h3v2h2V8h2v2h2V8h2v2h2V8h3v12z"/><path d="M10 20v-3.5a2 2 0 0 1 4 0V20"/>'}
+         "heritage": '<path d="M4 20V8h3v2h2V8h2v2h2V8h2v2h2V8h3v12z"/><path d="M10 20v-3.5a2 2 0 0 1 4 0V20"/>',
+         "swimming": '<circle cx="17" cy="8" r="2"/><path d="M4 14l5-5 3-1M9 9l5 5"/><path d="M2 17c1.7-1.3 3.3-1.3 5 0s3.3 1.3 5 0 3.3-1.3 5 0 3.3 1.3 5 0M2 20.5c1.7-1.3 3.3-1.3 5 0s3.3 1.3 5 0 3.3-1.3 5 0 3.3 1.3 5 0"/>'}
 MAX_EVENTS = 5
 
 esc = lambda s: html.escape(str(s or ""), quote=True)
