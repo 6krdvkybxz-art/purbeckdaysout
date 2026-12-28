@@ -36,6 +36,25 @@ CSS = '''
 <header class="masthead">'''
 
 
+# What the site is for, in the words people search with. Used for the home page's title and main heading,
+# and for the links back to it from every other page.
+PURPOSE = "Things to do in Purbeck with kids"
+
+
+def purpose(page, once):
+    """The site's purpose as the main heading, under the site's name, which looks as it did before."""
+    page = once("        <h1>Purbeck Days Out</h1>", f'''        <p class="site-name">Purbeck Days Out</p>
+        <h1>{PURPOSE}</h1>''', page)
+    page = once("<h1>Days Out approvals</h1>", "<h2>Days Out approvals</h2>", page)  # hidden on the public page: not a heading for it
+    return once('</style>\n\n<header class="masthead">', '''
+.plate .site-name { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1.02; letter-spacing: -0.01em; margin: 0; }
+.plate h1 { font-size: 17px; line-height: 1.15; margin: 3px 0 0; color: var(--sea); }
+@media (min-width: 480px) { .plate .site-name { font-size: clamp(2rem, 6vw, 3.25rem); } .plate h1 { font-size: clamp(1.2rem, 2.6vw, 1.6rem); margin-top: 4px; } }
+</style>
+
+<header class="masthead">''', page)
+
+
 def count(events, today):
     """Events still to come (or on now), leaving out cancelled ones. Same rule as countEvents() in the page."""
     def live(ev):

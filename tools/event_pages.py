@@ -115,6 +115,14 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
         out = ev["title"] + (("" if when[:4].isdigit() or ev["title"][-1] in "?!" else ",") + " " + when if when else "")
         return out if len(out) > 60 else f"{out} | Purbeck Days Out"
 
+    def suits(ev):
+        """Who it's good for, from the event's age bands, and whether it's indoors: for the search description."""
+        bands = set(ev.get("ageBands") or [])
+        who = [label for k, label in (("under5", "under-5s"), ("5to11", "primary-age children"), ("12plus", "teens")) if k in bands]
+        out = (["Good for all ages"] if len(who) == 3 else ["For teens and adults"] if who == ["teens"] else
+               ["Good for " + " and ".join(who)] if who else [])
+        return out + (["Indoors"] if ev.get("indoor") else [])
+
     def booking_for(ev, d):
         return https((ev.get("dateLinks") or {}).get(d)) or https(ev.get("booking")) or https((ev.get("availability") or {}).get("url"))
 
@@ -312,7 +320,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
             badge += '<span class="tbc-dot">To be confirmed</span>'
 
         # Preview text: when, where, price, then the short description
-        og_desc = " · ".join(([when] if when else []) + bits + ([price] if price else [])) + ". " + str(ev.get("desc") or "")
+        og_desc = " · ".join(([when] if when else []) + bits + ([price] if price else []) + suits(ev)) + ". " + str(ev.get("desc") or "")
         if sold_out:
             og_desc = "Sold out · " + og_desc
         if finished:
@@ -417,7 +425,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 {head}
 <div class="details">{"".join(more)}</div>
 </article>
-<p class="else"><a class="btn-gorse" href="/">See what else is on in Purbeck<span aria-hidden="true"> ›</span></a></p>
+<p class="else"><a class="btn-gorse" href="/">More things to do in Purbeck with kids<span aria-hidden="true"> ›</span></a></p>
 </main>
 <footer><div class="wrap">
 <p>Listings checked every morning. Always confirm details with organisers before heading out.</p>
@@ -497,8 +505,8 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 <body>
 {header("events")}
 <main class="wrap">
-<h1 class="all-head">All upcoming events</h1>
-<p class="all-sub">Everything on our list, soonest first. To pick by day, place or price, use <a href="/">the main guide</a>.</p>
+<h1 class="all-head">{title}</h1>
+<p class="all-sub">Everything on our list, soonest first. To pick by day, place or price, see our main guide to <a href="/">things to do in Purbeck with kids</a>.</p>
 {lists}</main>
 <footer><div class="wrap">
 <p>Listings checked every morning. Always confirm details with organisers before heading out.</p>

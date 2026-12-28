@@ -44,10 +44,10 @@ links = re.findall(r"<link [^>]*>\n", body.split("<style>", 1)[0])
 for l in links:
     body = body.replace(l, "", 1)
 
-page_title = "Purbeck Days Out"
+page_title = "Things to do in Purbeck with kids | Purbeck Days Out"
 # Kept to about 120 characters so Google shows it whole on a phone
-desc = ("Family days out in Swanage, Wareham, Corfe Castle and Purbeck: "
-        "steam trains, shows, walks and markets, checked daily.")
+desc = ("Things to do with kids in Swanage, Wareham, Corfe Castle and Purbeck: "
+        "steam trains, farm parks, shows and walks, checked daily.")
 # Real icon files (Google can't use an inline data: icon in search results)
 ICON_LINKS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
               '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n'
@@ -277,7 +277,10 @@ events, photos = load("events.json", []), load("images.json", {})
 # 3e. Tagline with a live count of events and places, and the compact countdown banner (tools/home_tweaks.py)
 places_tool = tool("places")
 places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
-page = tool("home_tweaks").apply(page, once, events, today.isoformat(), len(places))
+tweaks = tool("home_tweaks")
+page = tweaks.apply(page, once, events, today.isoformat(), len(places))
+# The site's purpose as the main heading, under its name
+page = tweaks.purpose(page, once)
 
 # Buttons, after the source page's and the banner's own styles (tools/buttons.py)
 buttons = tool("buttons")
@@ -439,7 +442,7 @@ open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     + event_pages.header() + '\n'
     '<main class="wrap"><article class="card"><div class="head"><h1>We couldn’t find that page</h1>'
     '<p class="desc">It may be an old link. Everything that’s on for families across Purbeck is on the main guide.</p></div></article>\n'
-    '<p class="else"><a class="btn-gorse" href="/">See what’s on in Purbeck<span aria-hidden="true"> ›</span></a></p></main>\n'
+    '<p class="else"><a class="btn-gorse" href="/">Things to do in Purbeck with kids<span aria-hidden="true"> ›</span></a></p></main>\n'
     '</body>\n</html>\n')
 
 open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(

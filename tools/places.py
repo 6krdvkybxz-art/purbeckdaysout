@@ -259,6 +259,13 @@ def build(site_dir, domain, places, events, today, ep):
 </html>
 """)
 
+    back = '<p class="else"><a class="btn-gorse" href="/">More things to do in Purbeck with kids<span aria-hidden="true"> ›</span></a></p>'
+
+    def search_desc(p):
+        """The place's description, plus who and what weather it suits, for search results."""
+        good = [label for tag, label in (("under5", "under-5s"), ("indoor", "rainy days")) if tag in p["tags"]]
+        return f"{p['desc']} A family day out in Purbeck{', good for ' + ' and '.join(good) if good else ''}, with tips and what's on."
+
     credit = lambda x: f'{esc(x["credit"])} · <a href="{esc(x["page"])}" target="_blank" rel="noopener">{esc(x["license"])}</a>'
     stamp = lambda p: f'<div class="pl-stamp" aria-hidden="true"><div class="thumb">{picture(p)}</div></div>'
 
@@ -280,14 +287,14 @@ def build(site_dir, domain, places, events, today, ep):
     chips = "".join(f'<button class="chip" type="button" data-show="{k}" aria-pressed="{"true" if k == "all" else "false"}">{label}</button>'
                     for k, label in FILTERS)
     names = [p["name"] for p in places]
-    write("places/", "Places to visit in Purbeck with children",
+    write("places/", "Places to visit in Purbeck with kids",
           "Year-round family days out in Purbeck: " + ", ".join(names[:5]) + " and more, with the special events coming up at each.",
           "og/default.jpg",
-          '<h1>Places to visit any time</h1>\n'
+          '<h1>Places to visit in Purbeck with kids</h1>\n'
           "<p class=\"pl-sub\">Our regular favourites for families. When a place has a special event coming up, it's shown on its card.</p>\n"
           f'<div class="pl-chips" id="pl-chips" role="group" aria-label="Show" hidden>{chips}</div>\n'
           f'<div class="pl-list">{"".join(map(card, places))}</div>\n'
-          '<p class="credit pl-credits">Photos: ' + ", ".join(f'{esc(p["name"])} by {credit(p["photo"])}' for p in places if p.get("photo")) + "</p>",
+          '<p class="credit pl-credits">Photos: ' + ", ".join(f'{esc(p["name"])} by {credit(p["photo"])}' for p in places if p.get("photo")) + "</p>\n" + back,
           {"@context": "https://schema.org", "@type": "ItemList", "name": "Places to visit in Purbeck",
            "itemListElement": [{"@type": "ListItem", "position": i, "name": p["name"], "url": f"{base}places/{p['id']}/"} for i, p in enumerate(places, 1)]},
           FILTER_JS)
@@ -322,9 +329,9 @@ def build(site_dir, domain, places, events, today, ep):
                 + f'<div class="pl-acts"><a class="go" href="{esc(p["url"])}" target="_blank" rel="noopener">Visit website<span aria-hidden="true"> ›</span></a>'
                 + f'<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query={quote(q)}" target="_blank" rel="noopener" data-map="{esc(q)}">Map and directions</a></div>'
                 + (f'<p class="credit">{"Photos" if len(shots) > 1 else "Photo"}: {", ".join(map(credit, shots))}</p>' if shots else "")
-                + "</section></div>")
+                + "</section></div>\n" + back)
         image = og(p)
-        write(f"places/{p['id']}/", p["name"], p["desc"], image, body,
+        write(f"places/{p['id']}/", p["name"] + " with kids", search_desc(p), image, body,
               {"@context": "https://schema.org", "@type": "TouristAttraction", "name": p["name"], "description": p["desc"],
                "url": f"{base}places/{p['id']}/", "sameAs": p["url"], "image": base + image,
                "address": {"@type": "PostalAddress", "addressLocality": p["area"], "addressRegion": "Dorset", "addressCountry": "GB"}},
