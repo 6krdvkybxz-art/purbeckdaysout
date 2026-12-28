@@ -419,7 +419,7 @@
   "img": "rex-wareham",
   "indoor": true,
   "pick": false,
-  "price": "See listing",
+  "price": "Adults £9 · under-18s £6, booking fee included",
   "sources": [
    {
     "kind": "organiser",
@@ -444,10 +444,16 @@
     "name": "The Rex",
     "seen": "2026-12-25",
     "url": "https://www.therex.co.uk/event/112291"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Rex",
+    "seen": "2026-12-27",
+    "url": "https://www.therex.co.uk/news/7424"
    }
   ],
   "src": "The Rex",
-  "tier": "unknown",
+  "tier": "low",
   "time": "3pm · 3:30pm on 6 and 7 January",
   "title": "Family film matinées at the Rex",
   "url": "https://www.therex.co.uk/",
@@ -2094,6 +2100,10 @@
  },
  {
   "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
   "area": "swanage",
   "cat": "outdoors",
   "dateLinks": {
@@ -2124,13 +2134,7 @@
    {
     "kind": "organiser",
     "name": "Durlston Country Park",
-    "seen": "2026-12-09",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100"
-   },
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-09",
+    "seen": "2026-12-27",
     "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
    }
   ],
@@ -2138,12 +2142,8 @@
   "tier": "free",
   "time": "11am – 3pm",
   "title": "Wild Wednesdays at Durlston",
-  "url": "https://www.durlston.co.uk/event/wild-wednesdays--23-12-2026-1100",
-  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ]
+  "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100",
+  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
@@ -2480,7 +2480,19 @@
  },
  {
   "about": "Model makers fill the Tank Museum with scale models of tanks, planes and ships to look at, buy or have a go at building, with traders, exhibitors and modelling demonstrations set out among the real vehicles. Volunteer modellers answer questions all weekend.\n\nThere's plenty for children: a tank-themed soft play and craft station, brick mini-tank building, a model-flying simulator and a build-a-tank table. The Daleks hold a Q&A twice a day, and on Saturday Team Roaming Robots show how to build a fighting robot.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
   "area": "wareham",
+  "availability": {
+   "checked": "2026-12-28",
+   "from": "The Tank Museum",
+   "url": "https://tickets.tankmuseum.org/#calendar_20270206",
+   "default": "onsale",
+   "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel."
+  },
   "booking": "https://tickets.tankmuseum.org/#calendar_20270206",
   "cat": "heritage",
   "dates": [
@@ -2502,7 +2514,7 @@
   "id": "tank-museum-spring-model-show-2027",
   "indoor": true,
   "pick": false,
-  "price": "Standard museum admission · 20% off online",
+  "price": "Online: adults £19.80, children (4–17) £8, family of four £47.96 · under-4s free",
   "site": "https://tankmuseum.org/events/spring-model-show",
   "sources": [
    {
@@ -2518,31 +2530,25 @@
     "url": "https://tankmuseum.org/events/spring-model-show"
    },
    {
-    "name": "Swanage News",
-    "url": "https://www.swanage.news/public-pressure-forces-vital-repairs-to-save-bovington-tank-museum/",
     "kind": "news",
-    "seen": "2026-12-21"
+    "name": "Swanage News",
+    "seen": "2026-12-21",
+    "url": "https://www.swanage.news/public-pressure-forces-vital-repairs-to-save-bovington-tank-museum/"
+   },
+   {
+    "kind": "organiser",
+    "name": "The Tank Museum",
+    "seen": "2026-12-27",
+    "url": "https://tankmuseum.org/events/feb-half-term"
    }
   ],
   "src": "Love It Local Events",
   "tbc": true,
-  "tier": "unknown",
+  "tier": "high",
   "time": "9:30am – 4pm",
   "title": "South West Model Show (spring)",
   "url": "https://loveitlocalevents.co.uk/event/south-west-model-show-spring/2027-02-06/",
-  "venue": "The Tank Museum, Bovington",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "availability": {
-   "checked": "2026-12-28",
-   "from": "The Tank Museum",
-   "url": "https://tickets.tankmuseum.org/#calendar_20270206",
-   "default": "onsale",
-   "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel."
-  }
+  "venue": "The Tank Museum, Bovington"
  },
  {
   "about": "For one weekend the Swanage Railway opens doors that are normally closed to visitors, so you can meet the people who keep the line running and see how it all works. There are bookable hands-on sessions as a guard, a diesel driver or in a signal box, and activities at the Purbeck Mining Museum.\n\nEven without booking an extra, there's the demonstration signal box and the museum at Corfe Castle to explore, a look at how the railway's signalling and communications work, and trips behind steam and diesel engines.",
@@ -3748,6 +3754,12 @@
   ],
   "ages": "All ages",
   "area": "swanage",
+  "availability": {
+   "checked": "2026-12-28",
+   "from": "The Village Inn",
+   "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
+   "note": "Entry is free; the pub says buffet tickets are selling fast."
+  },
   "cat": "festive",
   "dates": [
    "2026-12-31"
@@ -3756,7 +3768,7 @@
   "goodToKnow": [
    "Book buffet tickets by phoning the pub on 01929 427644",
    "General entry is free without the buffet",
-   "Buffet tickets include a welcome drink"
+   "Buffet tickets include one drink"
   ],
   "greatFor": [
    "Older children allowed to stay up",
@@ -3766,7 +3778,7 @@
   "id": "village-inn-new-years-eve",
   "indoor": true,
   "pick": false,
-  "price": "Free entry · buffet tickets £45 adults, £30 under-16s",
+  "price": "Free entry · buffet tickets £45 adults, £20 under-16s",
   "site": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
   "sources": [
    {
@@ -3776,10 +3788,10 @@
     "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/"
    },
    {
-    "name": "The Village Inn",
-    "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
     "kind": "organiser",
-    "seen": "2026-12-28"
+    "name": "The Village Inn",
+    "seen": "2026-12-28",
+    "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
    }
   ],
   "src": "Swanage Events",
@@ -3787,13 +3799,7 @@
   "time": "7pm – 1am · live music 9pm – midnight",
   "title": "Family-friendly New Year's Eve party at the Village Inn",
   "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/",
-  "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)",
-  "availability": {
-   "checked": "2026-12-28",
-   "from": "The Village Inn",
-   "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
-   "note": "Entry is free; the pub says buffet tickets are selling fast."
-  }
+  "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)"
  },
  {
   "about": "If your children have started noticing birds but nobody in the family can name them, this is a gentle way in. A ranger takes you round Durlston and shows you how to go about finding and recognising what's there.\n\nYou don't need any kit, as the park has binoculars to lend. The walk usually takes about an hour, a little longer if there's a lot to see.",
@@ -4804,5 +4810,153 @@
   "title": "Arne Moors nature reserve opens",
   "url": "https://www.swanage.news/long-awaited-arne-moors-nature-reserve-to-open-in-april-2027/",
   "venue": "RSPB Arne Moors, between Ridge and Arne, near Wareham"
+ },
+ {
+  "about": "Lulworth Castle opens again after its winter break with a half-term programme about how castles are put together. Children can find out what the building is made from and learn the trick to making an arch, then settle down in the Courtyard colouring room.\n\nThere are traditional board games for the whole family to play too. All of that is under cover, so rain won't spoil it, and if the sun comes out there's a woodland walk and a playground among the trees for burning off energy.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "area": "wareham",
+  "cat": "heritage",
+  "desc": "Indoor half-term activities at Lulworth Castle: find out how arches stand up, get colouring and play old-fashioned board games.",
+  "goodToKnow": [
+   "The castle activities are all indoors",
+   "Parking is charged on top of admission",
+   "Bring coats and boots if you want to use the woodland playground too"
+  ],
+  "greatFor": [
+   "Rainy half-term days",
+   "Children who like making and building",
+   "Playing together as a family"
+  ],
+  "id": "lulworth-feb-half-term-2027",
+  "img": "lulworth-castle",
+  "indoor": true,
+  "pick": false,
+  "price": "Adults £10 · children £8 · seniors £9 · parking £4",
+  "range": {
+   "from": "2027-02-14",
+   "to": "2027-02-18"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lulworth Castle",
+    "seen": "2026-12-28",
+    "url": "https://lulworth.com/visit/whats-on-at-lulworth/"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-28",
+    "url": "https://www.visit-dorset.com/listing/lulworth-castle-and-park/15549301/"
+   }
+  ],
+  "src": "Lulworth Castle",
+  "tier": "low",
+  "time": "See listing",
+  "title": "Discover Lulworth Castle: February half term",
+  "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
+ },
+ {
+  "about": "For the Easter holidays Lulworth Castle takes its activities out into the grounds. There are two trails to follow: a nature trail for spotting signs of spring, and the Wyvern's Return Trail, which has more of an adventure to it and the chance to win a chocolate prize.\n\nBetween trails there are games set out on the lawn, for a bit of friendly competition. It starts on Easter Sunday and carries on into the second week of the holidays.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "area": "wareham",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-28",
+   "2027-03-29",
+   "2027-03-30",
+   "2027-03-31",
+   "2027-04-01",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-06",
+   "2027-04-07",
+   "2027-04-08"
+  ],
+  "desc": "Easter holiday trails and lawn games in the castle grounds, with a chocolate prize to be won on the Wyvern's Return Trail.",
+  "goodToKnow": [
+   "Closed on Fridays and Saturdays",
+   "Parking is charged on top of admission",
+   "Most of it is outdoors, so dress for the weather"
+  ],
+  "greatFor": [
+   "Easter holiday days out",
+   "Children who like following a trail",
+   "Letting off steam outdoors"
+  ],
+  "id": "lulworth-spring-awakening-2027",
+  "img": "lulworth-castle",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £10 · children £8 · seniors £9 · parking £4",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lulworth Castle",
+    "seen": "2026-12-28",
+    "url": "https://lulworth.com/visit/whats-on-at-lulworth/"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-28",
+    "url": "https://www.visit-dorset.com/listing/lulworth-castle-and-park/15549301/"
+   }
+  ],
+  "src": "Lulworth Castle",
+  "tier": "low",
+  "time": "See listing",
+  "title": "Spring Awakening at Lulworth Castle",
+  "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
+ },
+ {
+  "about": "Rows of classic, sports, performance and supercars park up in the grounds of Lulworth Castle for this yearly charity show, now in its 11th year. It raises money for the Dorset Blind Association, which supports people with sight loss across the county.\n\nYou can wander among the cars and pick a favourite, and there's live entertainment, activities for families, local traders and food and drink to fill the rest of the day. The castle makes quite a backdrop for a supercar.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "heritage",
+  "dates": [
+   "2027-05-16"
+  ],
+  "desc": "Classic cars, sports cars and supercars lined up in front of Lulworth Castle, with live entertainment and family activities, in aid of a local charity.",
+  "goodToKnow": [
+   "Showing a car costs £18 and is booked through the Dorset Blind Association",
+   "Money raised goes to the charity"
+  ],
+  "greatFor": [
+   "Car-mad children",
+   "Grandparents who remember the classics",
+   "A day out for a good cause"
+  ],
+  "id": "lulworth-motor-show-2027",
+  "img": "lulworth-castle",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lulworth Castle",
+    "seen": "2026-12-28",
+    "url": "https://lulworth.com/visit/whats-on-at-lulworth/"
+   }
+  ],
+  "src": "Lulworth Castle",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Dorset Blind Association Motor Show",
+  "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
  }
 ]

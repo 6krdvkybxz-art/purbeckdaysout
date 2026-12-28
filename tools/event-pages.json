@@ -775,6 +775,17 @@
   "id": "lulworth-castle-trail-run-2027",
   "last": "2027-03-07"
  },
+ "lulworth-feb-half-term-2027": {
+  "title": "Discover Lulworth Castle: February half term",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)",
+  "area": "wareham",
+  "cat": "heritage",
+  "img": "lulworth-castle",
+  "desc": "Indoor half-term activities at Lulworth Castle: find out how arches stand up, get colouring and play old-fashioned board games.",
+  "tier": "low",
+  "id": "lulworth-feb-half-term-2027",
+  "last": "2027-02-18"
+ },
  "lulworth-lantern-parade": {
   "title": "Lulworth Lanterns: solstice lantern parade",
   "venue": "The Doll's House, West Lulworth (Lulworth Cove)",
@@ -784,6 +795,28 @@
   "tier": "free",
   "id": "lulworth-lantern-parade",
   "last": "2026-12-21"
+ },
+ "lulworth-motor-show-2027": {
+  "title": "Dorset Blind Association Motor Show",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)",
+  "area": "wareham",
+  "cat": "heritage",
+  "img": "lulworth-castle",
+  "desc": "Classic cars, sports cars and supercars lined up in front of Lulworth Castle, with live entertainment and family activities, in aid of a local charity.",
+  "tier": "unknown",
+  "id": "lulworth-motor-show-2027",
+  "last": "2027-05-16"
+ },
+ "lulworth-spring-awakening-2027": {
+  "title": "Spring Awakening at Lulworth Castle",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "img": "lulworth-castle",
+  "desc": "Easter holiday trails and lawn games in the castle grounds, with a chocolate prize to be won on the Wyvern's Return Trail.",
+  "tier": "low",
+  "id": "lulworth-spring-awakening-2027",
+  "last": "2027-04-08"
  },
  "lulworth-xmas": {
   "title": "Christmas at Lulworth Castle",
@@ -1072,7 +1105,7 @@
   "cat": "shows",
   "img": "rex-wareham",
   "desc": "Disney's Hexed and then The Cat in the Hat, on most afternoons from Boxing Day to 7 January, in Wareham's small gas-lit cinema.",
-  "tier": "unknown",
+  "tier": "low",
   "id": "rex-matinees",
   "last": "2027-01-07"
  },
@@ -1375,7 +1408,7 @@
   "area": "wareham",
   "cat": "heritage",
   "desc": "A weekend show of scale-model tanks, planes and ships at the Tank Museum, with soft play, model building, Daleks and fighting robots for children.",
-  "tier": "unknown",
+  "tier": "high",
   "id": "tank-museum-spring-model-show-2027",
   "last": "2027-02-07"
  },
