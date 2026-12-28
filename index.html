@@ -471,7 +471,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       <div class="plate">
         <p class="site-name">Purbeck Days Out</p>
         <h1>Things to do in Purbeck with kids</h1>
-        <p class="lede" id="lede">Over 90 events and places to visit across the beautiful Isle of Purbeck</p>
+        <p class="lede" id="lede">Over 100 events and places to visit across the beautiful Isle of Purbeck</p>
       </div>
     </div>
   </div>
@@ -643,7 +643,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     <h2>Places to visit any time</h2>
     <p class="pl-sub">Farm parks, castles, beaches and museums for the days when there's no special event on.</p>
     <div class="pl-teasers"><a class="pl-t" href="/places/farmer-palmers/"><div class="pl-pic" aria-hidden="true"><img src="/img/farmer-palmers.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Farmer Palmer&#x27;s</h3><p>Organford, near Wareham</p><p class="on">Sat 6 Mar: Mother&#x27;s Day weekend at Farmer Palmer&#x27;s</p></div></a><a class="pl-t" href="/places/corfe-castle/"><div class="pl-pic" aria-hidden="true"><img src="/img/corfe-castle.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Corfe Castle</h3><p>Corfe Castle village</p><p class="on">Until 3 Jan: Christmas at Corfe Castle</p></div></a><a class="pl-t" href="/places/durlston/"><div class="pl-pic" aria-hidden="true"><img src="/img/durlston.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Durlston Country Park</h3><p>Swanage</p><p class="on">Until 12 Jan: Incredible Insects of Durlston</p></div></a></div>
-    <a class="pl-all" href="/places/">See all 15 places ›</a>
+    <a class="pl-all" href="/places/">See all 18 places ›</a>
   </section>
 
   <section class="block" id="about">
@@ -925,7 +925,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 
   // Tagline: events still to come (or on now), leaving out cancelled ones, plus the places to visit
   function countEvents() {
-    const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {}).to || "") >= TODAY)).length + 15;
+    const n = EVENTS.filter(ev => !/cancelled/i.test(ev.title) && (ev.dates ? ev.dates.some(d => d >= TODAY) : ((ev.range || ev.weekly || {}).to || "") >= TODAY)).length + 18;
     if (n) { el("lede").textContent = (n > 10 ? "Over " + Math.floor((n - 1) / 10) * 10 : n) + " events and places to visit across the beautiful Isle of Purbeck"; layoutHeader(); }
   }
   function render() {
@@ -1295,7 +1295,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
   const svg = d => '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + "</svg>";
   const WAVES = '<svg class="waves" viewBox="0 0 50 30" aria-hidden="true"><path d="M0 5 q6.25 -4 12.5 0 t12.5 0 t12.5 0 t12.5 0 M0 15 q6.25 -4 12.5 0 t12.5 0 t12.5 0 t12.5 0 M0 25 q6.25 -4 12.5 0 t12.5 0 t12.5 0 t12.5 0"/></svg>';
   // Places with their own page (tools/places.json), found by matching an event's venue
-  const PLACES = [{"id": "farmer-palmers", "name": "Farmer Palmer's", "match": "farmer palmer"}, {"id": "corfe-castle", "name": "Corfe Castle", "match": "corfe castle \\(national trust"}, {"id": "swanage-railway", "name": "Swanage Railway", "match": "swanage railway|harman's cross, corfe castle and norden|norden station"}, {"id": "durlston", "name": "Durlston Country Park", "match": "durlston"}, {"id": "monkey-world", "name": "Monkey World", "match": "monkey world"}, {"id": "etches-collection", "name": "The Etches Collection", "match": "etches collection"}, {"id": "rspb-arne", "name": "RSPB Arne", "match": "rspb arne"}, {"id": "studland-bay", "name": "Studland Bay", "match": "studland bay|knoll beach"}, {"id": "blue-pool", "name": "The Blue Pool", "match": "blue pool"}, {"id": "salt-pig-farm", "name": "Salt Pig the Farm", "match": "putlake|salt pig"}, {"id": "swanage-pier", "name": "Swanage Pier", "match": "swanage pier"}, {"id": "tyneham", "name": "Tyneham village", "match": "tyneham"}, {"id": "lulworth-castle", "name": "Lulworth Castle", "match": "lulworth castle"}, {"id": "adventure-park", "name": "Dorset Adventure Park", "match": "dorset adventure park"}, {"id": "tank-museum", "name": "The Tank Museum", "match": "tank museum"}].map(p => Object.assign(p, { re: new RegExp(p.match, "i") }));
+  const PLACES = [{"id": "farmer-palmers", "name": "Farmer Palmer's", "match": "farmer palmer"}, {"id": "corfe-castle", "name": "Corfe Castle", "match": "corfe castle \\(national trust"}, {"id": "swanage-railway", "name": "Swanage Railway", "match": "swanage railway|harman's cross, corfe castle and norden|norden station"}, {"id": "durlston", "name": "Durlston Country Park", "match": "durlston"}, {"id": "monkey-world", "name": "Monkey World", "match": "monkey world"}, {"id": "etches-collection", "name": "The Etches Collection", "match": "etches collection"}, {"id": "rspb-arne", "name": "RSPB Arne", "match": "rspb arne"}, {"id": "studland-bay", "name": "Studland Bay", "match": "studland bay|knoll beach"}, {"id": "blue-pool", "name": "The Blue Pool", "match": "blue pool"}, {"id": "salt-pig-farm", "name": "Salt Pig the Farm", "match": "putlake|salt pig"}, {"id": "swanage-pier", "name": "Swanage Pier", "match": "swanage pier"}, {"id": "tyneham", "name": "Tyneham village", "match": "tyneham"}, {"id": "lulworth-castle", "name": "Lulworth Castle", "match": "lulworth castle"}, {"id": "adventure-park", "name": "Dorset Adventure Park", "match": "dorset adventure park"}, {"id": "tank-museum", "name": "The Tank Museum", "match": "tank museum"}, {"id": "purbeck-sports-centre", "name": "Purbeck Sports Centre", "match": "purbeck sports cent|wareham (leisure|sports) cent"}, {"id": "ulwell-pool", "name": "Ulwell swimming pool", "match": "ulwell (cottage|holiday park|swimming|pool)"}, {"id": "bay-view-pool", "name": "Swanage Bay View swimming pool", "match": "bay view"}].map(p => Object.assign(p, { re: new RegExp(p.match, "i") }));
   const placeOf = ev => PLACES.find(p => p.re.test(ev.venue)) || null;
   const ICONS = {
     festive: svg('<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4l-5.3 3 1.2-6-4.5-4.1 6-.7z"/>'),
