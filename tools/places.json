@@ -1,5 +1,5 @@
 {
- "_about": "Year-round places to visit, approved by the site owner on 26 Dec 2026. Read by tools/places.py; the section shows from the 'from' date.",
+ "_about": "Year-round places to visit, approved by the site owner on 26 and 28 Dec 2026. Read by tools/places.py; the section shows from the 'from' date.",
  "from": "2026-12-27",
  "places": [
   {
@@ -429,12 +429,14 @@
     "indoor",
     "under5"
    ],
-   "desc": "Wareham's leisure centre, with family swims, inflatable pool sessions and soft play.",
-   "about": "The leisure centre in Wareham has an indoor pool with plenty of sessions for children. Family swims come with floats and balls, and there are separate sessions with a big inflatable for confident swimmers. Away from the water there's Playzone, with slides, a ball pit and puzzles, and a café that overlooks the pool.",
-   "when": "The centre is open every day except over Christmas and New Year. Family swims are at set times that change in the school holidays, so check the swimming timetable before you go.",
+   "desc": "Wareham's leisure centre, with family swims, soft play, tennis, badminton, squash and more.",
+   "about": "The leisure centre in Wareham has an indoor pool with plenty of sessions for children. Family swims come with floats and balls, and there are separate sessions with a big inflatable for confident swimmers. Away from the water you can book tennis, badminton, table tennis, squash, basketball or pickleball by the session, and there are football, hockey and cricket pitches for groups. Little ones have Playzone, with slides, a ball pit and puzzles, and there's a café that overlooks the pool.",
+   "when": "The centre is open every day except over Christmas and New Year. Family swims are at set times that change in the school holidays, so check the swimming timetable. Call 01929 500000 to book a court.",
    "tips": [
-    "Under-3s swim free",
-    "One adult can take two under-8s in the pool",
+    "You don't need to be a member, and parking is free",
+    "For tennis, badminton and squash, one adult playing with children pays the junior rate",
+    "Rackets and footballs can be hired",
+    "Under-3s swim free, and one adult can take two under-8s in the pool",
     "Inflatable sessions are for children aged 5 and over who can swim 25 metres",
     "Splash and swim session for under-5s on Friday mornings in term time"
    ],
@@ -473,7 +475,7 @@
     "indoor",
     "under5"
    ],
-   "desc": "Heated indoor pool above the town with views of Swanage Bay, open to everyone.",
+   "desc": "Heated indoor pool at a holiday park above the town, with views of Swanage Bay.",
    "about": "The indoor pool at Swanage Bay View Holiday Park is heated and looks out towards the bay. It's open to the public as well as people staying at the park.",
    "when": "Public swimming times aren't published online, so call 01929 422130 before you go.",
    "tips": [
