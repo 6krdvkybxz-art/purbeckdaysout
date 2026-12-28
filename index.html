@@ -125,13 +125,8 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 
 .nl-hint { font-weight: 400; opacity: .8; font-size: 14px; }
 .news .form label.nl-tick { display: inline-flex; flex-direction: row; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; min-height: 32px; cursor: pointer; }
 #newsletter { scroll-margin-top: 130px; }
-@media (max-width: 479px) { .news-chip { display: none; } }
 .news .nl-tick input { width: 18px; height: 18px; margin: 0; accent-color: var(--gorse); flex: none; }
 .nl-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.news-chip { background: var(--surface); color: var(--ink); }
-.plate-signup { display: inline-block; margin-top: 8px; padding: 5px 12px; border-radius: 999px; background: var(--sea); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
-.plate-signup:hover { filter: brightness(1.1); }
-@media (max-width: 479px) { .plate-signup { margin-top: 5px; padding: 4px 10px; font-size: 13px; } }
 .sub-row { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding-block: 8px; font-size: 14px; overflow-wrap: anywhere; }
 .sub-row:first-child { border-top: 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -393,7 +388,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 }
 
 /* Tagline: shown on phones too */
-@media (max-width: 479px) { .plate .lede { display: block; font-size: 15px; line-height: 1.3; max-width: 24ch; margin-top: 2px; } .plate-signup { margin-top: 7px; } }
+@media (max-width: 479px) { .plate .lede { display: block; font-size: 15px; line-height: 1.3; max-width: 24ch; margin-top: 2px; } }
 /* The guide's owner-only block is empty here and only left a gap above the first panel */
 .owner-top { display: none; }
 /* Compact countdown banner: title and countdown side by side, the rest behind "More about it" */
@@ -424,22 +419,24 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 .chip:hover { background: var(--bg); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
 .chip:focus-visible { position: relative; z-index: 1; outline-offset: -4px; outline-color: currentColor; box-shadow: none; }
-.btn-plain, .news-chip { --b: var(--surface); --k: var(--ink); color: var(--ink); }
-.suggest-chip, .plate-signup, .pr-links a { background: var(--b); border: 1px solid var(--k); border-radius: 1px; box-shadow: 0 0 0 2.5px var(--b); font-family: var(--font-display); line-height: 1.2; }
+.btn-plain { --b: var(--surface); --k: var(--ink); color: var(--ink); }
+.suggest-chip, .pr-links a { background: var(--b); border: 1px solid var(--k); border-radius: 1px; box-shadow: 0 0 0 2.5px var(--b); font-family: var(--font-display); line-height: 1.2; }
 .suggest-chip { --b: var(--gorse); --k: rgba(42,29,0,.55); font-size: 16px; padding: 8px 12px 5px; margin: 2.5px; }
-.suggest-chip.news-chip { --b: var(--surface); --k: var(--ink); }
-.plate-signup { --b: var(--sea); --k: rgba(255,255,255,.75); font-size: 14.5px; padding: 6px 10px 3px; margin: 10px 2.5px 2.5px; }
 .pr-links a { --b: transparent; --k: rgba(255,255,255,.75); font-size: 15px; padding: 8px 11px 5px; margin: 2.5px 0; }
 .pr-links a:first-child { --b: var(--promo-gold); --k: rgba(42,29,0,.55); background: var(--b); border-color: var(--k); margin: 2.5px; }
-.suggest-chip:focus-visible, .plate-signup:focus-visible, .pr-links a:focus-visible { outline-offset: 4px; }
+.suggest-chip:focus-visible, .pr-links a:focus-visible { outline-offset: 4px; }
 .when { gap: 0; padding-left: 1px; }
-@media (max-width: 479px) { .plate-signup { font-size: 14px; } .pr-links a { font-size: 14px; padding: 8px 7px 5px; } }
+@media (max-width: 479px) { .pr-links a { font-size: 14px; padding: 8px 7px 5px; } }
 
-/* Places to visit: top menu, the line under the events, and the three places below the newsletter */
+/* Places to visit: top menu (with the weekly email sign-up), the line under the events, and the three places below the newsletter */
 .topnav { background: var(--sea); color: #fff; padding-top: env(safe-area-inset-top, 0px); }
 .topnav .wrap { display: flex; align-items: center; gap: 4px 18px; min-height: 46px; }
 .topnav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 11px 0 8px; border-bottom: 3px solid transparent; white-space: nowrap; }
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
+.topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
+.topnav a.nav-email:hover { background: #fff; color: var(--sea); }
+@media (max-width: 479px) { .nav-email .long { display: none; } .nav-email .w { text-transform: uppercase; } }
+@media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 .pl-pointer { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
 .pl-pointer a, .pl-all { font-weight: 700; }
 .pl-sub { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
@@ -463,7 +460,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 @media (min-width: 480px) { .plate .site-name { font-size: clamp(2rem, 6vw, 3.25rem); } .plate h1 { font-size: clamp(1.2rem, 2.6vw, 1.6rem); margin-top: 4px; } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/">Places to visit</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/">Places to visit</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
 <header class="masthead">
   <div class="pic">
     <img class="scene" id="scene" alt="" decoding="async">
@@ -475,7 +472,6 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
         <p class="site-name">Purbeck Days Out</p>
         <h1>Things to do in Purbeck with kids</h1>
         <p class="lede" id="lede">Over 90 events and places to visit across the beautiful Isle of Purbeck</p>
-        <a class="plate-signup" href="#newsletter">Get the weekly email &rarr;</a>
       </div>
     </div>
   </div>
@@ -492,7 +488,6 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
       <button class="chip" data-when="custom" id="w-custom">Pick dates</button>
     </div>
     <a class="suggest-chip" href="#suggest" id="suggest-top" aria-label="Suggest an event">Suggest<span class="long"> an event</span></a>
-    <a class="suggest-chip news-chip" href="#newsletter" aria-label="Get the newsletter">Newsletter</a>
     </div>
     <div class="custom" id="custom-row" hidden>
       <label for="d-from">From</label><input type="date" id="d-from">

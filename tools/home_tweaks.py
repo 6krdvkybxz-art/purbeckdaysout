@@ -10,7 +10,7 @@ OLD_TAGLINE = "The best of Purbeck for families, picked out each week."
 
 CSS = '''
 /* Tagline: shown on phones too */
-@media (max-width: 479px) { .plate .lede { display: block; font-size: 15px; line-height: 1.3; max-width: 24ch; margin-top: 2px; } .plate-signup { margin-top: 7px; } }
+@media (max-width: 479px) { .plate .lede { display: block; font-size: 15px; line-height: 1.3; max-width: 24ch; margin-top: 2px; } }
 /* The guide's owner-only block is empty here and only left a gap above the first panel */
 .owner-top { display: none; }
 /* Compact countdown banner: title and countdown side by side, the rest behind "More about it" */

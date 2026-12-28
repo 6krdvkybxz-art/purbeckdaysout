@@ -70,11 +70,15 @@ def picture(p):
 
 # ---------- Home page ----------
 HOME_CSS = '''
-/* Places to visit: top menu, the line under the events, and the three places below the newsletter */
+/* Places to visit: top menu (with the weekly email sign-up), the line under the events, and the three places below the newsletter */
 .topnav { background: var(--sea); color: #fff; padding-top: env(safe-area-inset-top, 0px); }
 .topnav .wrap { display: flex; align-items: center; gap: 4px 18px; min-height: 46px; }
 .topnav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 11px 0 8px; border-bottom: 3px solid transparent; white-space: nowrap; }
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
+.topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
+.topnav a.nav-email:hover { background: #fff; color: var(--sea); }
+@media (max-width: 479px) { .nav-email .long { display: none; } .nav-email .w { text-transform: uppercase; } }
+@media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 .pl-pointer { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
 .pl-pointer a, .pl-all { font-weight: 700; }
 .pl-sub { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
@@ -91,7 +95,7 @@ HOME_CSS = '''
 @media (min-width: 760px) { .pl-teasers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/">Places to visit</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/">Places to visit</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
 <header class="masthead">'''
 
 
