@@ -1054,6 +1054,17 @@
   "id": "railway-end-of-steam-weekend",
   "last": "2027-07-11"
  },
+ "railway-gruffalo-easter-2027": {
+  "title": "The Gruffalo at Swanage Railway",
+  "venue": "Swanage Railway",
+  "area": "swanage",
+  "cat": "trains",
+  "img": "swanage-railway",
+  "desc": "Meet the Gruffalo and take a heritage train ride past Corfe Castle over the Easter bank holiday weekend.",
+  "tier": "unknown",
+  "id": "railway-gruffalo-easter-2027",
+  "last": "2027-03-29"
+ },
  "railway-home-front-weekend": {
   "title": "Swanage Railway Home Front Weekend",
   "venue": "Swanage Railway stations, Swanage to Norden",
@@ -1319,6 +1330,16 @@
   "tier": "high",
   "id": "swanage-ghost-walks",
   "last": "2027-04-18"
+ },
+ "swanage-jazz-festival-2027": {
+  "title": "Swanage Jazz Festival",
+  "venue": "The Mowlem, Sandpit Field and venues around Swanage",
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "A weekend of live jazz around the town, with free fringe concerts and a parade along the seafront on the Saturday.",
+  "tier": "unknown",
+  "id": "swanage-jazz-festival-2027",
+  "last": "2027-07-11"
  },
  "swanage-library-board-games": {
   "title": "Board Game Café at Swanage Library",

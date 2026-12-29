@@ -5018,5 +5018,104 @@
   "title": "Spring Awakening at Lulworth Castle",
   "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
   "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
+ },
+ {
+  "about": "The Gruffalo is coming to Swanage Railway for the Easter weekend, purple prickles and all. He'll make appearances at intervals through the day, so children who know Julia Donaldson and Axel Scheffler's book by heart can meet him and have a photo taken together.\n\nThere are children's activities as well, and the trains are half the fun. The line runs through the Purbeck countryside and past the ruins of Corfe Castle, and you can have a look round the old stations along the way.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "area": "swanage",
+  "cat": "trains",
+  "dates": [
+   "2027-03-26",
+   "2027-03-27",
+   "2027-03-28",
+   "2027-03-29"
+  ],
+  "desc": "Meet the Gruffalo and take a heritage train ride past Corfe Castle over the Easter bank holiday weekend.",
+  "goodToKnow": [
+   "The railway recommends booking early",
+   "The Gruffalo appears at intervals, not all day",
+   "The railway takes card payments only"
+  ],
+  "greatFor": [
+   "Gruffalo fans",
+   "Younger children",
+   "Train-loving families"
+  ],
+  "id": "railway-gruffalo-easter-2027",
+  "img": "swanage-railway",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Swanage Railway",
+    "seen": "2026-12-29",
+    "url": "https://www.swanagerailway.co.uk/events/view/the-gruffalo-is-coming-to-swanage-railway-this-easter"
+   }
+  ],
+  "src": "Swanage Railway",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "The Gruffalo at Swanage Railway",
+  "url": "https://www.swanagerailway.co.uk/events/view/the-gruffalo-is-coming-to-swanage-railway-this-easter",
+  "venue": "Swanage Railway"
+ },
+ {
+  "about": "For one weekend in July there's jazz all over Swanage, from local players to national names. The main concerts are at the Mowlem and in a marquee on Sandpit Field, and pubs and hotels around town put on free fringe sets.\n\nWith children, the easiest way in is the Saturday parade along Shore Road, right beside the beach. You can watch it go by, catch some free music and get back to the sandcastles. The festival closes with a big finale on the Sunday.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "A weekend of live jazz around the town, with free fringe concerts and a parade along the seafront on the Saturday.",
+  "goodToKnow": [
+   "The parade is along Shore Road on the Saturday",
+   "Main concerts need tickets; the fringe is free",
+   "Volunteers get free entry to the venues, space allowing"
+  ],
+  "greatFor": [
+   "Music-loving families",
+   "Older children learning an instrument",
+   "A free seafront parade"
+  ],
+  "id": "swanage-jazz-festival-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Fringe concerts free · main concerts ticketed",
+  "range": {
+   "from": "2027-07-09",
+   "to": "2027-07-11"
+  },
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Swanage Events",
+    "seen": "2026-12-29",
+    "url": "https://www.swanage.events/swanage-jazz-festival/"
+   },
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2026-12-29",
+    "url": "https://www.virtual-swanage.co.uk/whats-on"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-29",
+    "url": "https://www.visit-dorset.com/event/swanage-jazz-festival/249847301/"
+   }
+  ],
+  "src": "Swanage Events",
+  "tier": "unknown",
+  "time": "Daytime and evening",
+  "title": "Swanage Jazz Festival",
+  "url": "https://www.swanage.events/swanage-jazz-festival/",
+  "venue": "The Mowlem, Sandpit Field and venues around Swanage"
  }
 ]
