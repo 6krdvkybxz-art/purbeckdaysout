@@ -26,17 +26,11 @@ a { color: var(--link); text-underline-offset: 2px; }
 .wrap { max-width: 760px; margin: 0 auto; padding-left: max(5vw, 16px, env(safe-area-inset-left, 0px)); padding-right: max(5vw, 16px, env(safe-area-inset-right, 0px)); }
 @media (min-width: 840px) { .wrap { padding-left: 24px; padding-right: 24px; } }
 
-.bar { background: var(--sea); color: #fff; padding-top: env(safe-area-inset-top, 0px); }
-.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
-.brand { font-family: var(--font-display); font-weight: 700; font-size: 21px; letter-spacing: .01em; color: #fff; text-decoration: none; padding-top: 3px; }
-.bar-link { color: #fff; font-weight: 700; font-size: 15px; }
-.bar-nav { display: flex; gap: 16px; }
-.bar-nav .bar-link { text-decoration: none; white-space: nowrap; padding: 8px 0 5px; border-bottom: 3px solid transparent; }
-.bar-nav .bar-link:hover, .bar-nav .bar-link[aria-current] { border-bottom-color: var(--gorse); }
-@media (max-width: 479px) { .bar:has(.bar-nav) .brand { font-size: 16px; } .bar-nav { gap: 13px; } }
-@media (max-width: 599px) { .bar-nav .long { display: none; } .bar-nav .w { text-transform: uppercase; } }
+.site { padding-top: 14px; }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 1.2; color: var(--link); text-decoration: none; }
+.brand:hover { text-decoration: underline; }
 
-main { padding-block: 22px 8px; }
+main { padding-block: 12px 8px; }
 .card { --c: var(--c-festive); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); overflow-wrap: anywhere; }
 .card[data-cat="trains"] { --c: var(--c-trains); }
 .card[data-cat="outdoors"] { --c: var(--c-outdoors); }
@@ -136,6 +130,19 @@ footer p { margin: 0 0 6px; }
   .details { padding: 2px 16px 16px; }
   .when { font-size: 18px; }
 }
+
+/* Menu bar (tools/menu.py) */
+.topnav { background: var(--sea); color: #fff; line-height: 1.5; padding-top: env(safe-area-inset-top, 0px); }
+.topnav .wrap { display: flex; align-items: center; gap: 4px 18px; min-height: 46px; max-width: 880px; }
+@media (min-width: 1040px) { .topnav .wrap { max-width: 1240px; } }
+@media (min-width: 1560px) { .topnav .wrap { max-width: 1560px; } }
+@media (min-width: 840px) and (max-width: 959px) { .topnav .wrap { padding-left: 5vw; padding-right: 5vw; } }
+.topnav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 11px 0 8px; border-bottom: 3px solid transparent; white-space: nowrap; }
+.topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
+.topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
+.topnav a.nav-email:hover { background: #fff; color: var(--sea); }
+@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 15px; } }
+@media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 
 /* Buttons: enamel railway signs (tools/buttons.py) */
 .btn, .btn-gorse, .go { --b: var(--sea); --k: rgba(255,255,255,.75); color: var(--sea-ink); background: var(--b); border: 1px solid var(--k); border-radius: 1px; box-shadow: 0 0 0 2.5px var(--b); margin: 2.5px; font-family: var(--font-display); font-weight: 700; font-size: 16.5px; line-height: 1.2; padding: 10px 13px 7px; }

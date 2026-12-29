@@ -599,18 +599,17 @@ def regular(ev):
     return any(ev.get("id") in p.get("notEvents", []) for p in PLACES)
 
 
-def header(current=""):
-    here = lambda k: ' aria-current="page"' if k == current and k != "events" else ""
-    links = '<a class="bar-link" href="/">What’s on</a>'
-    if PLACES:
-        links = (f'<nav class="bar-nav" aria-label="Main">{links}<a class="bar-link" href="/places/"{here("places")} aria-label="Places to visit">Places<span class="long"> to visit</span></a>'
-                 f'<a class="bar-link" href="/holiday-clubs/"{here("clubs")} aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a></nav>')
-    return f'<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a>{links}</div></header>'
+MENU = None  # set by build_public.py: the menu bar every page shares (tools/menu.py)
+
+
+def header(section=""):
+    """The menu bar, then the site's name, which links to the home page."""
+    return MENU.nav(section) + '\n<div class="wrap site"><a class="brand" href="/">Purbeck Days Out</a></div>'
 
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "7"
+CSS_VERSION = "8"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -639,17 +638,11 @@ a { color: var(--link); text-underline-offset: 2px; }
 .wrap { max-width: 760px; margin: 0 auto; padding-left: max(5vw, 16px, env(safe-area-inset-left, 0px)); padding-right: max(5vw, 16px, env(safe-area-inset-right, 0px)); }
 @media (min-width: 840px) { .wrap { padding-left: 24px; padding-right: 24px; } }
 
-.bar { background: var(--sea); color: #fff; padding-top: env(safe-area-inset-top, 0px); }
-.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
-.brand { font-family: var(--font-display); font-weight: 700; font-size: 21px; letter-spacing: .01em; color: #fff; text-decoration: none; padding-top: 3px; }
-.bar-link { color: #fff; font-weight: 700; font-size: 15px; }
-.bar-nav { display: flex; gap: 16px; }
-.bar-nav .bar-link { text-decoration: none; white-space: nowrap; padding: 8px 0 5px; border-bottom: 3px solid transparent; }
-.bar-nav .bar-link:hover, .bar-nav .bar-link[aria-current] { border-bottom-color: var(--gorse); }
-@media (max-width: 479px) { .bar:has(.bar-nav) .brand { font-size: 16px; } .bar-nav { gap: 13px; } }
-@media (max-width: 599px) { .bar-nav .long { display: none; } .bar-nav .w { text-transform: uppercase; } }
+.site { padding-top: 14px; }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 1.2; color: var(--link); text-decoration: none; }
+.brand:hover { text-decoration: underline; }
 
-main { padding-block: 22px 8px; }
+main { padding-block: 12px 8px; }
 .card { --c: var(--c-festive); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); overflow-wrap: anywhere; }
 .card[data-cat="trains"] { --c: var(--c-trains); }
 .card[data-cat="outdoors"] { --c: var(--c-outdoors); }

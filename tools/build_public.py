@@ -281,8 +281,9 @@ buttons = tool("buttons")
 page = buttons.home(page, once)
 
 # 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
+menu = tool("menu")  # the menu bar every page shares
 if places:
-    page = places_tool.home(page, once, places, listed, today)
+    page = places_tool.home(page, once, places, listed, today, menu)
     page = clubs_tool.home(page, once, places_tool, clubs)
 
 TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
@@ -345,7 +346,8 @@ def https(u):
     return u if isinstance(u, str) and u.startswith("https://") else None
 
 event_pages = tool("event_pages")
-event_pages.CSS += buttons.PAGES
+event_pages.MENU = menu
+event_pages.CSS += menu.CSS + buttons.PAGES
 
 def organizer(ev):
     """The organiser named in the event's sources, or else the venue hosting it."""

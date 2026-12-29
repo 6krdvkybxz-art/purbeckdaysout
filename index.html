@@ -435,15 +435,20 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 .when { gap: 0; padding-left: 1px; }
 @media (max-width: 479px) { .pr-links a { font-size: 14px; padding: 8px 7px 5px; } }
 
-/* Places to visit: top menu (with the weekly email sign-up), the line under the events, and the three places below the newsletter */
-.topnav { background: var(--sea); color: #fff; padding-top: env(safe-area-inset-top, 0px); }
-.topnav .wrap { display: flex; align-items: center; gap: 4px 18px; min-height: 46px; }
+/* Menu bar (tools/menu.py) */
+.topnav { background: var(--sea); color: #fff; line-height: 1.5; padding-top: env(safe-area-inset-top, 0px); }
+.topnav .wrap { display: flex; align-items: center; gap: 4px 18px; min-height: 46px; max-width: 880px; }
+@media (min-width: 1040px) { .topnav .wrap { max-width: 1240px; } }
+@media (min-width: 1560px) { .topnav .wrap { max-width: 1560px; } }
+@media (min-width: 840px) and (max-width: 959px) { .topnav .wrap { padding-left: 5vw; padding-right: 5vw; } }
 .topnav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 11px 0 8px; border-bottom: 3px solid transparent; white-space: nowrap; }
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
 @media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 15px; } }
 @media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+
+/* Places to visit: the line under the events, and the three places below the newsletter */
 .pl-pointer { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
 .pl-pointer a, .pl-all { font-weight: 700; }
 .pl-sub { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
@@ -460,7 +465,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 @media (min-width: 760px) { .pl-teasers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What’s on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
 <header class="masthead">
   <div class="pic">
     <img class="scene" id="scene" alt="" decoding="async">
