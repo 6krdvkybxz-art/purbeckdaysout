@@ -33,6 +33,13 @@ h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 6px 0 8px; }
 .pl-rest summary { cursor: pointer; font-weight: 700; color: var(--link); padding: 12px 0; }
 .pl-credits { margin: 20px 0 0; color: var(--muted); }
 .pl-none { color: var(--muted); }
+/* Holiday clubs (tools/clubs.py) */
+.cl-hol h2 { font-size: 1.35rem; line-height: 1.15; margin: 22px 0 10px; }
+.cl-hol h2 small { font-family: var(--font-body); font-weight: 400; font-size: 15px; color: var(--muted); white-space: nowrap; }
+.cl-hol .pl-card h3 { font-family: var(--font-display); font-size: 1.28rem; line-height: 1.15; margin: 0; }
+.cl-hol .pl-card:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.cl-when { margin: 4px 0 0; font-weight: 700; }
+.cl-none { margin: 18px 0 0; max-width: 62ch; }
 @media (min-width: 860px) {
   .pl-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
   .pl-page { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 28px; align-items: start; }

@@ -267,8 +267,12 @@ events, photos = load("events.json", []), load("images.json", {})
 # 3e. Tagline with a live count of events and places, and the compact countdown banner (tools/home_tweaks.py)
 places_tool = tool("places")
 places = places_tool.load(os.path.dirname(os.path.abspath(__file__)), today)
+# Holiday clubs are stored with the events but listed on their own (tools/clubs.py)
+clubs_tool = tool("clubs")
+clubs = clubs_tool.coming(events, today.isoformat())
+listed = [ev for ev in events if not clubs_tool.is_club(ev)]
 tweaks = tool("home_tweaks")
-page = tweaks.apply(page, once, events, today.isoformat(), len(places))
+page = tweaks.apply(page, once, listed, today.isoformat(), len(places))
 # The site's purpose as the main heading, under its name
 page = tweaks.purpose(page, once)
 
@@ -278,7 +282,8 @@ page = buttons.home(page, once)
 
 # 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
 if places:
-    page = places_tool.home(page, once, places, events, today)
+    page = places_tool.home(page, once, places, listed, today)
+    page = clubs_tool.home(page, once, places_tool, clubs)
 
 TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
          "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
@@ -406,7 +411,8 @@ for ev in events:
             offer["validFrom"] = since
         if pr is not None or st:
             e["offers"] = offer
-        graph.append(e)
+        if not clubs_tool.is_club(ev):  # clubs aren't in the home page's list; their own pages carry the details
+            graph.append(e)
         ld_by_id.setdefault(ev["id"], []).append(e)
 
 jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -420,8 +426,11 @@ if cf:
     event_pages.ANALYTICS_JS = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                                 f"data-cf-beacon='{{\"token\": \"{cf}\"}}'></script>")
 event_pages.PLACES = places
+event_pages.CLUB_IDS = {ev["id"] for ev in events if clubs_tool.is_club(ev) and ev.get("id")}
 live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, today, os.path.dirname(os.path.abspath(__file__)), ld_by_id)
 place_pages = places_tool.build(site_dir, domain, places, events, today, event_pages) if places else []
+if places:
+    clubs_tool.build(site_dir, domain, places_tool, clubs, load("holidays.json", []), today, event_pages, email)
 open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
@@ -441,6 +450,7 @@ open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     + f"  <url><loc>{base}events/</loc><lastmod>{today.isoformat()}</lastmod></url>\n"
     + "".join(f"  <url><loc>{base}events/{i}/</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in live_pages)
     + "".join(f"  <url><loc>{base}places/{i}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in ([""] + [p + "/" for p in place_pages] if place_pages else []))
+    + (f"  <url><loc>{base}{clubs_tool.PATH}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" if places else "")
     + "</urlset>\n")
 # Search engines are welcome; crawlers that gather pages for AI training are asked to stay out.
 AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended",

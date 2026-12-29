@@ -419,9 +419,9 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 <link rel="stylesheet" href="/events/event.css?v={CSS_VERSION}">
 {ld}</head>
 <body>
-{header("events")}
+{header("clubs" if eid in CLUB_IDS else "events")}
 <main class="wrap">
-<article class="card{' done' if finished else ''}" data-cat="{cat}">
+{'<p class="also"><a class="map" href="/holiday-clubs/">‹ All holiday clubs</a></p>' if eid in CLUB_IDS else ''}<article class="card{' done' if finished else ''}" data-cat="{cat}">
 {head}
 <div class="details">{"".join(more)}</div>
 </article>
@@ -454,7 +454,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
         day = lambda s: f"{D(s).day} {MON[D(s).month - 1]}"
         groups = {}
         for ev in events:
-            if not isinstance(ev, dict) or ev.get("id") not in live:
+            if not isinstance(ev, dict) or ev.get("id") not in live or ev["id"] in CLUB_IDS:
                 continue
             up, r, w = [d for d in occurrences(ev) if d >= T], ev.get("range"), ev.get("weekly")
             if not up:
@@ -506,7 +506,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 {header("events")}
 <main class="wrap">
 <h1 class="all-head">{title}</h1>
-<p class="all-sub">Everything on our list, soonest first. To pick by day, place or price, see our main guide to <a href="/">things to do in Purbeck with kids</a>.</p>
+<p class="all-sub">Everything on our list, soonest first. To pick by day, place or price, see our main guide to <a href="/">things to do in Purbeck with kids</a>. <a href="/holiday-clubs/">Holiday clubs</a> have their own page.</p>
 {lists}</main>
 <footer><div class="wrap">
 <p>Listings checked every morning. Always confirm details with organisers before heading out.</p>
@@ -585,6 +585,7 @@ MAP_JS = """<script>
 })();
 </script>"""
 
+CLUB_IDS = set()  # set by build_public.py: holiday clubs, which have their own page (tools/clubs.py)
 PLACES = []  # set by build_public.py: the year-round places (tools/places.json), once that section is showing
 
 
@@ -599,16 +600,17 @@ def regular(ev):
 
 
 def header(current=""):
-    here = lambda k: ' aria-current="page"' if k == current == "places" else ""
+    here = lambda k: ' aria-current="page"' if k == current and k != "events" else ""
     links = '<a class="bar-link" href="/">What’s on</a>'
     if PLACES:
-        links = f'<nav class="bar-nav" aria-label="Main">{links}<a class="bar-link" href="/places/"{here("places")}>Places to visit</a></nav>'
+        links = (f'<nav class="bar-nav" aria-label="Main">{links}<a class="bar-link" href="/places/"{here("places")} aria-label="Places to visit">Places<span class="long"> to visit</span></a>'
+                 f'<a class="bar-link" href="/holiday-clubs/"{here("clubs")} aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a></nav>')
     return f'<header class="bar"><div class="wrap"><a class="brand" href="/">Purbeck Days Out</a>{links}</div></header>'
 
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "6"
+CSS_VERSION = "7"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -645,6 +647,7 @@ a { color: var(--link); text-underline-offset: 2px; }
 .bar-nav .bar-link { text-decoration: none; white-space: nowrap; padding: 8px 0 5px; border-bottom: 3px solid transparent; }
 .bar-nav .bar-link:hover, .bar-nav .bar-link[aria-current] { border-bottom-color: var(--gorse); }
 @media (max-width: 479px) { .bar:has(.bar-nav) .brand { font-size: 16px; } .bar-nav { gap: 13px; } }
+@media (max-width: 599px) { .bar-nav .long { display: none; } .bar-nav .w { text-transform: uppercase; } }
 
 main { padding-block: 22px 8px; }
 .card { --c: var(--c-festive); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 1px 0 rgba(60,40,10,.08), 0 3px 8px rgba(60,40,10,.07); overflow-wrap: anywhere; }

@@ -78,7 +78,7 @@ HOME_CSS = '''
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
-@media (max-width: 479px) { .nav-email .long { display: none; } .nav-email .w { text-transform: uppercase; } }
+@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 15px; } }
 @media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 .pl-pointer { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
 .pl-pointer a, .pl-all { font-weight: 700; }
@@ -96,7 +96,7 @@ HOME_CSS = '''
 @media (min-width: 760px) { .pl-teasers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/">Places to visit</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What's on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
 <header class="masthead">'''
 
 
@@ -122,7 +122,7 @@ def home(page, once, places, events, today):
 
   <section class="block" id="about">''', page)
     page = once('  <section class="block" id="newsletter">',
-                '  <p class="pl-pointer">Looking further ahead? <a href="/events/">See all upcoming events</a><br>Nothing here that suits? <a href="/places/">See places you can visit any time of year</a></p>\n\n'
+                '  <p class="pl-pointer">Looking further ahead? <a href="/events/">See all upcoming events</a><br>Nothing here that suits? <a href="/places/">See places you can visit any time of year</a><br>Need a club for the school holidays? <a href="/holiday-clubs/">See holiday clubs</a></p>\n\n'
                 '  <section class="block" id="newsletter">', page)
     # Event cards: the venue links to its place page
     data = json.dumps([{"id": p["id"], "name": p["name"], "match": p["match"]} for p in places], ensure_ascii=False).replace("</", "<\\/")
@@ -140,7 +140,7 @@ def home(page, once, places, events, today):
 
 
 # ---------- Pages ----------
-CSS_VERSION = "2"
+CSS_VERSION = "3"
 CSS = """/* Places to visit, on top of the event pages' styles (/events/event.css) */
 .wrap { max-width: 1080px; }
 h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 6px 0 8px; }
@@ -176,6 +176,13 @@ h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 6px 0 8px; }
 .pl-rest summary { cursor: pointer; font-weight: 700; color: var(--link); padding: 12px 0; }
 .pl-credits { margin: 20px 0 0; color: var(--muted); }
 .pl-none { color: var(--muted); }
+/* Holiday clubs (tools/clubs.py) */
+.cl-hol h2 { font-size: 1.35rem; line-height: 1.15; margin: 22px 0 10px; }
+.cl-hol h2 small { font-family: var(--font-body); font-weight: 400; font-size: 15px; color: var(--muted); white-space: nowrap; }
+.cl-hol .pl-card h3 { font-family: var(--font-display); font-size: 1.28rem; line-height: 1.15; margin: 0; }
+.cl-hol .pl-card:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.cl-when { margin: 4px 0 0; font-weight: 700; }
+.cl-none { margin: 18px 0 0; max-width: 62ch; }
 @media (min-width: 860px) {
   .pl-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
   .pl-page { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 28px; align-items: start; }
@@ -196,34 +203,12 @@ FILTER_JS = """<script>
 </script>"""
 
 
-def build(site_dir, domain, places, events, today, ep):
-    """Write /places/ and /places/<id>/. `ep` is the event_pages module (shared header, scripts). Returns the ids written."""
-    base, T = f"https://{domain}/", today.isoformat()
-    out_dir = os.path.join(site_dir, "places")
-    os.makedirs(out_dir, exist_ok=True)
-    open(os.path.join(out_dir, "places.css"), "w", encoding="utf-8").write(CSS)
-
-    def og(p):
-        """A JPEG preview image, made once, when the place has a photo big enough for one."""
-        src = (p.get("hero") or {}).get("file") or (p.get("photo") or {}).get("large")
-        if not src:
-            return "og/default.jpg"
-        rel = f"og/place-{p['id']}.jpg"
-        if not os.path.exists(os.path.join(site_dir, rel)):
-            try:
-                from PIL import Image
-            except ImportError:
-                return "og/default.jpg"
-            im = Image.open(os.path.join(site_dir, src)).convert("RGB")
-            im.thumbnail((1200, 1200))
-            im.save(os.path.join(site_dir, rel), "JPEG", quality=84, optimize=True, progressive=True)
-        return rel
-
-    def write(path, title, desc, image, body, ld, scripts=""):
-        url = base + path
-        os.makedirs(os.path.join(site_dir, path), exist_ok=True)
-        ld_html = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-        open(os.path.join(site_dir, path, "index.html"), "w", encoding="utf-8").write(f"""<!doctype html>
+def write_page(site_dir, base, ep, path, title, desc, image, body, ld, scripts="", current="places"):
+    """One page in the shared style. Also used by clubs.py."""
+    url = base + path
+    os.makedirs(os.path.join(site_dir, path), exist_ok=True)
+    ld_html = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    open(os.path.join(site_dir, path, "index.html"), "w", encoding="utf-8").write(f"""<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -250,7 +235,7 @@ def build(site_dir, domain, places, events, today, ep):
 <script type="application/ld+json">{ld_html}</script>
 </head>
 <body>
-{ep.header("places")}
+{ep.header(current)}
 <main class="wrap">
 {body}
 </main>
@@ -264,6 +249,31 @@ def build(site_dir, domain, places, events, today, ep):
 </html>
 """)
 
+
+def build(site_dir, domain, places, events, today, ep):
+    """Write /places/ and /places/<id>/. `ep` is the event_pages module (shared header, scripts). Returns the ids written."""
+    base, T = f"https://{domain}/", today.isoformat()
+    out_dir = os.path.join(site_dir, "places")
+    os.makedirs(out_dir, exist_ok=True)
+    open(os.path.join(out_dir, "places.css"), "w", encoding="utf-8").write(CSS)
+
+    def og(p):
+        """A JPEG preview image, made once, when the place has a photo big enough for one."""
+        src = (p.get("hero") or {}).get("file") or (p.get("photo") or {}).get("large")
+        if not src:
+            return "og/default.jpg"
+        rel = f"og/place-{p['id']}.jpg"
+        if not os.path.exists(os.path.join(site_dir, rel)):
+            try:
+                from PIL import Image
+            except ImportError:
+                return "og/default.jpg"
+            im = Image.open(os.path.join(site_dir, src)).convert("RGB")
+            im.thumbnail((1200, 1200))
+            im.save(os.path.join(site_dir, rel), "JPEG", quality=84, optimize=True, progressive=True)
+        return rel
+
+    write = lambda *a: write_page(site_dir, base, ep, *a)
     back = '<p class="else"><a class="btn-gorse" href="/">More things to do in Purbeck with kids<span aria-hidden="true"> ›</span></a></p>'
 
     def search_desc(p):
