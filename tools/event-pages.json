@@ -324,6 +324,16 @@
   "id": "corfe-xmas",
   "last": "2027-01-03"
  },
+ "cumulus-holiday-club-feb-2027": {
+  "title": "February half term holiday club",
+  "venue": "Cumulus Outdoors Residential Centre, Cobbler's Lane, Swanage (BH19 2PX)",
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Half-term mornings of crafts and outdoor activities for ages 5 to 16, with lunch included.",
+  "tier": "high",
+  "id": "cumulus-holiday-club-feb-2027",
+  "last": "2027-02-16"
+ },
  "durlston-and-the-sea-exhibition": {
   "title": "Durlston and the Sea exhibition",
   "venue": "Fine Foundation Gallery, Durlston Country Park, Swanage",

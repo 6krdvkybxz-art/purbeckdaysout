@@ -34,5 +34,35 @@
   "label": "October half term",
   "note": "Most Dorset schools break up on Fri 22 Oct and go back on Mon 1 Nov. Check your own school's dates.",
   "to": "2027-10-31"
+ },
+ {
+  "from": "2027-12-18",
+  "label": "Christmas holidays",
+  "note": "Most Dorset schools break up on Fri 17 Dec and go back on Tue 4 Jan. Check your own school's dates.",
+  "to": "2028-01-03"
+ },
+ {
+  "from": "2028-02-12",
+  "label": "February half term",
+  "note": "Most Dorset schools break up on Fri 11 Feb and go back on Mon 21 Feb. Check your own school's dates.",
+  "to": "2028-02-20"
+ },
+ {
+  "from": "2028-04-01",
+  "label": "Easter holidays",
+  "note": "Most Dorset schools break up on Fri 31 Mar and go back on Tue 18 Apr. Check your own school's dates.",
+  "to": "2028-04-17"
+ },
+ {
+  "from": "2028-05-27",
+  "label": "May half term",
+  "note": "Most Dorset schools break up on Fri 26 May and go back on Mon 5 Jun. Check your own school's dates.",
+  "to": "2028-06-04"
+ },
+ {
+  "from": "2028-07-22",
+  "label": "Summer holidays",
+  "note": "Most Dorset schools break up on Fri 21 Jul and go back in early September. Check your own school's dates.",
+  "to": "2028-08-31"
  }
 ]

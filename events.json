@@ -220,6 +220,12 @@
     "url": "https://www.visit-dorset.com/listing/corfe-castle/13042301/",
     "kind": "listing",
     "seen": "2026-12-25"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45731/christmas-at-corfe-castle",
+    "kind": "listing",
+    "seen": "2026-12-29"
    }
   ],
   "img": "corfe-castle",
@@ -362,7 +368,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson"
@@ -580,7 +586,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Swanage Railway",
    "onSale": [
@@ -697,7 +703,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-29",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -901,7 +907,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -967,7 +973,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1033,6 +1039,12 @@
     "url": "https://www.visit-dorset.com/swanage/whats-on/events-and-festivals-calendar/",
     "kind": "listing",
     "seen": "2026-12-24"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45761/incredible-insects-of-durlston-exhibition",
+    "kind": "listing",
+    "seen": "2026-12-29"
    }
   ],
   "src": "Swanage Events",
@@ -1136,7 +1148,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1194,7 +1206,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1245,7 +1257,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1347,7 +1359,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1419,7 +1431,7 @@
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
   "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "Dorset Cider Farm",
    "url": "https://purbeckcidercompany.co.uk/pages/whats-on",
    "default": "onsale"
@@ -1473,7 +1485,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1543,7 +1555,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1608,7 +1620,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1660,7 +1672,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1714,7 +1726,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1769,7 +1781,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1822,7 +1834,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1983,7 +1995,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2267,7 +2279,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2487,11 +2499,11 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-28",
-   "from": "The Tank Museum",
-   "url": "https://tickets.tankmuseum.org/#calendar_20270206",
+   "checked": "2026-12-29",
    "default": "onsale",
-   "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel."
+   "from": "The Tank Museum",
+   "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel.",
+   "url": "https://tickets.tankmuseum.org/#calendar_20270206"
   },
   "booking": "https://tickets.tankmuseum.org/#calendar_20270206",
   "cat": "heritage",
@@ -2710,7 +2722,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2839,7 +2851,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "Swanage Folk Festival",
    "url": "https://swanagefolkfestival.com/",
    "default": "onsale",
@@ -3036,7 +3048,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3088,7 +3100,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3144,7 +3156,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3192,7 +3204,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3245,7 +3257,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3432,7 +3444,7 @@
   "url": "https://tankmuseum.org/events/feb-half-term",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#calendar_20270213",
    "default": "onsale",
@@ -3532,7 +3544,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3589,7 +3601,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3643,7 +3655,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3697,7 +3709,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3755,10 +3767,10 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "from": "The Village Inn",
-   "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
-   "note": "Entry is free; the pub says buffet tickets are selling fast."
+   "note": "Entry is free; the pub says buffet tickets are selling fast.",
+   "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
   },
   "cat": "festive",
   "dates": [
@@ -3851,7 +3863,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
@@ -3900,7 +3912,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
@@ -3990,7 +4002,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
@@ -4143,7 +4155,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
@@ -4444,7 +4456,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "#WillDoes",
    "url": "https://www.willdoes.co.uk/events/lulworth-trail-run-2027"
@@ -4663,7 +4675,7 @@
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#eventcalendar_64",
    "default": "onsale"
@@ -4677,7 +4689,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
@@ -4727,7 +4739,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
@@ -4812,6 +4824,54 @@
   "venue": "RSPB Arne Moors, between Ridge and Arne, near Wareham"
  },
  {
+  "about": "Cumulus Outdoors runs its half-term club at its centre in Swanage, with a different plan for each morning. Monday starts with a Valentine's treasure hunt around the grounds, then children paint pottery with Pottery Corner.\n\nOn Tuesday they gather materials to build their own bug hotels, then try crate stacking at the high ropes course. Both mornings finish with a two-course meal, and children are usually grouped by age, 5 to 9 and 10 to 16.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "Ages 5 to 16",
+  "area": "swanage",
+  "booking": "https://eequ.org/book/cumulus-outdoors-kids-club-with-cumulus-outdoors-38649",
+  "cat": "outdoors",
+  "dateInfo": {
+   "2027-02-15": "Valentine's treasure hunt and pottery painting",
+   "2027-02-16": "Bug hotels and crate stacking"
+  },
+  "dates": [
+   "2027-02-15",
+   "2027-02-16"
+  ],
+  "desc": "Half-term mornings of crafts and outdoor activities for ages 5 to 16, with lunch included.",
+  "goodToKnow": [
+   "Booking opens on Friday 15 January 2027",
+   "Free places for children who qualify for targeted free school meals",
+   "Painted pottery is fired and ready to collect two weeks later"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "Teenagers",
+   "Half-term mornings"
+  ],
+  "id": "cumulus-holiday-club-feb-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "£18.50 per child per session",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Cumulus Outdoors",
+    "seen": "2026-12-28",
+    "url": "https://www.cumulusoutdoors.com/youth/school-holiday-clubs/february-holiday-club/"
+   }
+  ],
+  "src": "Cumulus Outdoors",
+  "tier": "high",
+  "time": "9am – 1pm",
+  "title": "February half term holiday club",
+  "url": "https://www.cumulusoutdoors.com/youth/school-holiday-clubs/february-holiday-club/",
+  "venue": "Cumulus Outdoors Residential Centre, Cobbler's Lane, Swanage (BH19 2PX)"
+ },
+ {
   "about": "Lulworth Castle opens again after its winter break with a half-term programme about how castles are put together. Children can find out what the building is made from and learn the trick to making an arch, then settle down in the Courtyard colouring room.\n\nThere are traditional board games for the whole family to play too. All of that is under cover, so rain won't spoil it, and if the sun comes out there's a woodland walk and a playground among the trees for burning off energy.",
   "ageBands": [
    "under5",
@@ -4857,6 +4917,48 @@
   "tier": "low",
   "time": "See listing",
   "title": "Discover Lulworth Castle: February half term",
+  "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
+  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
+ },
+ {
+  "about": "Rows of classic, sports, performance and supercars park up in the grounds of Lulworth Castle for this yearly charity show, now in its 11th year. It raises money for the Dorset Blind Association, which supports people with sight loss across the county.\n\nYou can wander among the cars and pick a favourite, and there's live entertainment, activities for families, local traders and food and drink to fill the rest of the day. The castle makes quite a backdrop for a supercar.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "heritage",
+  "dates": [
+   "2027-05-16"
+  ],
+  "desc": "Classic cars, sports cars and supercars lined up in front of Lulworth Castle, with live entertainment and family activities, in aid of a local charity.",
+  "goodToKnow": [
+   "Showing a car costs £18 and is booked through the Dorset Blind Association",
+   "Money raised goes to the charity"
+  ],
+  "greatFor": [
+   "Car-mad children",
+   "Grandparents who remember the classics",
+   "A day out for a good cause"
+  ],
+  "id": "lulworth-motor-show-2027",
+  "img": "lulworth-castle",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lulworth Castle",
+    "seen": "2026-12-28",
+    "url": "https://lulworth.com/visit/whats-on-at-lulworth/"
+   }
+  ],
+  "src": "Lulworth Castle",
+  "tier": "unknown",
+  "time": "See listing",
+  "title": "Dorset Blind Association Motor Show",
   "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
   "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
  },
@@ -4914,48 +5016,6 @@
   "tier": "low",
   "time": "See listing",
   "title": "Spring Awakening at Lulworth Castle",
-  "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
-  "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
- },
- {
-  "about": "Rows of classic, sports, performance and supercars park up in the grounds of Lulworth Castle for this yearly charity show, now in its 11th year. It raises money for the Dorset Blind Association, which supports people with sight loss across the county.\n\nYou can wander among the cars and pick a favourite, and there's live entertainment, activities for families, local traders and food and drink to fill the rest of the day. The castle makes quite a backdrop for a supercar.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "wareham",
-  "cat": "heritage",
-  "dates": [
-   "2027-05-16"
-  ],
-  "desc": "Classic cars, sports cars and supercars lined up in front of Lulworth Castle, with live entertainment and family activities, in aid of a local charity.",
-  "goodToKnow": [
-   "Showing a car costs £18 and is booked through the Dorset Blind Association",
-   "Money raised goes to the charity"
-  ],
-  "greatFor": [
-   "Car-mad children",
-   "Grandparents who remember the classics",
-   "A day out for a good cause"
-  ],
-  "id": "lulworth-motor-show-2027",
-  "img": "lulworth-castle",
-  "indoor": false,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Lulworth Castle",
-    "seen": "2026-12-28",
-    "url": "https://lulworth.com/visit/whats-on-at-lulworth/"
-   }
-  ],
-  "src": "Lulworth Castle",
-  "tier": "unknown",
-  "time": "See listing",
-  "title": "Dorset Blind Association Motor Show",
   "url": "https://lulworth.com/visit/whats-on-at-lulworth/",
   "venue": "Lulworth Castle, East Lulworth (BH20 5QS)"
  }
