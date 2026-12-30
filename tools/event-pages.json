@@ -867,6 +867,16 @@
   "start": "2027-05-16",
   "about": "Rows of classic, sports, performance and supercars park up in the grounds of Lulworth Castle for this yearly charity show, now in its 11th year. It raises money for the Dorset Blind Association, which supports people with sight loss across the county.\n\nYou can wander among the cars and pick a favourite, and there's live entertainment, activities for families, local traders and food and drink to fill the rest of the day. The castle makes quite a backdrop for a supercar."
  },
+ "lulworth-players-aladdin-2027": {
+  "title": "Aladdin: the Lulworth Players' pantomime",
+  "venue": "West Lulworth Village Hall, Church Road, West Lulworth (BH20 5SG)",
+  "area": "wareham",
+  "cat": "shows",
+  "desc": "The Lulworth Players put on Aladdin as their village pantomime, with two evening shows and a Saturday matinée.",
+  "tier": "low",
+  "id": "lulworth-players-aladdin-2027",
+  "last": "2027-02-06"
+ },
  "lulworth-spring-awakening-2027": {
   "title": "Spring Awakening at Lulworth Castle",
   "venue": "Lulworth Castle, East Lulworth (BH20 5QS)",
