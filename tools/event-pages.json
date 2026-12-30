@@ -1526,6 +1526,83 @@
   "id": "twinkle-twinkle",
   "last": "2027-01-09"
  },
+ "tyneham-christmas-2027": {
+  "title": "Tyneham lost village open for Christmas 2027",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 is open every day over the Christmas holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-christmas-2027",
+  "last": "2028-01-03"
+ },
+ "tyneham-easter-2027": {
+  "title": "Tyneham lost village open daily for Easter",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 is open every day of the Easter holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-easter-2027",
+  "last": "2027-04-11"
+ },
+ "tyneham-may-bank-holiday-2027": {
+  "title": "Tyneham lost village open for the May bank holiday",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 is open on all three days of the early May bank holiday weekend, with its schoolroom, church and path to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-may-bank-holiday-2027",
+  "last": "2027-05-03"
+ },
+ "tyneham-saturdays-2027": {
+  "title": "Tyneham lost village open most Saturdays",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-saturdays-2027",
+  "last": "2027-12-11"
+ },
+ "tyneham-spring-2027": {
+  "title": "Tyneham lost village open daily, late May to early June",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 is open every day from 29 May to 6 June, with its schoolroom, church and path down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-spring-2027",
+  "last": "2027-06-06"
+ },
+ "tyneham-summer-2027": {
+  "title": "Tyneham lost village open daily in August",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 is open every day from 31 July to 31 August, with its schoolroom, church and path down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-summer-2027",
+  "last": "2027-08-31"
+ },
+ "tyneham-sundays-2027": {
+  "title": "Tyneham lost village open most Sundays",
+  "venue": "Tyneham village, near Kimmeridge",
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "img": "tyneham",
+  "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
+  "tier": "free",
+  "id": "tyneham-sundays-2027",
+  "last": "2027-12-12"
+ },
  "tyneham-xmas": {
   "title": "Tyneham lost village open for Christmas",
   "venue": "Tyneham village, near Kimmeridge",

@@ -5135,5 +5135,353 @@
   "title": "Swanage Jazz Festival",
   "url": "https://www.swanage.events/swanage-jazz-festival/",
   "venue": "The Mowlem, Sandpit Field and venues around Swanage"
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages, which gives children plenty to ask about.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. For much of the year the ranges are shut on weekdays, so the Easter holidays make it easier to fit in a visit.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open every day of the Easter holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A spring walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-easter-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-03-26",
+   "to": "2027-04-11"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open daily for Easter",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay, which makes a good winter walk when everyone needs some air.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open every day over the Christmas holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A winter walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-christmas-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-12-18",
+   "to": "2028-01-03"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open for Christmas 2027",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. The village is normally shut on weekdays, so the bank holiday Monday is a bonus.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open on all three days of the early May bank holiday weekend, with its schoolroom, church and path to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A spring walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-may-bank-holiday-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-05-01",
+   "to": "2027-05-03"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open for the May bank holiday",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "venue": "Tyneham village, near Kimmeridge",
+  "price": "Free",
+  "tier": "free",
+  "indoor": false,
+  "pick": false,
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "img": "tyneham",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "src": "GOV.UK (Lulworth ranges)",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "id": "tyneham-saturdays-2027",
+  "title": "Tyneham lost village open most Saturdays",
+  "weekly": {
+   "from": "2027-01-09",
+   "to": "2027-12-11",
+   "day": 6
+  },
+  "closed": [
+   "2027-01-16",
+   "2027-03-13",
+   "2027-03-27",
+   "2027-04-03",
+   "2027-04-10",
+   "2027-05-01",
+   "2027-05-29",
+   "2027-06-05",
+   "2027-06-12",
+   "2027-07-31",
+   "2027-08-07",
+   "2027-08-14",
+   "2027-08-21",
+   "2027-08-28",
+   "2027-09-11",
+   "2027-10-09",
+   "2027-11-13"
+  ],
+  "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Sundays too, and every day in the main holiday periods, which have their own listings.",
+  "greatFor": [
+   "Families who like history",
+   "A weekend walk to the sea",
+   "Older children who like a story"
+  ],
+  "goodToKnow": [
+   "Closed on the weekends of 16–17 Jan, 13–14 Mar, 12–13 Jun, 11–12 Sep, 9–10 Oct and 13–14 Nov 2027",
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change"
+  ]
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. The village is shut on most weekdays in term time, so this is a chance to go midweek.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open every day from 29 May to 6 June, with its schoolroom, church and path down to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-spring-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-05-29",
+   "to": "2027-06-06"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open daily, late May to early June",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay, so you can pair the history with some time by the sea.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open every day from 31 July to 31 August, with its schoolroom, church and path down to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A summer day by the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-summer-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-07-31",
+   "to": "2027-08-31"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open daily in August",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "venue": "Tyneham village, near Kimmeridge",
+  "price": "Free",
+  "tier": "free",
+  "indoor": false,
+  "pick": false,
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "img": "tyneham",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "src": "GOV.UK (Lulworth ranges)",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "id": "tyneham-sundays-2027",
+  "title": "Tyneham lost village open most Sundays",
+  "weekly": {
+   "from": "2027-01-10",
+   "to": "2027-12-12",
+   "day": 0
+  },
+  "closed": [
+   "2027-01-17",
+   "2027-03-14",
+   "2027-03-28",
+   "2027-04-04",
+   "2027-04-11",
+   "2027-05-02",
+   "2027-05-30",
+   "2027-06-06",
+   "2027-06-13",
+   "2027-08-01",
+   "2027-08-08",
+   "2027-08-15",
+   "2027-08-22",
+   "2027-08-29",
+   "2027-09-12",
+   "2027-10-10",
+   "2027-11-14"
+  ],
+  "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Saturdays too, and every day in the main holiday periods, which have their own listings.",
+  "greatFor": [
+   "Families who like history",
+   "A weekend walk to the sea",
+   "Older children who like a story"
+  ],
+  "goodToKnow": [
+   "Closed on the weekends of 16–17 Jan, 13–14 Mar, 12–13 Jun, 11–12 Sep, 9–10 Oct and 13–14 Nov 2027",
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change"
+  ]
  }
 ]
