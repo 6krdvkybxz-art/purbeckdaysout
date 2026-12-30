@@ -16,7 +16,8 @@ CSS = '''
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
-@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
+.topnav .short { display: none; }
+@media (max-width: 679px) { .topnav .long { display: none; } .topnav .short { display: inline; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
 @media (max-width: 374px) { .topnav .wrap { column-gap: 9px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 @media (max-width: 339px) { .topnav .wrap { column-gap: 7px; } .topnav a { font-size: 13px; } }
 '''
@@ -32,4 +33,4 @@ def nav(section="", home=False):
             f'<a href="/places/"{here("places")} aria-label="Places to visit">Places<span class="long"> to visit</span></a>'
             + (f'<a href="/activities/"{here("activities")}>Activities</a>' if ACTIVITIES else "")
             + f'<a href="/holiday-clubs/"{here("clubs")} aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a>'
-            f'<a class="nav-email" href="{"" if home else "/"}#newsletter" aria-label="Get the weekly email"><span class="long">Get the weekly </span><span class="w">e</span>mail</a></div></nav>')
+            f'<a class="nav-email" href="{"" if home else "/"}#newsletter"><span class="long">Get the weekly email</span><span class="short">Subscribe</span></a></div></nav>')

@@ -445,7 +445,8 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
-@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
+.topnav .short { display: none; }
+@media (max-width: 679px) { .topnav .long { display: none; } .topnav .short { display: inline; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
 @media (max-width: 374px) { .topnav .wrap { column-gap: 9px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
 @media (max-width: 339px) { .topnav .wrap { column-gap: 7px; } .topnav a { font-size: 13px; } }
 
@@ -466,7 +467,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 @media (min-width: 760px) { .pl-teasers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What’s on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/activities/">Activities</a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter" aria-label="Get the weekly email"><span class="long">Get the weekly </span><span class="w">e</span>mail</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What’s on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/activities/">Activities</a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter"><span class="long">Get the weekly email</span><span class="short">Subscribe</span></a></div></nav>
 <header class="masthead">
   <div class="pic">
     <img class="scene" id="scene" alt="" decoding="async">
