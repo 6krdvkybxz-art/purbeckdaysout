@@ -36,6 +36,24 @@
    }
   },
   {
+   "id": "pierhead-watersports",
+   "name": "Pierhead Watersports",
+   "area": "Swanage Pier",
+   "q": "Swanage Pier, High Street, Swanage BH19 2AR",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "desc": "Paddleboarding, kayaking, doughnut rides, wakeboarding and sightseeing trips from Swanage Pier.",
+   "about": "A watersports company based on Swanage Pier. You can try paddleboarding or kayaking, hold on tight on a doughnut ride, or have a go at water skiing and wakeboarding. They run sightseeing trips by boat too.",
+   "when": "Check their website or call 07801 825481 for dates and times.",
+   "tips": [
+    "Ask about age limits when you book",
+    "Prices are on their website"
+   ],
+   "url": "https://www.pierheadwatersports.com/pricing"
+  },
+  {
    "id": "studland-watersports",
    "name": "Studland Watersports",
    "area": "Knoll Beach, Studland",
