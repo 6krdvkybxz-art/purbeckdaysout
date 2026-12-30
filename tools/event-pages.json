@@ -58,7 +58,9 @@
   "desc": "Swanage Town Band plays carols at the seafront bandstand and everyone sings along. Wrap up warm and bring a torch.",
   "tier": "free",
   "id": "bandstand-carols",
-  "last": "2026-12-16"
+  "last": "2026-12-16",
+  "about": "Swanage Town Band plays carols at the bandstand on the Recreation Ground, and everyone sings along. With the sea just behind and the lights of the town, it's one of the nicest Christmas evenings in Swanage.\n\nIt's free, and only takes about an hour.",
+  "start": "2026-12-16"
  },
  "bandstand-carols-rearranged": {
   "title": "Carols on the Bandstand (new date)",
@@ -68,7 +70,9 @@
   "desc": "Swanage Town Band's outdoor carol evening, moved to the night before Christmas Eve. Song sheets are handed out so everyone can join in.",
   "tier": "free",
   "id": "bandstand-carols-rearranged",
-  "last": "2026-12-23"
+  "last": "2026-12-23",
+  "about": "Swanage Town Band plays Christmas carols at the town's old bandstand while everyone gathers round and sings. Song sheets are provided, so nobody has to remember the second verse, and children can make as much noise as they like.\n\nIt was due to happen the week before but was moved because of rain, so it now falls on the evening before Christmas Eve. Bring torches for the children to hold: they help with reading the words and add to the look of the thing.",
+  "start": "2026-12-23"
  },
  "belvedere-singers": {
   "title": "Belvedere Singers Christmas concert",
@@ -90,7 +94,9 @@
   "desc": "A private family visit to Santa's grotto at the Blue Pool, with a gift for each child and time to explore the woods and lake.",
   "tier": "high",
   "id": "blue-pool-grotto",
-  "last": "2026-12-18"
+  "last": "2026-12-18",
+  "about": "Each family gets Santa to themselves for a few minutes in his grotto at the Blue Pool, and every child leaves with a gift. There's also a postcard to write to him and post in the Christmas postbox, which younger ones take very seriously.\n\nYour ticket includes entry to the Blue Pool, so you can walk the woodland paths round the lake afterwards. New this year, the twilight slot adds a hot chocolate bar and fire pits for toasting marshmallows, which makes the late-afternoon visit feel especially festive.",
+  "start": "2026-12-17"
  },
  "blue-pool-illuminations": {
   "title": "Blue Pool Illuminations",
@@ -101,7 +107,9 @@
   "desc": "Follow lit-up trails through the woods around the Blue Pool after dark, then toast marshmallows by the fire pit at the tearoom. Bring torches and warm clothes.",
   "tier": "high",
   "id": "blue-pool-illuminations",
-  "last": "2027-02-21"
+  "last": "2027-02-21",
+  "start": "2027-01-08",
+  "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away."
  },
  "boxing-swim": {
   "title": "Boxing Day Swim",
@@ -112,7 +120,9 @@
   "desc": "Brave swimmers, many in fancy dress, take a Boxing Day dip. A fun one for kids to cheer on from the prom.",
   "tier": "free",
   "id": "boxing-swim",
-  "last": "2026-12-26"
+  "last": "2026-12-26",
+  "about": "Every Boxing Day, a cheerful crowd runs into the sea at Swanage, many of them in fancy dress, to raise money for charity. Lots more come to watch, and the atmosphere on the beach and the promenade is a great way to blow off the Christmas cobwebs.\n\nChildren love spotting the costumes and cheering everyone in (and back out again, quite quickly).",
+  "start": "2026-12-26"
  },
  "bramble-bush-solstice-sunset": {
   "title": "Winter Solstice Sunset at Bramble Bush Bay",
@@ -165,7 +175,9 @@
   "desc": "A four-day family music festival in the grounds of Lulworth Castle, with big-name acts, children's shows and outdoor activities.",
   "tier": "high",
   "id": "camp-bestival-2027",
-  "last": "2027-08-01"
+  "last": "2027-08-01",
+  "start": "2027-07-29",
+  "about": "Camp Bestival is a music festival built around families, held in the parkland around Lulworth Castle. Alongside the main stages there are dedicated areas for children with lots of free activities, from circus skills workshops and children's performances to archery, bushcraft, den-building and tree climbing.\n\nMost people camp for the long weekend, but day tickets are sold too. Past years have mixed headline bands with children's TV favourites, and there's plenty of street food on site."
  },
  "careys-bird-ringing": {
   "title": "Early morning bird ringing at Careys",
@@ -236,7 +248,9 @@
   "desc": "The town's annual carol service at St Mary's, with the familiar carols and readings.",
   "tier": "unknown",
   "id": "carol-service",
-  "last": "2026-12-13"
+  "last": "2026-12-13",
+  "about": "Swanage Christmas Together is the town's carol service, held at St Mary's Parish Church on Church Hill. It's an hour of familiar carols and readings in the old church, with plenty of local families there. Children are very welcome, and singing along is the whole point.\n\nIt's a lovely way to start the last full week before Christmas.",
+  "start": "2026-12-13"
  },
  "carol-trains": {
   "title": "Christmas Carol Trains",
@@ -247,7 +261,9 @@
   "desc": "Evening steam train to Corfe Castle for carols with a choir and bagpiper. Booking needed. Prices shown were listed for the 17 December run.",
   "tier": "high",
   "id": "carol-trains",
-  "last": "2026-12-17"
+  "last": "2026-12-17",
+  "about": "An evening steam train from Swanage to Corfe Castle station, where everyone steps off for carols with a choir and a bagpiper, then rides back through the dark. Steam, singing and the castle up on the hill make for a very atmospheric evening.\n\nIt's a nice way to share some Christmas tradition with children who are old enough for an evening out.",
+  "start": "2026-12-03"
  },
  "carols-in-the-barn": {
   "title": "Carols in the Barn",
@@ -280,7 +296,9 @@
   "desc": "Two late openings to explore the castle ruins lit up after dark.",
   "tier": "unknown",
   "id": "corfe-lights",
-  "last": "2026-12-19"
+  "last": "2026-12-19",
+  "about": "On two evenings Corfe Castle stays open after dark, and the ruins are lit up against the night sky. Walking up through the castle by lamplight is a very different experience from a daytime visit, and it's quietly magical with children.\n\nAfterwards, the village pubs and tea rooms are only a short stroll away.",
+  "start": "2026-12-12"
  },
  "corfe-st-edwards-carols": {
   "title": "Nine Lessons and Carols at St Edward's, Corfe Castle",
@@ -311,7 +329,9 @@
   "desc": "Watch the sun rise over East Hill from inside the castle on the shortest day of the year. An early one for older kids.",
   "tier": "unknown",
   "id": "corfe-sunrise",
-  "last": "2026-12-21"
+  "last": "2026-12-21",
+  "about": "On the shortest day of the year, the castle gates open at 7am so you can climb up in the half-dark and find a spot to watch the sun come up over East Hill. It's peaceful, a little bit wild, and a lovely way to mark the turn of the year.\n\nFor something extra, you can book the King's View experience, which takes you up onto the keep.",
+  "start": "2026-12-21"
  },
  "corfe-xmas": {
   "title": "Christmas at Corfe Castle",
@@ -322,7 +342,9 @@
   "desc": "Toast marshmallows at the fire pits and follow a medieval Christmas quest around the ruins. Check opening days over Christmas.",
   "tier": "unknown",
   "id": "corfe-xmas",
-  "last": "2027-01-03"
+  "last": "2027-01-03",
+  "start": "2026-12-19",
+  "about": "Over the Christmas holidays Corfe Castle feels especially festive. There are fire pits to toast marshmallows by, and a medieval Christmas quest leads families around the ruins looking for clues. It's a lovely way to spend a winter morning, with the village tea rooms and pubs close by for lunch.\n\nThe ruins look wonderful on a crisp, clear day."
  },
  "cumulus-holiday-club-feb-2027": {
   "title": "February half term holiday club",
@@ -409,7 +431,9 @@
   "desc": "One of Santa's elves has gone missing with the recipe for reindeer dust. Follow the clues round Durlston to work out which one.",
   "tier": "low",
   "id": "durlston-elf-trail",
-  "last": "2027-01-04"
+  "last": "2027-01-04",
+  "start": "2026-12-01",
+  "about": "Durlston's Christmas trail has a proper mystery to solve. One of Santa's elves has vanished from the workshop, and they're the only one who knows the secret recipe for the reindeer dust that gets the sleigh flying. Children follow the trail round the park, solve the clues and work out which elf has gone missing.\n\nPick up a trail pack from the castle reception, and finish off with a hot drink in the café with the sea view."
  },
  "durlston-guided-walkies-2027": {
   "title": "Guided 'Walkies' at Durlston",
@@ -606,7 +630,9 @@
   "desc": "The Durlston parkrun goes festive: walk, jog or run the 5k in a Christmas jumper, or just come to cheer.",
   "tier": "free",
   "id": "fancy-dress-parkrun",
-  "last": "2026-12-19"
+  "last": "2026-12-19",
+  "about": "The Durlston parkrun's festive edition, the Jingle Jumper Jog. Walk, jog or run the 5k in your Christmas jumper, or just come along and cheer everyone round the clifftop course.",
+  "start": "2026-12-19"
  },
  "fp-daytime-christmas": {
   "title": "Daytime Christmas at Farmer Palmer's",
@@ -616,7 +642,9 @@
   "desc": "A full day at the farm park with the option of a trip through the Magical Christmas Barn to meet Farmer Christmas.",
   "tier": "high",
   "id": "fp-daytime-christmas",
-  "last": "2026-12-23"
+  "last": "2026-12-23",
+  "about": "On these December days a normal visit to Farmer Palmer's comes with some extra Christmas magic. Alongside the animals, indoor and outdoor play and all the usual farm activities, you can add a visit to the Magical Christmas Barn. Children wander through, meet the elves and other festive friends, and eventually find Farmer Christmas in his living room. Afterwards they swap their card for a present from Ye Olde Toy Shoppe.\n\nWednesday 16 and Thursday 17 December are quieter sessions, set up for children with special educational needs or anyone who'd like a calmer, less noisy visit.",
+  "start": "2026-12-12"
  },
  "fp-easter-2027": {
   "title": "Easter at Farmer Palmer's",
@@ -656,7 +684,9 @@
   "desc": "The farm after dark with twinkling lights, a visit to Farmer Christmas, a present, and tea for the children included.",
   "tier": "high",
   "id": "fp-twilight",
-  "last": "2026-12-23"
+  "last": "2026-12-23",
+  "about": "As it gets dark, the farm is lit up with Christmas lights for these evening sessions. Children follow the lights to the Magical Christmas Barn to meet Farmer Christmas and choose a present, and there's festive entertainment, animal feeding in the Big Barn, and the soft play, straw mountain, bouncy castle and pedal tractors to enjoy.\n\nThe children's ticket covers a lot: their tea and a drink, a gift, 3D Christmas glasses and a bag of reindeer food to scatter on Christmas Eve. Grown-ups get a mulled wine or a voucher for the restaurant, so nobody has to cook that night.",
+  "start": "2026-12-11"
  },
  "greengage-christmas-fayre": {
   "title": "Greengage Community Garden Christmas Fayre",
@@ -699,7 +729,9 @@
   "desc": "The village hall's annual Christmas social, run by volunteers for the whole community.",
   "tier": "free",
   "id": "hxvh-xmas",
-  "last": "2026-12-17"
+  "last": "2026-12-17",
+  "about": "Harman's Cross Village Hall throws a Christmas party for the village each year, organised by its team of volunteers. It runs from late afternoon into the evening, so families can drop in after school for the early part and stay as long as suits.\n\nIt's a friendly, unfussy village do, and a nice way to meet neighbours if you're new to the area.",
+  "start": "2026-12-17"
  },
  "kimmeridge-christmas-eve-carols": {
   "title": "Christmas Eve carol service in Kimmeridge",
@@ -741,7 +773,9 @@
   "desc": "The village church's yearly service of carols and readings, with mince pies afterwards. Everyone is welcome.",
   "tier": "free",
   "id": "langton-carols",
-  "last": "2026-12-19"
+  "last": "2026-12-19",
+  "about": "St George's in Langton Matravers holds its carols and readings a week before Christmas. It's a proper village occasion: a lovely old church, familiar carols, and mince pies afterwards with a chance to chat.\n\nEveryone is welcome, and it's short enough for younger children to manage.",
+  "start": "2026-12-19"
  },
  "langton-christingle": {
   "title": "Christmas Eve Christingle at St George's, Langton",
@@ -815,7 +849,9 @@
   "desc": "Classic cars, sports cars and supercars lined up in front of Lulworth Castle, with live entertainment and family activities, in aid of a local charity.",
   "tier": "unknown",
   "id": "lulworth-motor-show-2027",
-  "last": "2027-05-16"
+  "last": "2027-05-16",
+  "start": "2027-05-16",
+  "about": "Rows of classic, sports, performance and supercars park up in the grounds of Lulworth Castle for this yearly charity show, now in its 11th year. It raises money for the Dorset Blind Association, which supports people with sight loss across the county.\n\nYou can wander among the cars and pick a favourite, and there's live entertainment, activities for families, local traders and food and drink to fill the rest of the day. The castle makes quite a backdrop for a supercar."
  },
  "lulworth-spring-awakening-2027": {
   "title": "Spring Awakening at Lulworth Castle",
@@ -837,7 +873,9 @@
   "desc": "The castle is decorated for Christmas, and younger visitors can book a few minutes with Father Christmas.",
   "tier": "low",
   "id": "lulworth-xmas",
-  "last": "2026-12-23"
+  "last": "2026-12-23",
+  "about": "Lulworth Castle is dressed for Christmas through most of December, and it's a handsome place to see that way: a white, turreted hunting lodge in open parkland, with the sea just over the hill. You can wander the rooms at your own pace and climb the tower for the view.\n\nOn selected days younger children can meet Father Christmas. Visits are short, booked five-minute slots, so it's calm rather than a long queue, and each child goes home with a gift.",
+  "start": "2026-12-06"
  },
  "lumos-candlelight-swanage": {
   "title": "A Classical Christmas Candlelit Experience",
@@ -859,7 +897,9 @@
   "desc": "A festive guided walk around the country park, finishing back at Durlston Castle with mince pies and hot chocolate.",
   "tier": "low",
   "id": "merry-durlston-walk",
-  "last": "2026-12-20"
+  "last": "2026-12-20",
+  "about": "A festive guided walk around Durlston Country Park, along the clifftop paths with views out to sea. It finishes back at Durlston Castle with mince pies and hot chocolate.\n\nIt's an easy-paced couple of hours and a good way to get everyone outside the weekend before Christmas.",
+  "start": "2026-12-20"
  },
  "mowlem-ebenezer": {
   "title": "Ebenezer",
@@ -968,7 +1008,9 @@
   "desc": "A second Pier fun day, adding a chance to meet Father Christmas's reindeer, a Christmas entertainer and the Pier Christmas Choir.",
   "tier": "high",
   "id": "pier-fun-20",
-  "last": "2026-12-20"
+  "last": "2026-12-20",
+  "about": "The second Festive Fun Day, and the bigger of the two. As well as Father Christmas, his elves, crafts and photos, there's a chance to meet the donkeys and his reindeer. A Christmas entertainer and the Pier's own choir add to the atmosphere.\n\nIf you can only make one of the Pier days, this is the one with the most going on.",
+  "start": "2026-12-20"
  },
  "pier-grotto": {
   "title": "Father Christmas's Grotto on the Pier",
@@ -989,7 +1031,9 @@
   "desc": "An old winter custom at the cider farm: music, a Mummers play and a torch-lit procession to bless the apple trees.",
   "tier": "low",
   "id": "purbeck-cider-wassail",
-  "last": "2027-01-16"
+  "last": "2027-01-16",
+  "start": "2027-01-16",
+  "about": "The evening starts with live music in the barn and a traditional play by the local Mummers. Then everyone heads out in a torch-lit procession to the orchards, where the trees are blessed for a good harvest and pots and pans are banged to scare off evil spirits.\n\nAfterwards it's back to the barn for more music. Older children usually love the procession and the noise-making, and it's a good way to see an old Dorset tradition up close."
  },
  "purbeck-photography-festival-2027": {
   "title": "Purbeck Photography Festival",
@@ -1009,7 +1053,9 @@
   "desc": "A four-day folk and roots music festival on a farm in the Purbeck valley, with camping, ceilidhs and plenty for children to do.",
   "tier": "unknown",
   "id": "purbeck-valley-folk-festival-2027",
-  "last": "2027-08-22"
+  "last": "2027-08-22",
+  "start": "2027-08-19",
+  "about": "This late-summer festival takes over a farm in the valley between Corfe Castle and Swanage, with music on five stages from Thursday evening to Sunday. Alongside national and international folk and roots acts there's Purbeck Rising for new local talent, and two ceilidhs where everyone joins in.\n\nChildren have their own activities and craft workshops, from candle-making and origami to tutu-making, and families can try instruments at the have-a-go sessions or the busk station. The festival's beard competition even has categories for girls and kids."
  },
  "putlake-christmas-music": {
   "title": "Christmas Music Evening at Putlake",
@@ -1041,7 +1087,9 @@
   "desc": "A long weekend of heritage diesel trains on the Swanage Railway, with resident and visiting locomotives running a busy timetable along the line.",
   "tier": "unknown",
   "id": "railway-diesel-gala-2027",
-  "last": "2027-05-09"
+  "last": "2027-05-09",
+  "start": "2027-05-06",
+  "about": "Once a year the Swanage Railway hands its line over to diesels for a long weekend. Its own 1960s engines are joined by visiting locomotives from around the country, and an intensive timetable means there's always something arriving or departing, with most trains running the full length of the line.\n\nChildren who like spotting engines can ride behind several different locomotives in a day and watch the changeovers at the stations. Corfe Castle station also hosts the railway's beer festival over the weekend."
  },
  "railway-end-of-steam-weekend": {
   "title": "End of Southern Steam Weekend: 60 Years On",
@@ -1096,7 +1144,9 @@
   "desc": "A steam rally beside Norden station with traction engines, vintage vehicles, a funfair and extra steam trains on the Swanage Railway.",
   "tier": "unknown",
   "id": "railway-roads-to-rail",
-  "last": "2027-06-27"
+  "last": "2027-06-27",
+  "start": "2027-06-25",
+  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, which last year included alpacas and circus skills. It raises money for the railway."
  },
  "railway-winter-warmup": {
   "title": "Swanage Railway Winter Warm-Up",
@@ -1107,7 +1157,9 @@
   "desc": "Three steam engines, two diesels and a bubble car keep trains running all day, with a rare shuttle down to the River Frome.",
   "tier": "high",
   "id": "railway-winter-warmup",
-  "last": "2027-01-03"
+  "last": "2027-01-03",
+  "start": "2027-01-02",
+  "about": "Swanage Railway starts the new year with a busy weekend on the line. Three steam locomotives, two diesels and the single-carriage 'bubble car' are due to run each day, so there's something coming or going at Swanage, Harman's Cross, Corfe Castle and Norden from morning until late afternoon.\n\nThe bubble car runs a shuttle to the River Frome, a stretch of line passenger trains don't often use, with big windows for watching the countryside go by. It's a good one for train-mad children who've had their fill of Christmas."
  },
  "rbl-kids-christmas-disco": {
   "title": "Children's Christmas Disco at the Legion",
@@ -1148,7 +1200,9 @@
   "desc": "Rotary's Santa's Sleigh tours a different set of streets each evening, with carols, sweets and big waves. Check when it's on your road.",
   "tier": "free",
   "id": "santas-sleigh",
-  "last": "2026-12-21"
+  "last": "2026-12-21",
+  "about": "Swanage and Purbeck Rotary's Santa's Sleigh is out on the streets again, with Santa, carols, sweets for the children and elves with collecting buckets. You'll usually hear it before you see it, and it's lovely to bring little ones out to the front door to wave. Money raised goes to local organisations and good causes.",
+  "start": "2026-12-07"
  },
  "santas-wish-giveaway": {
   "title": "Santa's Wish: the Great Swanage Giveaway",
@@ -1169,7 +1223,9 @@
   "desc": "Swanage Drama Company's annual panto, full of comedy and colourful characters. The Saturday matinées suit younger children.",
   "tier": "high",
   "id": "sdc-robinson-crusoe",
-  "last": "2027-01-23"
+  "last": "2027-01-23",
+  "start": "2027-01-15",
+  "about": "Swanage Drama Company's annual pantomime is a much-loved local tradition, and this year it's Robinson Crusoe. There's plenty of comedy, colourful characters and the usual audience shouting.\n\nThe Saturday matinées are the best bet for younger children."
  },
  "sing-christmas-greyhound": {
   "title": "Sing Christmas!",
@@ -1288,7 +1344,9 @@
   "desc": "An early walk to watch the sunrise at Old Harry Rocks on the shortest day, followed by a cooked breakfast at the Knoll Beach café.",
   "tier": "high",
   "id": "studland-solstice-walk",
-  "last": "2026-12-21"
+  "last": "2026-12-21",
+  "about": "An early walk with the National Trust on the shortest day of the year, heading out to Old Harry Rocks to watch the sun come up over the sea. Afterwards it's back to the Knoll Beach café for a cooked breakfast.\n\nIt's a special way to mark the solstice, and older children will remember it.",
+  "start": "2026-12-21"
  },
  "swanage-carnival-2027": {
   "title": "Swanage Carnival",
@@ -1299,7 +1357,9 @@
   "desc": "Swanage's week-long summer carnival: over 100 free events, from the procession and fireworks to sandcastle contests and races.",
   "tier": "free",
   "id": "swanage-carnival-2027",
-  "last": "2027-08-07"
+  "last": "2027-08-07",
+  "start": "2027-07-31",
+  "about": "For eight days every summer Swanage Carnival fills the town with more than 100 events, nearly all free. The big ones are the carnival procession and the closing fireworks over the bay, and there's usually an air display too.\n\nIn between there's a showground at Sandpit Field with food stalls and children's fairground games, plus sand sculpture competitions, the wheelbarrow race, fun runs and a dog show. Everything raises money for local charities, and each year has its own fancy-dress theme."
  },
  "swanage-fish-festival-2027": {
   "title": "Swanage Fish & Food Festival",
@@ -1309,7 +1369,9 @@
   "desc": "A free weekend of local seafood, food stalls, cookery demos and live music above Swanage Bay, with a fishy-themed corner for children.",
   "tier": "free",
   "id": "swanage-fish-festival-2027",
-  "last": "2027-06-06"
+  "last": "2027-06-06",
+  "start": "2027-06-05",
+  "about": "Every June the Sandpit Field fills with stalls selling fish and seafood caught nearby, alongside other local food, drink and crafts, with plenty of non-fish options such as pancakes and ice cream. Chefs from local restaurants give cooking demonstrations, and local bands play through the weekend.\n\nChildren get their own Little Fishes area with sea-themed games, crafts, songs and stories, and they're encouraged to come in fancy dress. There are also stalls for spending pocket money and learning about the sea life along this coast."
  },
  "swanage-folk-festival-2027": {
   "title": "Swanage Folk Festival",
@@ -1319,7 +1381,9 @@
   "desc": "Swanage's September folk weekend, with concerts, morris and dance displays around town, a festival hub on Sandpit Field and activities for children.",
   "tier": "unknown",
   "id": "swanage-folk-festival-2027",
-  "last": "2027-09-12"
+  "last": "2027-09-12",
+  "start": "2027-09-10",
+  "about": "For one weekend each September the town fills with folk music and dancing. Morris sides perform on street corners and along the seafront, there's a dance procession along Shore Road on the Saturday afternoon, and buskers and bands play in pubs and halls.\n\nThe hub on Sandpit Field has food stalls, a craft fair and children's entertainment, and the Saturday night ends with a ceilidh where anyone can join in. Much of the street programme is free to watch, so it's easy to dip in for an afternoon."
  },
  "swanage-ghost-walks": {
   "title": "Swanage Ghost Walks",
@@ -1339,7 +1403,9 @@
   "desc": "A weekend of live jazz around the town, with free fringe concerts and a parade along the seafront on the Saturday.",
   "tier": "unknown",
   "id": "swanage-jazz-festival-2027",
-  "last": "2027-07-11"
+  "last": "2027-07-11",
+  "start": "2027-07-09",
+  "about": "For one weekend in July there's jazz all over Swanage, from local players to national names. The main concerts are at the Mowlem and in a marquee on Sandpit Field, and pubs and hotels around town put on free fringe sets.\n\nWith children, the easiest way in is the Saturday parade along Shore Road, right beside the beach. You can watch it go by, catch some free music and get back to the sandcastles. The festival closes with a big finale on the Sunday."
  },
  "swanage-library-board-games": {
   "title": "Board Game Café at Swanage Library",
@@ -1370,7 +1436,9 @@
   "desc": "Students from The Swanage School stage the teen version of the Broadway musical with a live band.",
   "tier": "high",
   "id": "swanage-school-hadestown",
-  "last": "2027-02-27"
+  "last": "2027-02-27",
+  "start": "2027-02-25",
+  "about": "Students from The Swanage School put on the teen edition of the Broadway musical Hadestown, with a live band. It's a retelling of the Orpheus myth with great songs, and the school's productions are always ambitious.\n\nBest for older children and teenagers."
  },
  "swanage-school-scissors": {
   "title": "Scissors",
@@ -1381,7 +1449,9 @@
   "desc": "Students from The Swanage School perform Scissors, a new play about a teenager's first date, as part of the National Theatre's Connections scheme.",
   "tier": "unknown",
   "id": "swanage-school-scissors",
-  "last": "2027-03-25"
+  "last": "2027-03-25",
+  "start": "2027-03-25",
+  "about": "Every year the National Theatre commissions new plays for youth theatres to stage, and The Swanage School's drama students bring theirs to the Mowlem's main auditorium. This year it's Scissors by Sophie Swithinbank: it's mufti day in 2005, Billie's planned outfit is in the wash, and the one she throws on gets her asked out by a boy on the bus.\n\nThe play follows her through a jittery school day, with a chorus voicing the thoughts in her head, and looks at the moment girls first start worrying about how they look. It's a good one to see with teenagers, especially if they know someone in the cast."
  },
  "swanage-urc-candlelight-carols": {
   "title": "Carols by Candlelight at Swanage URC",
@@ -1441,7 +1511,9 @@
   "desc": "A weekend show of scale-model tanks, planes and ships at the Tank Museum, with soft play, model building, Daleks and fighting robots for children.",
   "tier": "high",
   "id": "tank-museum-spring-model-show-2027",
-  "last": "2027-02-07"
+  "last": "2027-02-07",
+  "start": "2027-02-06",
+  "about": "Model makers fill the Tank Museum with scale models of tanks, planes and ships to look at, buy or have a go at building, with traders, exhibitors and modelling demonstrations set out among the real vehicles. Volunteer modellers answer questions all weekend.\n\nThere's plenty for children: a tank-themed soft play and craft station, brick mini-tank building, a model-flying simulator and a build-a-tank table. The Daleks hold a Q&A twice a day, and on Saturday Team Roaming Robots show how to build a fighting robot."
  },
  "tank-museum-tank-zoo-2027": {
   "title": "February half term: Tank Zoo",
@@ -1461,7 +1533,9 @@
   "desc": "The second of the year's two chances to see Tiger 131 running, alongside other Second World War tanks.",
   "tier": "high",
   "id": "tank-museum-tiger-day-autumn-2027",
-  "last": "2027-09-25"
+  "last": "2027-09-25",
+  "start": "2027-09-25",
+  "about": "The Tank Museum only runs its famous Tiger 131 twice a year, and this is the autumn outing. It was the first Tiger I captured by the Western Allies, and it takes to the arena with other tanks from the Second World War.\n\nThere are arena talks and Tiger artefacts to see, living history groups around the site, and the rest of the museum's collection to explore. You can also enter a £3 draw for a ride in Tiger 131 itself."
  },
  "tank-museum-tiger-day-spring-2027": {
   "title": "Tiger Day (spring) at the Tank Museum",
@@ -1471,7 +1545,9 @@
   "desc": "Tiger 131, one of only two running Tiger I tanks in the world, comes out for a Second World War display at Bovington.",
   "tier": "high",
   "id": "tank-museum-tiger-day-spring-2027",
-  "last": "2027-04-24"
+  "last": "2027-04-24",
+  "start": "2027-04-24",
+  "about": "Tiger 131 was the first Tiger I tank captured by the Western Allies, and it only runs twice a year. On Tiger Day it's the star of a live display with other Second World War tanks, which is the bit children who like big, loud machinery will talk about on the way home.\n\nAround the site there are living history groups to meet and talks from tank experts, and the museum's own collection to look round as well."
  },
  "tankfest-2027": {
   "title": "TANKFEST",
@@ -1481,7 +1557,9 @@
   "desc": "Three days of moving tanks at Bovington, with arena displays, living history camps and a visiting Tiger tank making its first UK appearance.",
   "tier": "high",
   "id": "tankfest-2027",
-  "last": "2027-06-27"
+  "last": "2027-06-27",
+  "start": "2027-06-25",
+  "about": "The Tank Museum's big summer weekend puts historic and modern armour through its paces in the arena, with explosions and pyrotechnics thrown in. Vehicles from the museum's own collection run alongside guests and British Army machines.\n\nThis year's visitor is Tiger 114, known as Bretagne, one of only two running Tiger I tanks in the world and appearing in the UK for the first time. Between displays there are living history camps to wander through, talks, and the museum's own tanks to see."
  },
  "the-hub-opening": {
   "title": "The Hub grand opening",
@@ -1535,7 +1613,9 @@
   "desc": "The village the Army took over in 1943 is open every day over the Christmas holidays, with its schoolroom, church and path down to Worbarrow Bay.",
   "tier": "free",
   "id": "tyneham-christmas-2027",
-  "last": "2028-01-03"
+  "last": "2028-01-03",
+  "start": "2027-12-18",
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay, which makes a good winter walk when everyone needs some air."
  },
  "tyneham-easter-2027": {
   "title": "Tyneham lost village open daily for Easter",
@@ -1612,7 +1692,9 @@
   "desc": "Wander the village the Army took over in 1943: the restored schoolroom, church and cottage ruins, then follow the valley path down to Worbarrow Bay. The MOD range is open daily over the Christmas holidays; check the access times before setting off, as dates can change.",
   "tier": "free",
   "id": "tyneham-xmas",
-  "last": "2027-01-03"
+  "last": "2027-01-03",
+  "start": "2026-12-19",
+  "about": "Tyneham is the Purbeck village whose residents left in 1943, when the Army needed the valley for training. They never moved back, and today the village is a peaceful, slightly haunting place. You can step into the restored schoolroom, where the children's names are still above the coat pegs, look round the church and its displays about the families who lived here, and wander the roofless cottages.\n\nFrom the village, a path follows the valley about a mile down to Worbarrow Bay. It's one of the most beautiful walks in Purbeck."
  },
  "urc-festive-fayre": {
   "title": "Festive Fayre by Candlelight",
@@ -1643,7 +1725,9 @@
   "desc": "Wareham's summer carnival weekend, with a themed street procession, live music, food and entertainment on the Rec.",
   "tier": "unknown",
   "id": "wareham-carnival-2027",
-  "last": "2027-07-18"
+  "last": "2027-07-18",
+  "start": "2027-07-16",
+  "about": "Wareham's carnival takes over the town for a weekend each July, the week before Swanage's. The highlight is the street procession, with floats and costumes following a different theme each year.\n\nAcross the weekend the Recreation Ground fills with live music, food stalls and entertainment, so it's an easy place to spend a summer afternoon with children, and to cheer on friends or neighbours who've entered the procession."
  },
  "wareham-crafty-nature": {
   "title": "Get Crafty with Nature",
@@ -1684,6 +1768,8 @@
   "desc": "A decorated steam train trip where every child gets a Christmas gift. Prams and pushchairs can't be carried. Tickets sell fast.",
   "tier": "high",
   "id": "yuletide",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "Swanage Railway's Christmas steam train. You set off from Swanage station on a decorated train for a return trip of about an hour through the Purbeck countryside, past Corfe Castle. Elves keep things lively along the way, and Father Christmas comes through the carriages to say hello. Every child gets a gift.\n\nFor many local families this is the Christmas tradition, and it's easy to see why: steam, sparkle and a castle out of the window.",
+  "start": "2026-12-05"
  }
 }

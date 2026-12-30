@@ -3,7 +3,8 @@ shows that event: its own title, description and photo in the preview, and the d
 
 Called by build_public.py after the main page is built. Pages for events that have gone from events.json
 are kept (links live on in chats) and rewritten as "This event has finished", from the details remembered
-in tools/event-pages.json. Preview images are JPEG copies of the site's photos in og/ (WhatsApp doesn't
+in tools/event-pages.json. Events that come back every year (tools/yearly.json) keep one address that stays in
+search engines: between years it says the next date isn't confirmed, and it shows the next one once it's listed. Preview images are JPEG copies of the site's photos in og/ (WhatsApp doesn't
 reliably show WebP); they're made once and kept.
 """
 import datetime, html, json, os, re
@@ -302,13 +303,22 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
     SHARE_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/>'
                   '<path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>')
 
-    def page(ev, finished, last=None):
+    def held(ev, last):
+        """When a yearly event was last on: "Sat 26 Dec 2026", or "31 Jul to 7 Aug 2027"."""
+        a, b = D(ev.get("start") or last), D(last)
+        if a == b:
+            return nice(last, year=True)
+        return (f"{a.day}{'' if (a.year, a.month) == (b.year, b.month) else ' ' + MON[a.month - 1]}"
+                f"{'' if a.year == b.year else f' {a.year}'} to {b.day} {MON[b.month - 1]} {b.year}")
+
+    def page(ev, finished, last=None, yearly=None, canonical=None):
         eid, title = ev["id"], ev.get("title", "")
         url = f"{base}events/{eid}/"
         cat = ev.get("cat") if ev.get("cat") in CATS else "festive"
         upcoming = [d for d in occurrences(ev) if d >= T] if not finished else []
         key = photo_for(ev)
-        when = when_line(ev, upcoming) if not finished else (f"Last date: {nice(last, year=True)}" if last else "")
+        started = str(ev.get("start") or last or "")[:4]  # a Christmas trail that ran into January is still last year's
+        when = when_line(ev, upcoming) if not finished else ((f"Last held: {held(ev, last)}" if yearly else f"Last date: {nice(last, year=True)}") if last else "")
         time_ = str(ev.get("time") or "").split(" · ")[0] if not finished else ""
         place = str(ev.get("venue") or "").split(",")[0]
         bits = [b for b in (time_, place) if b]
@@ -325,6 +335,8 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
             og_desc = "Sold out · " + og_desc
         if finished:
             og_desc = "This event has finished. See what else is on for families across Purbeck."
+        if yearly:
+            og_desc = f"Next date to be confirmed. {when}. " + str(ev.get("desc") or "")
         ogi = og_image(photos[key].get("large") or photos[key]["file"], key) if key else None
         ogi = ogi or default_og
         og_tags = ""
@@ -338,7 +350,12 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 
         stamp_html, credit = stamp(ev, key)
         body = []
-        if finished:
+        if yearly:
+            body.append(f'<p class="ended">The {started} event has finished and the next date isn’t confirmed yet. We’ll add it here as soon as it is. '
+                        '<a class="go" href="/">See what’s on now<span aria-hidden="true"> ›</span></a></p>')
+        elif finished and canonical:
+            body.append(f'<p class="ended">This event has finished. <a class="go" href="{esc(canonical)}">See the next one<span aria-hidden="true"> ›</span></a></p>')
+        elif finished:
             body.append('<p class="ended">This event has finished. <a class="go" href="/">See what’s on now<span aria-hidden="true"> ›</span></a></p>')
         body.append(f'<p class="kicker">{esc(CATS[cat])} · {esc(AREAS.get(ev.get("area"), "Purbeck"))}</p>')
         body.append(f"<h1>{esc(title)}{badge}</h1>")
@@ -354,6 +371,9 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
                 f'<div class="post">{stamp_html}{postmark(ev, upcoming)}</div></div>')
 
         more = []
+        if yearly and ev.get("about"):
+            more.append(f'<h2 class="from">From our {started} listing</h2>')
+            more += [f'<p class="about">{esc(x.strip())}</p>' for x in re.split(r"\n\s*\n", ev["about"]) if x.strip()]
         if not finished:
             act = top_action(ev, upcoming)
             go = f'<a class="go" href="{esc(act[0])}" target="_blank" rel="noopener">{esc(act[1])}<span aria-hidden="true"> ›</span></a>' if act else ""
@@ -394,7 +414,10 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
                   + "</script>\n")
 
         page_title = full_title(ev, upcoming) if not finished else f"{title} | Purbeck Days Out"
-        robots = '<meta name="robots" content="noindex">\n' if finished else ""
+        if yearly:
+            page_title = f"{title}: next date to be confirmed"
+        # A finished one-off is kept out of search engines; a yearly event's pages point to its lasting address
+        robots = '<meta name="robots" content="noindex">\n' if finished and not yearly and not canonical else ""
         return f"""<!doctype html>
 <html lang="en-GB">
 <head>
@@ -402,7 +425,7 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(og_desc)}">
-{robots}<link rel="canonical" href="{url}">
+{robots}<link rel="canonical" href="{canonical or url}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -470,11 +493,16 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
             place = str(ev.get("venue") or "").split(",")[0]
             order = r["to"] if key == "0" else up[0]
             groups.setdefault(key, []).append((order, ev["title"], (
-                f'<li><a href="/events/{ev["id"]}/"><span class="d">{when}</span><span><span class="t">{esc(ev["title"])}</span>'
+                f'<li><a href="/events/{lasting.get(ev["id"], ev["id"])}/"><span class="d">{when}</span><span><span class="t">{esc(ev["title"])}</span>'
                 f'<small>{esc(place)}{more}{" · To be confirmed" if ev.get("tbc") else ""}</small></span><span aria-hidden="true">›</span></a></li>')))
         name = lambda k: {"0": "On now", "9": "Regulars"}.get(k) or f"{MONTHS[int(k[5:]) - 1]} {k[:4]}"
         lists = "".join(f'<section class="month"><h2>{name(k)}</h2><ul class="ev-list">{"".join(x[2] for x in sorted(groups[k]))}</ul></section>\n'
                         for k in sorted(groups))
+        if waiting:
+            lists += ('<section class="month"><h2>Back every year: next dates to be confirmed</h2><ul class="ev-list">' + "".join(
+                f'<li><a href="/events/{e["id"]}/"><span class="d">{MONTHS[D(e["last"]).month - 1]}</span><span><span class="t">{esc(e["title"])}</span>'
+                f'<small>{esc(str(e.get("venue") or "").split(",")[0])} · last held {held(e, e["last"])}</small></span><span aria-hidden="true">›</span></a></li>'
+                for e in sorted(waiting, key=lambda e: (e["last"], e["title"]))) + "</ul></section>\n")
         title = "All upcoming family events in Purbeck"
         desc = ("Every family event coming up in Swanage, Wareham, Corfe Castle and across Purbeck, month by month: "
                 "festivals, steam trains, shows, walks and markets.")
@@ -517,30 +545,77 @@ def build(site_dir, domain, events, photos, today, tools_dir, ld_by_id=None):
 </html>
 """
 
-    live, written = [], set()
+    try:
+        yearly = json.load(open(os.path.join(tools_dir, "yearly.json"), encoding="utf-8"))
+    except FileNotFoundError:
+        yearly = []
+
+    def is_edition(y, e):
+        """Whether a listing is one year's edition of a yearly event, judged from its title, venue and description."""
+        text = " | ".join(str(e.get(k) or "") for k in ("title", "venue", "desc"))
+        return e["id"] in (y["id"], y.get("first")) or bool(re.search(y["match"], text, re.I))
+
+    live, pages = [], {}
     for ev in events:
         if not isinstance(ev, dict) or not ID_OK.match(str(ev.get("id", ""))) or not ev.get("title"):
             continue
         occ = occurrences(ev)
         last = (ev.get("range") or ev.get("weekly") or {}).get("to") or (occ[-1] if occ else None)
         finished = bool(last) and last < T
-        os.makedirs(os.path.join(ev_dir, ev["id"]), exist_ok=True)
-        open(os.path.join(ev_dir, ev["id"], "index.html"), "w", encoding="utf-8").write(page(ev, finished, last))
-        written.add(ev["id"])
+        pages[ev["id"]] = (ev, finished, last)
         memory[ev["id"]] = {k: ev.get(k) for k in ("title", "venue", "area", "cat", "img", "desc", "tier") if ev.get(k) is not None}
         memory[ev["id"]]["id"], memory[ev["id"]]["last"] = ev["id"], last
+        if occ and any(is_edition(y, ev) for y in yearly):
+            memory[ev["id"]]["start"] = (ev.get("range") or {}).get("from") or occ[0]
+            if ev.get("about"):
+                memory[ev["id"]]["about"] = ev["about"]
         if not finished:
             live.append(ev["id"])
-    open(os.path.join(ev_dir, "index.html"), "w", encoding="utf-8").write(all_events())
     gone = 0
     for eid, mem in memory.items():
-        if eid in written or not ID_OK.match(eid):
+        if eid not in pages and ID_OK.match(eid):
+            pages[eid] = (dict(mem), True, mem.get("last"))
+            gone += 1
+
+    # Yearly events. While the first edition we listed is still to come, its own page is left alone. After that the
+    # event's lasting address shows the next edition if it's listed, or else says the date isn't confirmed, and the
+    # editions' own pages name it as the one for search engines. lasting: edition id -> lasting id.
+    lasting, waiting, extra, indexed = {}, [], {}, list(live)
+    for y in yearly:
+        yid, first = y["id"], y.get("first") or y["id"]
+        if first not in pages or not pages[first][1]:
             continue
+        eds = [i for i, (e, _, last) in pages.items() if last and is_edition(y, e)]
+        for i in eds:
+            if i != yid:
+                lasting[i] = yid
+        coming = sorted((min(d for d in occurrences(pages[i][0]) if d >= T), i) for i in eds if not pages[i][1])
+        if coming:
+            ed = coming[0][1]
+            ld_by_id = {**ld_by_id, yid: ld_by_id.get(ed)}
+            extra[yid] = page({**pages[ed][0], "id": yid}, False, pages[ed][2]).replace(f"{base}events/{ed}/", f"{base}events/{yid}/")
+            indexed = [i for i in indexed if i != ed] + [yid]
+            for _, other in coming[1:]:  # a later edition keeps its own page until its turn
+                lasting.pop(other, None)
+            continue
+        # Between years: the latest edition's details, under the name it's known by from year to year
+        year = max(pages[i][2] for i in eds)[:4]
+        eds = [i for i in eds if pages[i][2][:4] == year]
+        best = max(eds, key=lambda i: (i == first, pages[i][2]))
+        e = {**memory[best], "id": yid, "last": max(pages[i][2] for i in eds), "start": min(memory[i].get("start") or pages[i][2] for i in eds)}
+        e.update({k: v for k, v in (("title", y.get("name")), ("desc", y.get("desc"))) if v})
+        waiting.append(e)
+        extra[yid] = page(e, True, e["last"], yearly=True)
+
+    for eid, (ev, finished, last) in pages.items():
+        if eid not in extra:
+            extra[eid] = page(ev, finished, last, canonical=f"{base}events/{lasting[eid]}/" if eid in lasting else None)
+    for eid, out in extra.items():
         os.makedirs(os.path.join(ev_dir, eid), exist_ok=True)
-        open(os.path.join(ev_dir, eid, "index.html"), "w", encoding="utf-8").write(page(dict(mem), True, mem.get("last")))
-        gone += 1
+        open(os.path.join(ev_dir, eid, "index.html"), "w", encoding="utf-8").write(out)
+    open(os.path.join(ev_dir, "index.html"), "w", encoding="utf-8").write(all_events())
     json.dump(dict(sorted(memory.items())), open(mpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    return live, gone
+    return indexed + [e["id"] for e in waiting], gone
 
 
 ICON = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
@@ -609,7 +684,7 @@ def header(section=""):
 
 ANALYTICS_JS = ""  # set by build_public.py when a Cloudflare token is configured
 
-CSS_VERSION = "8"
+CSS_VERSION = "9"
 CSS = """/* Event pages: the back of one postcard, in the main guide's colours and type */
 :root {
   --bg: #ede3cc; --surface: #fffdf8; --ink: #10242b; --muted: #55666b; --line: #d8ccb2;
@@ -679,6 +754,7 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.75re
 .pass-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .pass-btn:hover { background: var(--chip); }
 .pass-url { flex: 1 1 100%; font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); min-width: 0; }
+.from { margin: 4px 0 8px; font-size: 19px; }
 .about { margin: 0 0 12px; font-size: 17px; line-height: 1.6; max-width: 64ch; }
 .tbc-note { margin: 0 0 12px; font-size: 15px; color: var(--muted); font-style: italic; }
 h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 16px; font-weight: 700; }

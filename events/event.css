@@ -67,6 +67,7 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.75re
 .pass-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .pass-btn:hover { background: var(--chip); }
 .pass-url { flex: 1 1 100%; font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); min-width: 0; }
+.from { margin: 4px 0 8px; font-size: 19px; }
 .about { margin: 0 0 12px; font-size: 17px; line-height: 1.6; max-width: 64ch; }
 .tbc-note { margin: 0 0 12px; font-size: 15px; color: var(--muted); font-style: italic; }
 h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 16px; font-weight: 700; }
