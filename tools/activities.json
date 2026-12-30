@@ -51,7 +51,8 @@
     "Ask about age limits when you book",
     "Prices are on their website"
    ],
-   "url": "https://www.pierheadwatersports.com/pricing"
+   "url": "https://www.pierheadwatersports.com/pricing",
+   "timesUnknown": true
   },
   {
    "id": "studland-watersports",
@@ -72,7 +73,8 @@
     "Powerboat rides £12 each; water skiing and wakeboarding are for over-10s who swim well",
     "Buoyancy aids are free, and there's no need to book"
    ],
-   "url": "https://studlandwatersports.co.uk/equipment-hire-price-list/"
+   "url": "https://studlandwatersports.co.uk/equipment-hire-price-list/",
+   "timesUnknown": true
   },
   {
    "id": "fore-adventure",
@@ -98,6 +100,47 @@
     "Buoyancy aids and paddles are included"
    ],
    "url": "https://www.foreadventure.co.uk/watersport-hire-studland-dorset/"
+  },
+  {
+   "id": "ocean-bay-watersports",
+   "name": "Ocean Bay Watersports",
+   "area": "North end of Swanage beach",
+   "q": "Ocean Bay, Swanage beach, Swanage",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "desc": "Pedalo, canoe and kayak hire by the slipway. No prices or times are available online.",
+   "about": "Local guides list Ocean Bay Watersports at the north end of Swanage beach, next to the slipway, for pedalo, canoe and kayak hire. They also list deckchairs, sun loungers, windbreaks and parasols.",
+   "when": "No prices or times are available online, so call 07721 938949 to check they're running before you go.",
+   "tips": [
+    "Ask about prices and age limits when you call"
+   ],
+   "phone": "07721 938949",
+   "timesUnknown": true
+  },
+  {
+   "id": "swanage-beach-hire",
+   "name": "Swanage central beach hire",
+   "area": "Swanage",
+   "q": "Swanage beach, Shore Road, Swanage",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "desc": "The seasonal hire spot for pedalos, kayaks, deckchairs and sunbeds. No prices or times are available online.",
+   "about": "The town council sets aside a spot on the southern part of the main beach for seasonal hire. It's meant for pedalos, kayaks, deckchairs and sunbeds.",
+   "when": "No prices or times are available online. It's seasonal, so see what's running when you're at the beach.",
+   "tips": [
+    "Have another plan in case nothing is running that day"
+   ],
+   "photo": {
+    "thumb": "img/swanage-bay.webp",
+    "credit": "David Dixon",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_Bay_and_Beach_-_geograph.org.uk_-_2024392.jpg"
+   },
+   "timesUnknown": true
   },
   {
    "id": "wareham-boat-hire",

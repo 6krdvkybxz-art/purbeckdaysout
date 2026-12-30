@@ -36,6 +36,11 @@ def in_season(a, today):
     return not s or s[0] <= today.strftime("%m-%d") <= s[1]
 
 
+def known_open(a, today):
+    """Leaves out those whose season isn't published ("timesUnknown"), so we never say they're open."""
+    return in_season(a, today) and not a.get("timesUnknown")
+
+
 def picture(a):
     if a.get("photo"):
         return f'<img src="/{esc(a["photo"]["thumb"])}" alt="" loading="lazy" width="110" height="132">'
@@ -46,11 +51,18 @@ def line(a):
     return ", ".join(x for x in (a.get("by"), a["area"]) if x)
 
 
+def contact(a):
+    """Their website, or their phone number if they don't have one. Neither: just the map link."""
+    if a.get("url"):
+        return f'<a class="go" href="{esc(a["url"])}" target="_blank" rel="noopener">Visit website<span aria-hidden="true"> ›</span></a>'
+    return f'<a class="go" href="tel:{a["phone"].replace(" ", "")}">Call {esc(a["phone"])}</a>' if a.get("phone") else ""
+
+
 def home(page, once, acts, today):
     """A section after the places, with three activities that are open at this time of year, and a pointer to the page."""
     cards = "".join(
         f'<a class="pl-t" href="/{PATH}{a["id"]}/"><div class="pl-pic" aria-hidden="true">{picture(a)}</div>'
-        f'<div><h3>{esc(a["name"])}</h3><p>{esc(line(a))}</p></div></a>' for a in [a for a in acts if in_season(a, today)][:3])
+        f'<div><h3>{esc(a["name"])}</h3><p>{esc(line(a))}</p></div></a>' for a in [a for a in acts if known_open(a, today)][:3])
     page = once('\n  <section class="block" id="clubs">', f'''
   <section class="block" id="activities">
     <h2>Activities to book or hire</h2>
@@ -75,7 +87,7 @@ def build(site_dir, domain, places, acts, today, ep):
     def card(a):
         now = in_season(a, today)
         note = "" if now else f'<p class="pl-next pl-closed">{esc(a["season"][2])}</p>'
-        return (f'<a class="pl-card" href="/{PATH}{a["id"]}/" data-tags="{esc(" ".join(a["tags"] + (["now"] if now else [])))}"><div><h2>{esc(a["name"])}</h2>'
+        return (f'<a class="pl-card" href="/{PATH}{a["id"]}/" data-tags="{esc(" ".join(a["tags"] + (["now"] if known_open(a, today) else [])))}"><div><h2>{esc(a["name"])}</h2>'
                 f'<p class="line">{esc(line(a))}</p><p class="desc">{esc(a["desc"])}</p>{note}</div>{stamp(a)}</a>')
 
     chips = "".join(f'<button class="chip" type="button" data-show="{k}" aria-pressed="{"true" if k == "all" else "false"}">{label}</button>' for k, label in FILTERS)
@@ -97,13 +109,13 @@ def build(site_dir, domain, places, acts, today, ep):
                 f'<div class="pl-head"><div><h1>{esc(a["name"])}</h1><p class="pl-sub">{esc(line(a))}</p></div>{stamp(a)}</div>\n'
                 + ("" if in_season(a, today) else f'<p class="pl-closed">{esc(a["season"][2])}</p>\n')
                 + f'<div class="pl-page"><section><h2>What you can do</h2><p>{esc(a["about"])}</p><p><strong>When:</strong> {esc(a["when"])}</p>'
-                + f'<div class="pl-acts"><a class="go" href="{esc(a["url"])}" target="_blank" rel="noopener">Visit website<span aria-hidden="true"> ›</span></a>'
+                + f'<div class="pl-acts">{contact(a)}'
                 + f'<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query={quote(q)}" target="_blank" rel="noopener" data-map="{esc(q)}">Map and directions</a></div></section>\n'
                 + '<section><h2>Good to know</h2><ul class="pl-tips">' + "".join(f"<li>{esc(t)}</li>" for t in a["tips"]) + "</ul>"
                 + (f'<p class="credit">Photo: {credit(a["photo"])}</p>' if a.get("photo") else "") + "</section></div>\n" + back)
         write(f"{PATH}{a['id']}/", a["name"] + " with kids", f"{a['desc']} A family activity in Purbeck, with ages, tips and when it runs.", body,
               {"@context": "https://schema.org", "@type": "LocalBusiness", "name": a.get("by") or a["name"], "description": a["desc"],
-               "url": f"{base}{PATH}{a['id']}/", "sameAs": a["url"],
+               "url": f"{base}{PATH}{a['id']}/", **({"sameAs": a["url"]} if a.get("url") else {}),
                "address": {"@type": "PostalAddress", "addressLocality": a["area"], "addressRegion": "Dorset", "addressCountry": "GB"}},
               ep.MAP_JS)
     return [a["id"] for a in acts]
