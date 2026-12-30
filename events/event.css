@@ -142,8 +142,9 @@ footer p { margin: 0 0 6px; }
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
-@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 15px; } }
-@media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
+@media (max-width: 374px) { .topnav .wrap { column-gap: 9px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+@media (max-width: 339px) { .topnav .wrap { column-gap: 7px; } .topnav a { font-size: 13px; } }
 
 /* Buttons: enamel railway signs (tools/buttons.py) */
 .btn, .btn-gorse, .go { --b: var(--sea); --k: rgba(255,255,255,.75); color: var(--sea-ink); background: var(--b); border: 1px solid var(--k); border-radius: 1px; box-shadow: 0 0 0 2.5px var(--b); margin: 2.5px; font-family: var(--font-display); font-weight: 700; font-size: 16.5px; line-height: 1.2; padding: 10px 13px 7px; }

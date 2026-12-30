@@ -445,8 +445,9 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--gorse); }
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
-@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 15px; } }
-@media (max-width: 359px) { .topnav .wrap { column-gap: 11px; } .topnav a { font-size: 15px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+@media (max-width: 599px) { .topnav .long { display: none; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
+@media (max-width: 374px) { .topnav .wrap { column-gap: 9px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+@media (max-width: 339px) { .topnav .wrap { column-gap: 7px; } .topnav a { font-size: 13px; } }
 
 /* Places to visit: the line under the events, and the three places below the newsletter */
 .pl-pointer { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
@@ -465,7 +466,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
 @media (min-width: 760px) { .pl-teasers { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
-<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What’s on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter"><span class="long">Get the </span><span class="w">w</span>eekly email</a></div></nav>
+<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/" aria-current="page">What’s on</a><a href="/places/" aria-label="Places to visit">Places<span class="long"> to visit</span></a><a href="/activities/">Activities</a><a href="/holiday-clubs/" aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a><a class="nav-email" href="#newsletter" aria-label="Get the weekly email"><span class="long">Get the weekly </span><span class="w">e</span>mail</a></div></nav>
 <header class="masthead">
   <div class="pic">
     <img class="scene" id="scene" alt="" decoding="async">
@@ -613,7 +614,7 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     </div>
   </dialog>
 
-  <p class="pl-pointer">Looking further ahead? <a href="/events/">See all upcoming events</a><br>Nothing here that suits? <a href="/places/">See places you can visit any time of year</a><br>Need a club for the school holidays? <a href="/holiday-clubs/">See holiday clubs</a></p>
+  <p class="pl-pointer">Looking further ahead? <a href="/events/">See all upcoming events</a><br>Nothing here that suits? <a href="/places/">See places you can visit any time of year</a><br>Want to get out and do something? <a href="/activities/">See activities to book or hire</a><br>Need a club for the school holidays? <a href="/holiday-clubs/">See holiday clubs</a></p>
 
   <section class="block" id="newsletter">
     <div class="news">
@@ -649,6 +650,13 @@ footer { color: var(--muted); font-size: 14px; padding-block: 24px 40px; border-
     <p class="pl-sub">Farm parks, castles, beaches and museums for the days when there's no special event on.</p>
     <div class="pl-teasers"><a class="pl-t" href="/places/farmer-palmers/"><div class="pl-pic" aria-hidden="true"><img src="/img/farmer-palmers.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Farmer Palmer&#x27;s</h3><p>Organford, near Wareham</p><p class="on">Sat 6 Mar: Mother&#x27;s Day weekend at Farmer Palmer&#x27;s</p></div></a><a class="pl-t" href="/places/corfe-castle/"><div class="pl-pic" aria-hidden="true"><img src="/img/corfe-castle.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Corfe Castle</h3><p>Corfe Castle village</p><p class="on">Until 3 Jan: Christmas at Corfe Castle</p></div></a><a class="pl-t" href="/places/durlston/"><div class="pl-pic" aria-hidden="true"><img src="/img/durlston.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Durlston Country Park</h3><p>Swanage</p><p class="on">Until 12 Jan: Incredible Insects of Durlston</p></div></a></div>
     <a class="pl-all" href="/places/">See all 18 places ›</a>
+  </section>
+
+  <section class="block" id="activities">
+    <h2>Activities to book or hire</h2>
+    <p class="pl-sub">Boat trips, paddling, bikes, riding and more, from people around Purbeck.</p>
+    <div class="pl-teasers"><a class="pl-t" href="/activities/wareham-boat-hire/"><div class="pl-pic" aria-hidden="true"><img src="/img/wareham.webp" alt="" loading="lazy" width="110" height="132"></div><div><h3>Wareham River Boat Hire</h3><p>Wareham</p></div></a><a class="pl-t" href="/activities/studland-stables/"><div class="pl-pic" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 21c0-5 2-6 2-9l-4 2-2-3 6-6 1-2 2 2c5 1 7 6 7 16"/><path d="M10 8h.01"/></svg></span></div><div><h3>Studland Stables</h3><p>Studland</p></div></a><a class="pl-t" href="/activities/burngate-stone-carving/"><div class="pl-pic" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1-6 5-3 5 3 2 6z"/><path d="M11 10l4-4M13 4l5 5 2-2-5-5z"/></svg></span></div><div><h3>Stone carving at Burngate</h3><p>Langton Matravers, near Swanage</p></div></a></div>
+    <a class="pl-all" href="/activities/">See all 12 activities ›</a>
   </section>
 
   <section class="block" id="clubs">
