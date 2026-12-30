@@ -5269,36 +5269,13 @@
   "venue": "Tyneham village, near Kimmeridge"
  },
  {
-  "area": "kimmeridge",
-  "cat": "heritage",
-  "time": "Village open from 9am · exhibitions 10am – 4pm",
-  "venue": "Tyneham village, near Kimmeridge",
-  "price": "Free",
-  "tier": "free",
-  "indoor": false,
-  "pick": false,
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Sundays too, and every day in the main holiday periods, which have their own listings.",
   "ageBands": [
    "5to11",
    "12plus"
   ],
-  "img": "tyneham",
-  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
-  "src": "GOV.UK (Lulworth ranges)",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "GOV.UK (Lulworth ranges)",
-    "seen": "2026-12-30",
-    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
-   }
-  ],
-  "id": "tyneham-saturdays-2027",
-  "title": "Tyneham lost village open most Saturdays",
-  "weekly": {
-   "from": "2027-01-09",
-   "to": "2027-12-11",
-   "day": 6
-  },
+  "area": "kimmeridge",
+  "cat": "heritage",
   "closed": [
    "2027-01-16",
    "2027-03-13",
@@ -5319,18 +5296,41 @@
    "2027-11-13"
   ],
   "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
-  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Sundays too, and every day in the main holiday periods, which have their own listings.",
-  "greatFor": [
-   "Families who like history",
-   "A weekend walk to the sea",
-   "Older children who like a story"
-  ],
   "goodToKnow": [
    "Closed on the weekends of 16–17 Jan, 13–14 Mar, 12–13 Jun, 11–12 Sep, 9–10 Oct and 13–14 Nov 2027",
    "Free; the car park takes donations",
    "The gate closes at dusk",
    "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change"
-  ]
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A weekend walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-saturdays-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open most Saturdays",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge",
+  "weekly": {
+   "day": 6,
+   "from": "2027-01-09",
+   "to": "2027-12-11"
+  }
  },
  {
   "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. The village is shut on most weekdays in term time, so this is a chance to go midweek.",
@@ -5421,36 +5421,13 @@
   "venue": "Tyneham village, near Kimmeridge"
  },
  {
-  "area": "kimmeridge",
-  "cat": "heritage",
-  "time": "Village open from 9am · exhibitions 10am – 4pm",
-  "venue": "Tyneham village, near Kimmeridge",
-  "price": "Free",
-  "tier": "free",
-  "indoor": false,
-  "pick": false,
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Saturdays too, and every day in the main holiday periods, which have their own listings.",
   "ageBands": [
    "5to11",
    "12plus"
   ],
-  "img": "tyneham",
-  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
-  "src": "GOV.UK (Lulworth ranges)",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "GOV.UK (Lulworth ranges)",
-    "seen": "2026-12-30",
-    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
-   }
-  ],
-  "id": "tyneham-sundays-2027",
-  "title": "Tyneham lost village open most Sundays",
-  "weekly": {
-   "from": "2027-01-10",
-   "to": "2027-12-12",
-   "day": 0
-  },
+  "area": "kimmeridge",
+  "cat": "heritage",
   "closed": [
    "2027-01-17",
    "2027-03-14",
@@ -5471,17 +5448,93 @@
    "2027-11-14"
   ],
   "desc": "The village the Army took over in 1943 opens on most weekends, but check the closed dates below first. See the schoolroom, church and cottage ruins, then walk down to Worbarrow Bay.",
-  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nA path follows the valley about a mile down to Worbarrow Bay, so there's enough for a good few hours out. The village is usually open on Saturdays too, and every day in the main holiday periods, which have their own listings.",
-  "greatFor": [
-   "Families who like history",
-   "A weekend walk to the sea",
-   "Older children who like a story"
-  ],
   "goodToKnow": [
    "Closed on the weekends of 16–17 Jan, 13–14 Mar, 12–13 Jun, 11–12 Sep, 9–10 Oct and 13–14 Nov 2027",
    "Free; the car park takes donations",
    "The gate closes at dusk",
    "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change"
-  ]
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A weekend walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-sundays-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open most Sundays",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge",
+  "weekly": {
+   "day": 0,
+   "from": "2027-01-10",
+   "to": "2027-12-12"
+  }
+ },
+ {
+  "about": "The Lulworth Players are a village drama group, and they put on regular shows in West Lulworth, pantomimes especially. This time it's Aladdin, with three performances over one weekend.\n\nChildren's tickets are half the adult price, so it's an affordable way to take the whole family to a show. The Saturday afternoon performance is the one to go for with younger children, and the evenings may suit older ones who don't mind a later night.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "shows",
+  "dateInfo": {
+   "2027-02-05": "7:30pm",
+   "2027-02-06": "2pm matinée and 7:30pm"
+  },
+  "dates": [
+   "2027-02-05",
+   "2027-02-06"
+  ],
+  "desc": "The Lulworth Players put on Aladdin as their village pantomime, with two evening shows and a Saturday matinée.",
+  "goodToKnow": [
+   "The Saturday matinée is at 2pm",
+   "Tickets are sold on TicketSource, through the Book now links on The List",
+   "Discounts for groups of 10 or more"
+  ],
+  "greatFor": [
+   "Panto fans",
+   "Younger children (Saturday matinée)",
+   "A low-cost family show"
+  ],
+  "id": "lulworth-players-aladdin-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Adults £10 · children £5",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "The List",
+    "seen": "2026-12-30",
+    "url": "https://list.co.uk/whats-on/3126273-aladdin"
+   },
+   {
+    "kind": "listing",
+    "name": "The List (West Lulworth Village Hall)",
+    "seen": "2026-12-30",
+    "url": "https://list.co.uk/venues/95716-west-lulworth-village-hall"
+   }
+  ],
+  "src": "The List",
+  "tier": "low",
+  "time": "7:30pm · Sat matinée 2pm",
+  "title": "Aladdin: the Lulworth Players' pantomime",
+  "url": "https://list.co.uk/whats-on/3126273-aladdin",
+  "venue": "West Lulworth Village Hall, Church Road, West Lulworth (BH20 5SG)"
  }
 ]
