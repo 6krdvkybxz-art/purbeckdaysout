@@ -368,7 +368,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson"
@@ -586,14 +586,14 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Swanage Railway",
    "onSale": [
     "2027-01-02",
     "2027-01-03"
    ],
-   "url": "https://ngt.swanagerailway.co.uk/untimed/?templateId=224"
+   "url": "https://www.swanagerailway.co.uk/events/view/winter-warm-up"
   },
   "booking": "https://ngt.swanagerailway.co.uk/untimed/?templateId=224",
   "cat": "trains",
@@ -642,6 +642,12 @@
     "name": "Visit Dorset",
     "seen": "2026-12-23",
     "url": "https://www.visit-dorset.com/event/winter-warm-up-swanage-railway/363234301/"
+   },
+   {
+    "name": "Swanage News",
+    "url": "https://www.swanage.news/winter-warm-up-event-marks-55-years-of-swanage-railways-survival/",
+    "kind": "news",
+    "seen": "2026-12-30"
    }
   ],
   "src": "Swanage Events",
@@ -703,7 +709,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -907,7 +913,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -973,7 +979,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1148,7 +1154,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1206,7 +1212,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1257,7 +1263,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1359,7 +1365,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1485,7 +1491,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1555,7 +1561,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1620,7 +1626,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1672,7 +1678,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1726,7 +1732,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1781,7 +1787,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1834,7 +1840,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1995,7 +2001,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2279,7 +2285,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2499,7 +2505,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Tank Museum",
    "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel.",
@@ -2722,7 +2728,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2851,7 +2857,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "Swanage Folk Festival",
    "url": "https://swanagefolkfestival.com/",
    "default": "onsale",
@@ -2947,6 +2953,12 @@
     "name": "Swanage News",
     "seen": "2026-12-21",
     "url": "https://www.swanage.news/public-pressure-forces-vital-repairs-to-save-bovington-tank-museum/"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45741/bump-baby-and-toddler-event-at-the-tank-museum",
+    "kind": "listing",
+    "seen": "2026-12-30"
    }
   ],
   "src": "The Tank Museum",
@@ -3048,7 +3060,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3100,7 +3112,7 @@
   "ages": "12A",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/ebenezer/"
@@ -3156,7 +3168,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3204,7 +3216,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3257,7 +3269,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3444,7 +3456,7 @@
   "url": "https://tankmuseum.org/events/feb-half-term",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#calendar_20270213",
    "default": "onsale",
@@ -3544,7 +3556,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3601,7 +3613,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3655,7 +3667,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3709,7 +3721,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3767,7 +3779,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Village Inn",
    "note": "Entry is free; the pub says buffet tickets are selling fast.",
    "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
@@ -3863,7 +3875,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
@@ -3912,7 +3924,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
@@ -4002,7 +4014,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
@@ -4155,7 +4167,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
@@ -4187,6 +4199,12 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-25",
     "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45775/family-scrub-bash",
+    "kind": "listing",
+    "seen": "2026-12-30"
    }
   ],
   "src": "Durlston Country Park",
@@ -4675,7 +4693,7 @@
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#eventcalendar_64",
    "default": "onsale"
@@ -4689,7 +4707,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
@@ -4739,7 +4757,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
