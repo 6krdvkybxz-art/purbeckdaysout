@@ -1,0 +1,218 @@
+{
+ "from": "2026-12-30",
+ "activities": [
+  {
+   "id": "coastal-cruises",
+   "name": "Boat trips from Swanage Pier",
+   "by": "Coastal Cruises",
+   "area": "Swanage",
+   "q": "Swanage Pier BH19 2AR",
+   "icon": "boat",
+   "tags": [
+    "water",
+    "under5"
+   ],
+   "desc": "Sightseeing cruises to Poole and along the Jurassic Coast.",
+   "about": "Coastal Cruises runs passenger boats from Swanage Pier. You can sail to Poole Quay, which takes about an hour each way, or stay on board for a longer trip along the Jurassic Coast and back to Swanage.",
+   "when": "Daily from April to October, usually at 11:45am, 2:30pm and 4:45pm, with extra sailings on some dates in the school holidays.",
+   "season": [
+    "04-01",
+    "10-31",
+    "Runs April to October"
+   ],
+   "tips": [
+    "2027 prices for the Poole trip: adults £24.50, children (5 to 15) £18, under-5s free",
+    "Book online, as the kiosk on the pier no longer sells tickets",
+    "Boarding is down eight open steps",
+    "Dogs are welcome for £2"
+   ],
+   "url": "https://coastalcruisespoole.co.uk/swanage-poole-sightseeing-cruise/",
+   "photo": {
+    "thumb": "img/swanage-pier.webp",
+    "large": "img/swanage-pier-lg.webp",
+    "credit": "Daniel Schmidt",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_Pier.jpg"
+   }
+  },
+  {
+   "id": "studland-watersports",
+   "name": "Studland Watersports",
+   "area": "Knoll Beach, Studland",
+   "q": "Knoll Beach, Studland BH19 3AQ",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "desc": "Pedalos, kayaks, paddleboards and RIB rides on the beach.",
+   "about": "Hire on the sand at Knoll Beach. There are pedalos, aqua trikes, kayaks, paddleboards and bodyboards, plus windsurfing and dinghies for anyone with some experience. They run RIB rides too, and hire out wetsuits and deckchairs.",
+   "when": "Opening dates aren't published online, so call 07980 559143 before you go.",
+   "tips": [
+    "No need to book for hire",
+    "Ask about age limits when you call",
+    "Parking is free for National Trust members"
+   ],
+   "url": "https://studlandwatersports.co.uk/hire/"
+  },
+  {
+   "id": "fore-adventure",
+   "name": "Fore Adventure",
+   "area": "Middle Beach, Studland",
+   "q": "Middle Beach, Studland BH19 3AX",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "desc": "Kayak, paddleboard and bodyboard hire, plus guided kayak tours to Old Harry Rocks.",
+   "about": "Hire a kayak or paddleboard by the hour from the hut on Middle Beach and explore the bay between South Beach and Knoll Beach. There are double and triple kayaks for sharing. Guided tours go out to Old Harry Rocks.",
+   "when": "Hire runs on weekends from June, and daily in half term and the summer holidays, weather permitting.",
+   "season": [
+    "05-24",
+    "09-07",
+    "Hire opens for the summer"
+   ],
+   "tips": [
+    "Under-16s need an adult on the water with them",
+    "The person hiring must be over 18, with photo ID",
+    "Double kayaks £31.20 an hour, paddleboards £21 an hour",
+    "Buoyancy aids and paddles are included"
+   ],
+   "url": "https://www.foreadventure.co.uk/watersport-hire-studland-dorset/"
+  },
+  {
+   "id": "wareham-boat-hire",
+   "name": "Wareham River Boat Hire",
+   "area": "Wareham",
+   "q": "Abbots Quay, Wareham BH20 4LW",
+   "icon": "boat",
+   "tags": [
+    "water",
+    "under5"
+   ],
+   "desc": "Rowing boats, motor boats, canoes, kayaks and paddleboards on the River Frome.",
+   "about": "Hire a boat at Abbots Quay, close to the middle of Wareham, and potter along the River Frome. Take the oars yourself, or let a motor boat do the work.",
+   "when": "Open on some days each week and only in good weather, so check the website before you go.",
+   "tips": [
+    "No need to book, just turn up",
+    "Life jackets are provided",
+    "Under-8s must share a boat with an adult",
+    "Ages 8 to 15 can paddle their own, with an adult on the water too",
+    "Dogs are welcome on board"
+   ],
+   "url": "https://www.warehamriverboathire.co.uk/",
+   "photo": {
+    "thumb": "img/wareham.webp",
+    "credit": "Colin Park",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wareham_Quay_and_the_River_Frome_-_geograph.org.uk_-_6441022.jpg"
+   }
+  },
+  {
+   "id": "santa-fe",
+   "name": "Santa Fe Fun Park",
+   "area": "Swanage",
+   "q": "Santa Fe Fun Park, Swanage",
+   "icon": "golf",
+   "tags": [
+    "land",
+    "under5"
+   ],
+   "desc": "Two adventure golf courses, rides and an arcade near the seafront.",
+   "about": "A small fun park in Swanage with two outdoor adventure golf courses, one with a Jurassic theme and one built around a shipwreck. There are also rides, a bouncy castle, an arcade and somewhere to eat.",
+   "when": "Open daily from Easter to the end of October, weather permitting: 10am to 10pm in the school holidays and 10am to 6pm in term time.",
+   "season": [
+    "03-26",
+    "10-31",
+    "Open Easter to October"
+   ],
+   "tips": [
+    "The Jurassic course has 18 holes",
+    "Up to 10 people can play together"
+   ],
+   "url": "https://santafe-funpark.com/"
+  },
+  {
+   "id": "cyclexperience",
+   "name": "Cyclexperience bike hire",
+   "area": "Purbeck Park, near Corfe Castle",
+   "q": "Purbeck Park, Corfe Castle BH20 5DW",
+   "icon": "bike",
+   "tags": [
+    "land"
+   ],
+   "desc": "Bikes for adults and children, with trails starting nearby.",
+   "about": "Hire bikes at Purbeck Park, which used to be called Norden, and ride from there towards Studland, Swanage or Kimmeridge. They have children's bikes and tagalongs for younger riders, as well as e-bikes.",
+   "when": "Usually open six days a week from mid-March to October. In winter it's by arrangement only.",
+   "season": [
+    "03-15",
+    "10-31",
+    "By arrangement until mid-March"
+   ],
+   "tips": [
+    "A package for a family of four starts from £64 a day",
+    "Book online ahead of busy days",
+    "Parking at Purbeck Park is charged"
+   ],
+   "url": "https://www.cyclex.co.uk/hire-dorset"
+  },
+  {
+   "id": "studland-stables",
+   "name": "Studland Stables",
+   "area": "Studland",
+   "q": "Studland Stables, Ferry Road, Studland",
+   "icon": "horse",
+   "tags": [
+    "land",
+    "under5"
+   ],
+   "desc": "Horse rides over the heath for beginners, and on the beach for confident riders.",
+   "about": "The one-hour heathland ride is the one for families. It crosses Godlingston Heath with views over Poole Harbour, and complete beginners are welcome. Beach and forest rides are for older children who already ride well.",
+   "when": "Tuesday to Sunday, with ride times that change by month. Book by phone or email before you go.",
+   "tips": [
+    "Heathland rides from age 3, forest and beach rides from 12",
+    "Under-10s need an adult with them, riding or on foot",
+    "The weight limit is 14 stone"
+   ],
+   "url": "https://www.studlandstables.com/riding/"
+  },
+  {
+   "id": "burngate-stone-carving",
+   "name": "Stone carving at Burngate",
+   "area": "Langton Matravers, near Swanage",
+   "q": "Burngate Purbeck Stone Centre, Kingston Road, Langton Matravers BH19 3BE",
+   "icon": "carve",
+   "tags": [
+    "land"
+   ],
+   "desc": "Two-hour sessions where children of 8 and over can carve their own piece of stone.",
+   "about": "Burngate is a stone carving centre in the heart of quarry country. The Have a Go sessions let beginners try carving Portland stone, and families are welcome.",
+   "when": "Sessions run on set dates through the year, either 10am to 12pm or 2pm to 4pm. Book ahead, as there are only 10 places.",
+   "tips": [
+    "For ages 8 and over",
+    "Children need an adult taking part with them",
+    "Adults £45, children £20"
+   ],
+   "url": "https://burngatestonecentre.co.uk/tuition/have-a-go-stone-carving/"
+  },
+  {
+   "id": "cumulus",
+   "name": "Cumulus Outdoors",
+   "area": "Swanage",
+   "q": "Cumulus Outdoors, Cobblers Lane, Swanage BH19 2PX",
+   "icon": "climb",
+   "tags": [
+    "water",
+    "land"
+   ],
+   "desc": "Coasteering, climbing, kayaking and tag archery with instructors.",
+   "about": "An outdoor activity centre in Swanage that takes families and groups coasteering, climbing, kayaking and more. Coasteering means scrambling, swimming and jumping your way along the rocks, with an instructor.",
+   "when": "Sessions run on set dates or by arrangement, so check the website or call 01929 422480.",
+   "tips": [
+    "Coasteering is from age 8, for groups of at least 4",
+    "Ask about age limits for the other activities",
+    "They also run holiday clubs"
+   ],
+   "url": "https://www.cumulusoutdoors.com/activity/coasteering/"
+  }
+ ]
+}

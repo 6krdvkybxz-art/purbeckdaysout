@@ -282,9 +282,14 @@ page = buttons.home(page, once)
 
 # 3f. Year-round places to visit: top menu, home page section and venue links (tools/places.py, from tools/places.json)
 menu = tool("menu")  # the menu bar every page shares
+activities_tool = tool("activities")
+acts = activities_tool.load(os.path.dirname(os.path.abspath(__file__)), today) if places else []
+menu.ACTIVITIES = bool(acts)
 if places:
     page = places_tool.home(page, once, places, listed, today, menu)
     page = clubs_tool.home(page, once, places_tool, clubs)
+    if acts:  # hires, boat trips and things to book (tools/activities.py, from tools/activities.json)
+        page = activities_tool.home(page, once, acts, today)
 
 TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
          "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
@@ -433,6 +438,7 @@ live_pages, gone_pages = event_pages.build(site_dir, domain, events, photos, tod
 place_pages = places_tool.build(site_dir, domain, places, events, today, event_pages) if places else []
 if places:
     clubs_tool.build(site_dir, domain, places_tool, clubs, load("holidays.json", []), today, event_pages, email)
+activity_pages = activities_tool.build(site_dir, domain, places_tool, acts, today, event_pages) if acts else []
 open(os.path.join(site_dir, "404.html"), "w", encoding="utf-8").write(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
@@ -453,6 +459,7 @@ open(os.path.join(site_dir, "sitemap.xml"), "w", encoding="utf-8").write(
     + "".join(f"  <url><loc>{base}events/{i}/</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in live_pages)
     + "".join(f"  <url><loc>{base}places/{i}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in ([""] + [p + "/" for p in place_pages] if place_pages else []))
     + (f"  <url><loc>{base}{clubs_tool.PATH}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" if places else "")
+    + "".join(f"  <url><loc>{base}{activities_tool.PATH}{i}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for i in ([""] + [a + "/" for a in activity_pages] if activity_pages else []))
     + "</urlset>\n")
 # Search engines are welcome; crawlers that gather pages for AI training are asked to stay out.
 AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended",
