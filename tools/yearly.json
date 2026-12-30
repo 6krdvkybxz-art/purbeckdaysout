@@ -45,5 +45,18 @@
  {"id": "camp-bestival", "first": "camp-bestival-2027", "match": "camp bestival"},
  {"id": "swanage-carnival", "first": "swanage-carnival-2027", "match": "^swanage carnival \\|"},
  {"id": "purbeck-valley-folk-festival", "first": "purbeck-valley-folk-festival-2027", "match": "purbeck valley folk festival"},
- {"id": "swanage-folk-festival", "first": "swanage-folk-festival-2027", "match": "swanage folk festival"}
+ {"id": "swanage-folk-festival", "first": "swanage-folk-festival-2027", "match": "swanage folk festival"},
+ {"id": "careys-lights", "match": "enchanted gardens.*careys|light trail (at|in) careys"},
+ {"id": "railway-model-weekend", "match": "model railway weekend"},
+ {"id": "langton-christingle", "match": "christingle.*langton"},
+ {"id": "worth-christingle", "match": "(christingle|crib service).*worth matravers"},
+ {"id": "corfe-st-edwards-christingle", "match": "christingle.*corfe castle"},
+ {"id": "corfe-st-edwards-carols", "match": "(nine lessons|carols).*st edward.s"},
+ {"id": "herston-nativity", "match": "nativity.*herston"},
+ {"id": "st-marys-crib-service", "match": "crib service.*st mary.s"},
+ {"id": "st-marys-nine-lessons", "match": "nine lessons.*st mary.s"},
+ {"id": "kimmeridge-christmas-eve-carols", "match": "carol.*kimmeridge"},
+ {"id": "swanage-urc-candlelight-carols", "match": "carols.*(swanage urc|united reformed church)"},
+ {"id": "all-saints-carols", "match": "carols.*all saints"},
+ {"id": "studland-carols", "match": "carol service.*studland"}
 ]

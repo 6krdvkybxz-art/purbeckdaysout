@@ -7,7 +7,9 @@
   "desc": "A relaxed evening of carols, readings and short drama, with mince pies afterwards.",
   "tier": "free",
   "id": "all-saints-carols",
-  "last": "2026-12-21"
+  "last": "2026-12-21",
+  "about": "An informal evening of carols, readings and short drama at All Saints' Church in Ulwell, with mulled wine and mince pies afterwards. It's relaxed and community-focused, and children are welcome to join in.",
+  "start": "2026-12-21"
  },
  "arne-biofluorescence-2027": {
   "title": "Biofluorescence night walk at RSPB Arne",
@@ -217,7 +219,9 @@
   "desc": "The walled garden and woodland paths at Careys, gently lit up after dark, with fire-toasted marshmallows and hot chocolate.",
   "tier": "low",
   "id": "careys-lights",
-  "last": "2026-12-17"
+  "last": "2026-12-17",
+  "about": "On Thursday, Friday and Saturday evenings before Christmas, Careys Secret Garden lights up its old walled garden and woodland paths. It's a gentle wander rather than a big show, and because entry is by time slot it never feels crowded.\n\nThere's a fire for toasting marshmallows and properly rich hot chocolate for the children. Grown-ups can have mulled wine or cider, and wood-fired pizzas from the outdoor kitchen make it easy to turn it into supper. The gift shop is open too, if you've still got presents to find.",
+  "start": "2026-12-03"
  },
  "careys-stargazing-feb": {
   "title": "Stargazing at Careys Secret Garden",
@@ -308,7 +312,9 @@
   "desc": "Nine Lessons and Carols in Corfe's village church, with Corfe School choir singing.",
   "tier": "unknown",
   "id": "corfe-st-edwards-carols",
-  "last": "2026-12-13"
+  "last": "2026-12-13",
+  "about": "St Edward's is Corfe Castle's village church. On the Sunday morning before Christmas week it holds its Nine Lessons and Carols, with Corfe School choir taking part, so plenty of village children will be singing.",
+  "start": "2026-12-13"
  },
  "corfe-st-edwards-christingle": {
   "title": "Christmas Eve Christingle at St Edward's, Corfe Castle",
@@ -318,7 +324,9 @@
   "desc": "A Christmas Eve Christingle in Corfe's village church; children can come dressed as nativity characters.",
   "tier": "unknown",
   "id": "corfe-st-edwards-christingle",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "St Edward's is Corfe Castle's village church. On Christmas Eve afternoon it holds a Christingle service, and children are welcome to come dressed as a character from the nativity, whether that's a shepherd, an angel or a sheep.",
+  "start": "2026-12-24"
  },
  "corfe-sunrise": {
   "title": "Solstice sunrise at Corfe Castle",
@@ -707,7 +715,9 @@
   "desc": "A family nativity service on Christmas Eve afternoon, with costumes available, followed by carols by candlelight.",
   "tier": "unknown",
   "id": "herston-nativity",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "St Mark's in Herston holds a nativity service for families on Christmas Eve afternoon. Children can dress up (costumes are provided) and take part in the story.\n\nIt's followed at 5pm by carols by candlelight, an early enough time to bring the children before the excitement of bedtime.",
+  "start": "2026-12-24"
  },
  "hx-carols": {
   "title": "Christmas Carols at Harman's Cross",
@@ -741,7 +751,9 @@
   "desc": "A traditional carol service on Christmas Eve evening in Kimmeridge's small village church.",
   "tier": "unknown",
   "id": "kimmeridge-christmas-eve-carols",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "Kimmeridge's village church of St Nicholas holds a traditional carol service on Christmas Eve, in the early evening.\n\nIt's a small, local gathering, and a 6pm start means older children can come along, sing the carols they know and still be home in time for stockings.",
+  "start": "2026-12-24"
  },
  "kimmeridge-keilidh-dec": {
   "title": "Kimmeridge Keilidh (ceilidh dance night)",
@@ -786,7 +798,9 @@
   "desc": "A Christingle service for families on Christmas Eve afternoon at Langton's village church.",
   "tier": "unknown",
   "id": "langton-christingle",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "Langton's Christingle is the village's family service on Christmas Eve, held in St George's Church in the afternoon.\n\nAt 4pm it's early enough for little ones, and a gentle way to start Christmas Eve before the evening gets busy.",
+  "start": "2026-12-24"
  },
  "langton-secret-woods": {
   "title": "Secret Woods & Dam Building",
@@ -1133,7 +1147,9 @@
   "desc": "Model railway layouts on show at stations along the line and in the Purbeck Mining Museum, with the real steam trains running alongside.",
   "tier": "unknown",
   "id": "railway-model-weekend",
-  "last": "2027-04-18"
+  "last": "2027-04-18",
+  "start": "2027-04-17",
+  "about": "Model railway layouts are set up at stations along the Swanage Railway and in the Purbeck Mining Museum at Norden, while the real steam trains run alongside. You can hop between stations and see a different layout at each.\n\nIdeal for children who like trains at any scale."
  },
  "railway-roads-to-rail": {
   "title": "Roads to Rail Steam Rally",
@@ -1268,7 +1284,9 @@
   "desc": "A Christmas Eve crib service where children join in the nativity story, with costumes available, then candlelit carols later.",
   "tier": "unknown",
   "id": "st-marys-crib-service",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "On Christmas Eve afternoon St Mary's holds a crib service for families, where children join in telling the nativity story, with costumes there to borrow. It's short, a bit chaotic, and very sweet.\n\nLater on there are carols by candlelight at 6.30pm for anyone who wants to come back.",
+  "start": "2026-12-24"
  },
  "st-marys-nine-lessons": {
   "title": "Nine lessons and carols by candlelight",
@@ -1279,7 +1297,9 @@
   "desc": "The traditional candlelit service of nine lessons and carols at St Mary's.",
   "tier": "unknown",
   "id": "st-marys-nine-lessons",
-  "last": "2026-12-20"
+  "last": "2026-12-20",
+  "about": "The traditional service of nine lessons and carols, by candlelight in St Mary's on Church Hill. It follows the Christmas story through readings, with the well-known carols in between.\n\nIt's a calm, beautiful hour, and older children who like singing will enjoy it.",
+  "start": "2026-12-20"
  },
  "stargazing": {
   "title": "Stargazing at Durlston",
@@ -1461,7 +1481,9 @@
   "desc": "An evening of carols by candlelight on Christmas Eve, open to everyone.",
   "tier": "unknown",
   "id": "swanage-urc-candlelight-carols",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "Swanage United Reformed Church opens its doors on Christmas Eve for an evening of carols sung by candlelight. Everyone is welcome, whether or not you usually go to church.\n\nThe early evening start gives older children something to do once the excitement has really set in, and it's a calm way to spend part of Christmas Eve before stockings go up. Being indoors, it doesn't depend on the weather either.",
+  "start": "2026-12-24"
  },
  "swanbrook-carols": {
   "title": "Christmas carols at The Swanbrook",
@@ -1757,7 +1779,9 @@
   "desc": "A Christmas Eve afternoon Christingle and crib service for families in Worth Matravers.",
   "tier": "unknown",
   "id": "worth-christingle",
-  "last": "2026-12-24"
+  "last": "2026-12-24",
+  "about": "St Nicholas' Church in Worth Matravers holds a Christingle and crib service in the middle of Christmas Eve afternoon, aimed at children and families.\n\nAt 3pm it's well before teatime, so it suits younger children, and leaves the rest of Christmas Eve free.",
+  "start": "2026-12-24"
  },
  "yuletide": {
   "title": "Father Christmas Yuletide Express",
