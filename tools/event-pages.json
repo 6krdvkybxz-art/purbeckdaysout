@@ -386,6 +386,17 @@
   "id": "durlston-beginners-birdwatching",
   "last": "2027-03-30"
  },
+ "durlston-boats-trail-feb-2027": {
+  "title": "Boats of the Bay children's trail at Durlston",
+  "venue": "Durlston Castle reception, Durlston Country Park",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "A children's trail round Durlston about the boats you can spot from the cliffs, with a prize at the end. It runs through February half term.",
+  "tier": "low",
+  "id": "durlston-boats-trail-feb-2027",
+  "last": "2027-02-22"
+ },
  "durlston-castle-tour": {
   "title": "Durlston Castle guided tour",
   "venue": "Durlston Castle, Durlston Country Park",
@@ -430,6 +441,17 @@
   "id": "durlston-dolphins-deep-blue",
   "last": "2026-12-31"
  },
+ "durlston-easter-trail-2027": {
+  "title": "Easter children's trail at Durlston",
+  "venue": "Durlston Castle reception, Durlston Country Park",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Durlston's Easter trail for children leads you round the park, with the chance of a prize. It runs right through the Easter holidays.",
+  "tier": "low",
+  "id": "durlston-easter-trail-2027",
+  "last": "2027-04-12"
+ },
  "durlston-elf-trail": {
   "title": "The Great Elf Mix Up Christmas trail at Durlston",
   "venue": "Durlston Castle reception, Durlston Country Park",
@@ -442,6 +464,17 @@
   "last": "2027-01-04",
   "start": "2026-12-01",
   "about": "Durlston's Christmas trail has a proper mystery to solve. One of Santa's elves has vanished from the workshop, and they're the only one who knows the secret recipe for the reindeer dust that gets the sleigh flying. Children follow the trail round the park, solve the clues and work out which elf has gone missing.\n\nPick up a trail pack from the castle reception, and finish off with a hot drink in the café with the sea view."
+ },
+ "durlston-glass-engraving-2027": {
+  "title": "Glass engraving workshop at Durlston",
+  "venue": "Learning Centre, Durlston Country Park, Swanage",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "durlston",
+  "desc": "Learn to engrave glass with Rob Page from the South West Guild of Glass Engravers, in a workshop for adults and children aged 8 and over.",
+  "tier": "high",
+  "id": "durlston-glass-engraving-2027",
+  "last": "2027-04-11"
  },
  "durlston-guided-walkies-2027": {
   "title": "Guided 'Walkies' at Durlston",

@@ -5535,5 +5535,176 @@
    "from": "2027-01-10",
    "to": "2027-12-12"
   }
+ },
+ {
+  "about": "This one is all about what's out on the water. Children follow the trail round the park and learn about the different boats that can be seen from the Durlston cliffs, with a prize to be won for taking part.\n\nTrail packs come from the reception in Durlston Castle. The castle is free to go into, so you can look round the visitor centre before or after, and there's a café there with views over the sea.",
+  "ageBands": [
+   "5to11"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "A children's trail round Durlston about the boats you can spot from the cliffs, with a prize at the end. It runs through February half term.",
+  "goodToKnow": [
+   "Pick up a trail pack from Castle Reception",
+   "Durlston is free to visit, but there's a charge for parking",
+   "Dogs are welcome on a lead or under close control"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "Children who like boats",
+   "A half-term walk with a purpose"
+  ],
+  "id": "durlston-boats-trail-feb-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per trail pack",
+  "range": {
+   "from": "2027-02-05",
+   "to": "2027-02-22"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-31",
+    "url": "https://www.visit-dorset.com/listing/durlston-country-park-national-nature-reserve/14020301/"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "Collect your pack 10am – 3pm daily",
+  "title": "Boats of the Bay children's trail at Durlston",
+  "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf",
+  "venue": "Durlston Castle reception, Durlston Country Park"
+ },
+ {
+  "about": "Glass engraving isn't something many children get to try. Rob Page, from the South West Guild of Glass Engravers, demonstrates how it's done and then teaches the basics, so you can have a go yourselves.\n\nNobody needs any experience, and children of 8 and over can take part alongside the adults, which makes it a good session to do together. It's held in the Learning Centre at Durlston, so you can carry on to the castle or the cliff paths afterwards.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "8+",
+  "area": "swanage",
+  "availability": {
+   "checked": "2026-12-31",
+   "default": "onsale",
+   "from": "Durlston Country Park",
+   "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100"
+  },
+  "booking": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100",
+  "cat": "outdoors",
+  "dateLinks": {
+   "2027-02-14": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100",
+   "2027-03-14": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-03-2027-1100",
+   "2027-04-11": "https://www.durlston.co.uk/event/glass-engraving-workshop-11-04-2027-1100"
+  },
+  "dates": [
+   "2027-02-14",
+   "2027-03-14",
+   "2027-04-11"
+  ],
+  "desc": "Learn to engrave glass with Rob Page from the South West Guild of Glass Engravers, in a workshop for adults and children aged 8 and over.",
+  "goodToKnow": [
+   "Book in advance on Durlston's website",
+   "No experience needed",
+   "Durlston charges for parking"
+  ],
+  "greatFor": [
+   "Children who like making things",
+   "A parent-and-child morning",
+   "Older children and teenagers"
+  ],
+  "id": "durlston-glass-engraving-2027",
+  "img": "durlston",
+  "indoor": true,
+  "pick": false,
+  "price": "£18 per person",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-03-2027-1100"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-11-04-2027-1100"
+   },
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "high",
+  "time": "11am – 12:30pm",
+  "title": "Glass engraving workshop at Durlston",
+  "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100",
+  "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Durlston puts on a trail for children each season, and the spring one has an Easter theme. You collect a pack, follow the trail around the park together and there may be a prize for the children when you've finished.\n\nIt starts from the reception in Durlston Castle, which is free to go into and has a visitor centre and a café with sea views. Children who still have energy left can try the Wild Play trail elsewhere in the park.",
+  "ageBands": [
+   "5to11"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Durlston's Easter trail for children leads you round the park, with the chance of a prize. It runs right through the Easter holidays.",
+  "goodToKnow": [
+   "Pick up a trail pack from Castle Reception",
+   "Durlston is free to visit, but there's a charge for parking",
+   "Dogs are welcome on a lead or under close control"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "An Easter holiday walk",
+   "Families who like being outdoors"
+  ],
+  "id": "durlston-easter-trail-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per trail pack",
+  "range": {
+   "from": "2027-03-12",
+   "to": "2027-04-12"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-31",
+    "url": "https://www.visit-dorset.com/listing/durlston-country-park-national-nature-reserve/14020301/"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "Collect your pack 10am – 3pm daily",
+  "title": "Easter children's trail at Durlston",
+  "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf",
+  "venue": "Durlston Castle reception, Durlston Country Park"
  }
 ]
