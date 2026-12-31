@@ -53,6 +53,12 @@
     "url": "https://www.swanage.events/?p=2676",
     "kind": "listing",
     "seen": "2026-12-03"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45770/parkrun",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "img": "durlston",
@@ -368,7 +374,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson"
@@ -586,7 +592,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Swanage Railway",
    "onSale": [
@@ -709,7 +715,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -913,7 +919,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -979,7 +985,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1103,6 +1109,12 @@
     "url": "https://www.durlston.co.uk/event/new-year-special-parkrun-02-01-2027-0900",
     "kind": "organiser",
     "seen": "2026-12-25"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45762/new-year-special-parkrun",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "img": "durlston",
@@ -1154,7 +1166,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1212,7 +1224,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1263,7 +1275,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1365,7 +1377,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1437,7 +1449,7 @@
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
   "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "from": "Dorset Cider Farm",
    "url": "https://purbeckcidercompany.co.uk/pages/whats-on",
    "default": "onsale"
@@ -1491,7 +1503,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1933,6 +1945,12 @@
     "url": "https://www.visit-dorset.com/listing/rspb-arne-nature-reserve/50441301/",
     "kind": "listing",
     "seen": "2026-12-24"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45784/family-big-garden-birdwatch-warm-up-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Love It Local Events",
@@ -2001,7 +2019,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
@@ -2115,53 +2133,6 @@
    "5to11",
    "12plus"
   ]
- },
- {
-  "about": "Every Wednesday in the school holidays Durlston opens its Learning Centre for children to drop in and have a go at painting, crafts and other activities.\n\nYou can stay for half an hour or most of the afternoon, and it's easy to combine with the Elf trail or the insects exhibition the same day, or a run round outside if the weather's kind.",
-  "ageBands": [
-   "under5",
-   "5to11"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "dateLinks": {
-   "2026-12-30": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
-  },
-  "dates": [
-   "2026-12-23",
-   "2026-12-30"
-  ],
-  "desc": "Free drop-in painting, crafts and activities for children at Durlston's Learning Centre on the holiday Wednesdays.",
-  "goodToKnow": [
-   "No booking needed: just drop in between 11am and 3pm",
-   "Free, but donations (cash or card) are appreciated",
-   "Dress for mess",
-   "Durlston's car park is pay and display"
-  ],
-  "greatFor": [
-   "Rainy holiday days",
-   "Younger children",
-   "A free afternoon"
-  ],
-  "id": "durlston-wild-wednesdays",
-  "img": "durlston",
-  "indoor": true,
-  "pick": false,
-  "price": "Free · donations welcome",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-27",
-    "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "free",
-  "time": "11am – 3pm",
-  "title": "Wild Wednesdays at Durlston",
-  "url": "https://www.durlston.co.uk/event/wild-wednesdays--30-12-2026-1100",
-  "venue": "Durlston Learning Centre, Durlston Country Park, Swanage"
  },
  {
   "about": "Extours, who run ghost walks around the South West, are bringing one to Swanage for the first time. The guide leads you through the town's streets and along the coast after dark, stopping to tell the local legends, reported hauntings and less-known chapters of Swanage's past.\n\nIt's grounded in real local history, with some optional ghost-hunting experiments along the way for anyone who fancies trying them. The earlier walk each evening is the one for families with children aged 8 and over.",
@@ -2285,7 +2256,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2505,7 +2476,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Tank Museum",
    "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel.",
@@ -2558,6 +2529,12 @@
     "name": "The Tank Museum",
     "seen": "2026-12-27",
     "url": "https://tankmuseum.org/events/feb-half-term"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45802/south-west-model-show-spring",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Love It Local Events",
@@ -2728,7 +2705,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2857,7 +2834,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "Swanage Folk Festival",
    "url": "https://swanagefolkfestival.com/",
    "default": "onsale",
@@ -3043,6 +3020,36 @@
     "url": "https://www.visit-dorset.com/listing/rspb-arne-nature-reserve/50441301/",
     "kind": "listing",
     "seen": "2026-12-28"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45797/biofluorescence-experience-in-nature-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45798/biofluorescence-experience-in-nature-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45799/biofluorescence-experience-in-nature-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45800/biofluorescence-experience-in-nature-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45801/biofluorescence-experience-in-nature-at-rspb-arne",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Love It Local Events",
@@ -3060,7 +3067,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3105,62 +3112,6 @@
   "venue": "The Mowlem, Swanage"
  },
  {
-  "about": "The Mowlem is screening Ebenezer in its main auditorium over three evenings in the quiet days after Christmas. It's the familiar story: on Christmas Eve the miserly businessman Ebenezer Scrooge is visited by three spirits, who take him through his past, present and future and give him one last chance to change his ways and make things right with the people he has wronged.\n\nThe film runs just under two hours, so it makes a good evening out with teenagers once the presents are opened. Showings start at 7pm and finish just before 9pm, so younger teens are home at a sensible hour.",
-  "ageBands": [
-   "12plus"
-  ],
-  "ages": "12A",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-30",
-   "default": "onsale",
-   "from": "The Mowlem",
-   "url": "https://themowlem.com/events/ebenezer/"
-  },
-  "booking": "https://themowlem.com/events/ebenezer/",
-  "cat": "shows",
-  "dateLinks": {
-   "2026-12-28": "https://themowlem.com/book/?instance=27001AHPHSDCGHGCCRQCHCPMCLLSSSQJG",
-   "2026-12-29": "https://themowlem.com/book/?instance=26601APLTNSPSGDPBRQVGGSRDMVBVVNQK",
-   "2026-12-30": "https://themowlem.com/book/?instance=26602ANRTCRVLJRSLLRQKRLHDLHCDCJQB"
-  },
-  "dates": [
-   "2026-12-28",
-   "2026-12-29",
-   "2026-12-30"
-  ],
-  "desc": "A big-screen showing of Ebenezer, a 12A film of the Scrooge story, on three evenings between Christmas and New Year.",
-  "goodToKnow": [
-   "Rated 12A, so under-12s need to come with an adult",
-   "Book through the Mowlem's website; each evening has its own booking link",
-   "Shown in the Mowlem's main auditorium"
-  ],
-  "greatFor": [
-   "Teenagers",
-   "A post-Christmas evening out",
-   "Rainy days"
-  ],
-  "id": "mowlem-ebenezer",
-  "img": "mowlem",
-  "indoor": true,
-  "pick": false,
-  "price": "See listing",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "The Mowlem",
-    "seen": "2026-12-14",
-    "url": "https://themowlem.com/events/ebenezer/"
-   }
-  ],
-  "src": "The Mowlem",
-  "tier": "unknown",
-  "time": "7pm – 8:56pm",
-  "title": "Ebenezer",
-  "url": "https://themowlem.com/events/ebenezer/",
-  "venue": "The Mowlem, Swanage"
- },
- {
   "about": "Bottlenose dolphins are regularly seen from the cliffs at Durlston, and in this session a ranger introduces children to the lives of the dolphins off the headland. It starts in the Learning Centre and mixes games and crafts with time outside, so it's a hands-on hour rather than a talk.\n\nIt's a good way to fill a morning between Christmas and New Year, and you can carry on afterwards with the Christmas elf trail or the insect exhibition in the castle, which are both on the same day.",
   "ageBands": [
    "5to11"
@@ -3168,7 +3119,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
@@ -3216,7 +3167,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3269,7 +3220,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3456,7 +3407,7 @@
   "url": "https://tankmuseum.org/events/feb-half-term",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#calendar_20270213",
    "default": "onsale",
@@ -3556,7 +3507,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3613,7 +3564,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3667,7 +3618,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3721,7 +3672,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3779,7 +3730,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Village Inn",
    "note": "Entry is free; the pub says buffet tickets are selling fast.",
    "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
@@ -3875,7 +3826,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
@@ -3924,7 +3875,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
@@ -4014,7 +3965,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
@@ -4167,7 +4118,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
@@ -4249,6 +4200,12 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-25",
     "url": "https://www.durlston.co.uk/event/durlston-and-the-sea-exhibition-15-02-2027-1000"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45765/durlston-and-the-sea-exhibition",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Durlston Country Park",
@@ -4314,6 +4271,24 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-26",
     "url": "https://www.durlston.co.uk/event/easter-parkrun-27-03-2027-0900"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45764/valentines-parkrun",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45766/durlston-parkruns-5th-birthday",
+    "kind": "listing",
+    "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45767/easter-parkrun",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Durlston Country Park",
@@ -4363,6 +4338,12 @@
     "url": "https://www.visit-dorset.com/listing/durlston-country-park-national-nature-reserve/14020301/",
     "kind": "listing",
     "seen": "2026-12-28"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45763/victorian-durlston-exhibition",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Durlston Country Park",
@@ -4405,6 +4386,12 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-25",
     "url": "https://www.durlston.co.uk/event/wild-wednesdays--17-02-2027-1100"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45774/wild-wednesdays",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Durlston Country Park",
@@ -4458,6 +4445,12 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-26",
     "url": "https://www.durlston.co.uk/event/wild-wednesdays--07-04-2027-1100"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45774/wild-wednesdays",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Durlston Country Park",
@@ -4474,7 +4467,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "#WillDoes",
    "url": "https://www.willdoes.co.uk/events/lulworth-trail-run-2027"
@@ -4693,7 +4686,7 @@
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#eventcalendar_64",
    "default": "onsale"
@@ -4707,7 +4700,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
@@ -4757,7 +4750,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
@@ -5073,6 +5066,12 @@
     "name": "Swanage Railway",
     "seen": "2026-12-29",
     "url": "https://www.swanagerailway.co.uk/events/view/the-gruffalo-is-coming-to-swanage-railway-this-easter"
+   },
+   {
+    "name": "Swanage Events",
+    "url": "https://www.swanage.events/the-gruffalo-experience-at-swanage-railway/",
+    "kind": "listing",
+    "seen": "2026-12-31"
    }
   ],
   "src": "Swanage Railway",
@@ -5137,48 +5136,57 @@
   "venue": "The Mowlem, Sandpit Field and venues around Swanage"
  },
  {
-  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages, which gives children plenty to ask about.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. For much of the year the ranges are shut on weekdays, so the Easter holidays make it easier to fit in a visit.",
+  "about": "The Lulworth Players are a village drama group, and they put on regular shows in West Lulworth, pantomimes especially. This time it's Aladdin, with three performances over one weekend.\n\nChildren's tickets are half the adult price, so it's an affordable way to take the whole family to a show. The Saturday afternoon performance is the one to go for with younger children, and the evenings may suit older ones who don't mind a later night.",
   "ageBands": [
+   "under5",
    "5to11",
    "12plus"
   ],
-  "area": "kimmeridge",
-  "cat": "heritage",
-  "desc": "The village the Army took over in 1943 is open every day of the Easter holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "area": "wareham",
+  "cat": "shows",
+  "dateInfo": {
+   "2027-02-05": "7:30pm",
+   "2027-02-06": "2pm matinée and 7:30pm"
+  },
+  "dates": [
+   "2027-02-05",
+   "2027-02-06"
+  ],
+  "desc": "The Lulworth Players put on Aladdin as their village pantomime, with two evening shows and a Saturday matinée.",
   "goodToKnow": [
-   "Free; the car park takes donations",
-   "The gate closes at dusk",
-   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
-   "Stay on the marked paths"
+   "The Saturday matinée is at 2pm",
+   "Tickets are sold on TicketSource, through the Book now links on The List",
+   "Discounts for groups of 10 or more"
   ],
   "greatFor": [
-   "Families who like history",
-   "A spring walk to the sea",
-   "Older children who like a story"
+   "Panto fans",
+   "Younger children (Saturday matinée)",
+   "A low-cost family show"
   ],
-  "id": "tyneham-easter-2027",
-  "img": "tyneham",
-  "indoor": false,
+  "id": "lulworth-players-aladdin-2027",
+  "indoor": true,
   "pick": false,
-  "price": "Free",
-  "range": {
-   "from": "2027-03-26",
-   "to": "2027-04-11"
-  },
+  "price": "Adults £10 · children £5",
   "sources": [
    {
-    "kind": "organiser",
-    "name": "GOV.UK (Lulworth ranges)",
+    "kind": "listing",
+    "name": "The List",
     "seen": "2026-12-30",
-    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+    "url": "https://list.co.uk/whats-on/3126273-aladdin"
+   },
+   {
+    "kind": "listing",
+    "name": "The List (West Lulworth Village Hall)",
+    "seen": "2026-12-30",
+    "url": "https://list.co.uk/venues/95716-west-lulworth-village-hall"
    }
   ],
-  "src": "GOV.UK (Lulworth ranges)",
-  "tier": "free",
-  "time": "Village open from 9am · exhibitions 10am – 4pm",
-  "title": "Tyneham lost village open daily for Easter",
-  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
-  "venue": "Tyneham village, near Kimmeridge"
+  "src": "The List",
+  "tier": "low",
+  "time": "7:30pm · Sat matinée 2pm",
+  "title": "Aladdin: the Lulworth Players' pantomime",
+  "url": "https://list.co.uk/whats-on/3126273-aladdin",
+  "venue": "West Lulworth Village Hall, Church Road, West Lulworth (BH20 5SG)"
  },
  {
   "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay, which makes a good winter walk when everyone needs some air.",
@@ -5221,6 +5229,50 @@
   "tier": "free",
   "time": "Village open from 9am · exhibitions 10am – 4pm",
   "title": "Tyneham lost village open for Christmas 2027",
+  "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
+  "venue": "Tyneham village, near Kimmeridge"
+ },
+ {
+  "about": "Tyneham's residents left in 1943, when the Army needed the valley for training, and they never moved back. You can step into the old schoolroom, look round the displays in the church and wander among the roofless cottages, which gives children plenty to ask about.\n\nFrom the village a path follows the valley about a mile down to Worbarrow Bay. For much of the year the ranges are shut on weekdays, so the Easter holidays make it easier to fit in a visit.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "kimmeridge",
+  "cat": "heritage",
+  "desc": "The village the Army took over in 1943 is open every day of the Easter holidays, with its schoolroom, church and path down to Worbarrow Bay.",
+  "goodToKnow": [
+   "Free; the car park takes donations",
+   "The gate closes at dusk",
+   "Check the access times on GOV.UK or call 01929 404714 before setting off, as dates can change",
+   "Stay on the marked paths"
+  ],
+  "greatFor": [
+   "Families who like history",
+   "A spring walk to the sea",
+   "Older children who like a story"
+  ],
+  "id": "tyneham-easter-2027",
+  "img": "tyneham",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-03-26",
+   "to": "2027-04-11"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "GOV.UK (Lulworth ranges)",
+    "seen": "2026-12-30",
+    "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025"
+   }
+  ],
+  "src": "GOV.UK (Lulworth ranges)",
+  "tier": "free",
+  "time": "Village open from 9am · exhibitions 10am – 4pm",
+  "title": "Tyneham lost village open daily for Easter",
   "url": "https://www.gov.uk/government/publications/lulworth-access-times/lulworth-range-walks-and-tyneham-village-access-times-2025",
   "venue": "Tyneham village, near Kimmeridge"
  },
@@ -5483,58 +5535,5 @@
    "from": "2027-01-10",
    "to": "2027-12-12"
   }
- },
- {
-  "about": "The Lulworth Players are a village drama group, and they put on regular shows in West Lulworth, pantomimes especially. This time it's Aladdin, with three performances over one weekend.\n\nChildren's tickets are half the adult price, so it's an affordable way to take the whole family to a show. The Saturday afternoon performance is the one to go for with younger children, and the evenings may suit older ones who don't mind a later night.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "wareham",
-  "cat": "shows",
-  "dateInfo": {
-   "2027-02-05": "7:30pm",
-   "2027-02-06": "2pm matinée and 7:30pm"
-  },
-  "dates": [
-   "2027-02-05",
-   "2027-02-06"
-  ],
-  "desc": "The Lulworth Players put on Aladdin as their village pantomime, with two evening shows and a Saturday matinée.",
-  "goodToKnow": [
-   "The Saturday matinée is at 2pm",
-   "Tickets are sold on TicketSource, through the Book now links on The List",
-   "Discounts for groups of 10 or more"
-  ],
-  "greatFor": [
-   "Panto fans",
-   "Younger children (Saturday matinée)",
-   "A low-cost family show"
-  ],
-  "id": "lulworth-players-aladdin-2027",
-  "indoor": true,
-  "pick": false,
-  "price": "Adults £10 · children £5",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "The List",
-    "seen": "2026-12-30",
-    "url": "https://list.co.uk/whats-on/3126273-aladdin"
-   },
-   {
-    "kind": "listing",
-    "name": "The List (West Lulworth Village Hall)",
-    "seen": "2026-12-30",
-    "url": "https://list.co.uk/venues/95716-west-lulworth-village-hall"
-   }
-  ],
-  "src": "The List",
-  "tier": "low",
-  "time": "7:30pm · Sat matinée 2pm",
-  "title": "Aladdin: the Lulworth Players' pantomime",
-  "url": "https://list.co.uk/whats-on/3126273-aladdin",
-  "venue": "West Lulworth Village Hall, Church Road, West Lulworth (BH20 5SG)"
  }
 ]
