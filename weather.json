@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-31T10:57+00:00",
+ "updated": "2027-01-01T07:42+00:00",
  "days": {
-  "2026-12-31": {
-   "label": "Chance of rain",
-   "icon": "cloud",
-   "temp": 8,
-   "favour": ""
-  },
   "2027-01-01": {
    "label": "Chance of rain",
    "icon": "cloud",
@@ -20,28 +14,34 @@
    "favour": "out"
   },
   "2027-01-03": {
-   "label": "Chance of rain",
-   "icon": "cloud",
+   "label": "Showers",
+   "icon": "rain",
    "temp": 6,
-   "favour": ""
+   "favour": "in"
   },
   "2027-01-04": {
-   "label": "Dry, cloudy",
-   "icon": "cloud",
-   "temp": 6,
+   "label": "Sunny",
+   "icon": "sun",
+   "temp": 5,
    "favour": "out"
   },
   "2027-01-05": {
-   "label": "Dry, cloudy",
+   "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 10,
-   "favour": "out"
+   "temp": 11,
+   "favour": ""
   },
   "2027-01-06": {
-   "label": "Light rain",
-   "icon": "rain",
-   "temp": 13,
-   "favour": "in"
+   "label": "Chance of rain",
+   "icon": "cloud",
+   "temp": 8,
+   "favour": ""
+  },
+  "2027-01-07": {
+   "label": "Chance of rain",
+   "icon": "cloud",
+   "temp": 12,
+   "favour": ""
   }
  }
 }

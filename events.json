@@ -59,6 +59,12 @@
     "url": "https://www.virtual-swanage.co.uk/whats-on/45770/parkrun",
     "kind": "listing",
     "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45836/parkrun",
+    "kind": "listing",
+    "seen": "2027-01-01"
    }
   ],
   "img": "durlston",
@@ -374,7 +380,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson"
@@ -592,7 +598,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Swanage Railway",
    "onSale": [
@@ -661,7 +667,11 @@
   "time": "Trains from Swanage 9:20am – 4:45pm",
   "title": "Swanage Railway Winter Warm-Up",
   "url": "https://www.swanage.events/swanage-railway-winter-warm-up/",
-  "venue": "Swanage Railway"
+  "venue": "Swanage Railway",
+  "dateInfo": {
+   "2027-01-02": "Brake van rides (13+) at 9:37am and 2:02pm from Norden, 12pm and 4:25pm from Swanage; book separately",
+   "2027-01-03": "Brake van rides (13+) at 9:37am and 2:02pm from Norden, 12pm and 4:25pm from Swanage; book separately"
+  }
  },
  {
   "area": "swanage",
@@ -715,7 +725,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -847,7 +857,18 @@
    "under5",
    "5to11",
    "12plus"
-  ]
+  ],
+  "availability": {
+   "checked": "2027-01-01",
+   "from": "Swanage Railway",
+   "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
+   "default": "onsale"
+  },
+  "booking": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
+  "dateLinks": {
+   "2027-04-17": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate17/apr/27",
+   "2027-04-18": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate18/apr/27"
+  }
  },
  {
   "area": "swanage",
@@ -919,7 +940,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -985,7 +1006,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1057,6 +1078,12 @@
     "url": "https://www.virtual-swanage.co.uk/whats-on/45761/incredible-insects-of-durlston-exhibition",
     "kind": "listing",
     "seen": "2026-12-29"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45834/incredible-insects-of-durlston-exhibition",
+    "kind": "listing",
+    "seen": "2027-01-01"
    }
   ],
   "src": "Swanage Events",
@@ -1166,7 +1193,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1224,7 +1251,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1275,7 +1302,7 @@
    }
   ],
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1377,7 +1404,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1449,7 +1476,7 @@
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
   "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "Dorset Cider Farm",
    "url": "https://purbeckcidercompany.co.uk/pages/whats-on",
    "default": "onsale"
@@ -1503,7 +1530,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1573,7 +1600,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1638,7 +1665,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1690,7 +1717,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1744,7 +1771,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1799,7 +1826,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1852,7 +1879,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2019,12 +2046,12 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Careys Secret Garden",
-   "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026"
+   "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-23rd-may-2026-copy"
   },
-  "booking": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
+  "booking": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-23rd-may-2026-copy",
   "cat": "outdoors",
   "dateLinks": {
    "2026-12-30": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-wed-30th-dec-2026",
@@ -2256,7 +2283,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2476,7 +2503,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Tank Museum",
    "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel.",
@@ -2705,7 +2732,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2834,7 +2861,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "Swanage Folk Festival",
    "url": "https://swanagefolkfestival.com/",
    "default": "onsale",
@@ -3067,7 +3094,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3112,62 +3139,13 @@
   "venue": "The Mowlem, Swanage"
  },
  {
-  "about": "Bottlenose dolphins are regularly seen from the cliffs at Durlston, and in this session a ranger introduces children to the lives of the dolphins off the headland. It starts in the Learning Centre and mixes games and crafts with time outside, so it's a hands-on hour rather than a talk.\n\nIt's a good way to fill a morning between Christmas and New Year, and you can carry on afterwards with the Christmas elf trail or the insect exhibition in the castle, which are both on the same day.",
-  "ageBands": [
-   "5to11"
-  ],
-  "ages": "Children, with an adult",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-31",
-   "default": "onsale",
-   "from": "Durlston Country Park",
-   "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
-  },
-  "booking": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030",
-  "cat": "outdoors",
-  "dates": [
-   "2026-12-31"
-  ],
-  "desc": "A ranger-led hour for children about the Durlston dolphins, with games and crafts inside and out.",
-  "goodToKnow": [
-   "Booking is required; book on Durlston's website",
-   "Children must be accompanied by an adult",
-   "Part of the session is outdoors, so dress for the weather and wear comfortable shoes"
-  ],
-  "greatFor": [
-   "Primary-age children",
-   "Young wildlife fans",
-   "A morning out between Christmas and New Year"
-  ],
-  "id": "durlston-dolphins-deep-blue",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per child",
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-15",
-    "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "10:30am – 11:30am",
-  "title": "Dolphins and the Deep Blue Sea",
-  "url": "https://www.durlston.co.uk/event/dolphins-and-the-deep-blue-sea--31-12-2026-1030",
-  "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
   "about": "Every year the National Theatre commissions new plays for youth theatres to stage, and The Swanage School's drama students bring theirs to the Mowlem's main auditorium. This year it's Scissors by Sophie Swithinbank: it's mufti day in 2005, Billie's planned outfit is in the wash, and the one she throws on gets her asked out by a boy on the bus.\n\nThe play follows her through a jittery school day, with a chorus voicing the thoughts in her head, and looks at the moment girls first start worrying about how they look. It's a good one to see with teenagers, especially if they know someone in the cast.",
   "ageBands": [
    "12plus"
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3220,7 +3198,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3507,7 +3485,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3564,7 +3542,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3618,7 +3596,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3672,7 +3650,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3720,61 +3698,6 @@
   "title": "TANKFEST",
   "url": "https://tankmuseum.org/events/tankfest",
   "venue": "The Tank Museum, Bovington"
- },
- {
-  "about": "The Village Inn at Ulwell, just outside Swanage, brings back its New Year's Eve party with a live band, dancing and food. Frankie Rudd & Social Affair play through the last three hours of the year, right up to midnight.\n\nYou can come along for the music and dancing without a ticket, or book the buffet, which includes a welcome drink and has a lower price for under-16s. It's one of the few parties in the area that night described as family-friendly, so it's worth knowing about if the children are set on staying up for the countdown.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "ages": "All ages",
-  "area": "swanage",
-  "availability": {
-   "checked": "2026-12-31",
-   "from": "The Village Inn",
-   "note": "Entry is free; the pub says buffet tickets are selling fast.",
-   "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
-  },
-  "cat": "festive",
-  "dates": [
-   "2026-12-31"
-  ],
-  "desc": "See in the New Year with live music, dancing and a buffet at a pub party that welcomes families.",
-  "goodToKnow": [
-   "Book buffet tickets by phoning the pub on 01929 427644",
-   "General entry is free without the buffet",
-   "Buffet tickets include one drink"
-  ],
-  "greatFor": [
-   "Older children allowed to stay up",
-   "Families who like dancing",
-   "Seeing in the New Year together"
-  ],
-  "id": "village-inn-new-years-eve",
-  "indoor": true,
-  "pick": false,
-  "price": "Free entry · buffet tickets £45 adults, £20 under-16s",
-  "site": "https://www.villageinn-swanage.co.uk/event/new-years-eve/",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-24",
-    "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/"
-   },
-   {
-    "kind": "organiser",
-    "name": "The Village Inn",
-    "seen": "2026-12-28",
-    "url": "https://www.villageinn-swanage.co.uk/event/new-years-eve/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "7pm – 1am · live music 9pm – midnight",
-  "title": "Family-friendly New Year's Eve party at the Village Inn",
-  "url": "https://www.swanage.events/new-years-eve-at-the-village-inn/",
-  "venue": "The Village Inn, Ulwell, Swanage (BH19 3DG)"
  },
  {
   "about": "If your children have started noticing birds but nobody in the family can name them, this is a gentle way in. A ranger takes you round Durlston and shows you how to go about finding and recognising what's there.\n\nYou don't need any kit, as the park has binoculars to lend. The walk usually takes about an hour, a little longer if there's a lot to see.",
@@ -3826,7 +3749,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
@@ -3875,7 +3798,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
@@ -3948,6 +3871,12 @@
     "name": "Durlston Country Park",
     "seen": "2026-12-26",
     "url": "https://www.durlston.co.uk/event/meet-a-moth-09-04-2027-1100"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45839/meet-a-moth",
+    "kind": "listing",
+    "seen": "2027-01-01"
    }
   ],
   "src": "Durlston Country Park",
@@ -3965,7 +3894,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
@@ -4118,7 +4047,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
@@ -4392,6 +4321,12 @@
     "url": "https://www.virtual-swanage.co.uk/whats-on/45774/wild-wednesdays",
     "kind": "listing",
     "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45837/wild-wednesdays",
+    "kind": "listing",
+    "seen": "2027-01-01"
    }
   ],
   "src": "Durlston Country Park",
@@ -4451,6 +4386,12 @@
     "url": "https://www.virtual-swanage.co.uk/whats-on/45774/wild-wednesdays",
     "kind": "listing",
     "seen": "2026-12-31"
+   },
+   {
+    "name": "Virtual Swanage",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45837/wild-wednesdays",
+    "kind": "listing",
+    "seen": "2027-01-01"
    }
   ],
   "src": "Durlston Country Park",
@@ -4467,7 +4408,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "#WillDoes",
    "url": "https://www.willdoes.co.uk/events/lulworth-trail-run-2027"
@@ -4686,7 +4627,7 @@
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#eventcalendar_64",
    "default": "onsale"
@@ -4700,7 +4641,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
@@ -4750,7 +4691,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
@@ -4842,7 +4783,6 @@
   ],
   "ages": "Ages 5 to 16",
   "area": "swanage",
-  "booking": "https://eequ.org/book/cumulus-outdoors-kids-club-with-cumulus-outdoors-38649",
   "cat": "outdoors",
   "dateInfo": {
    "2027-02-15": "Valentine's treasure hunt and pottery painting",
@@ -5585,6 +5525,54 @@
   "venue": "Durlston Castle reception, Durlston Country Park"
  },
  {
+  "about": "Durlston puts on a trail for children each season, and the spring one has an Easter theme. You collect a pack, follow the trail around the park together and there may be a prize for the children when you've finished.\n\nIt starts from the reception in Durlston Castle, which is free to go into and has a visitor centre and a café with sea views. Children who still have energy left can try the Wild Play trail elsewhere in the park.",
+  "ageBands": [
+   "5to11"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Durlston's Easter trail for children leads you round the park, with the chance of a prize. It runs right through the Easter holidays.",
+  "goodToKnow": [
+   "Pick up a trail pack from Castle Reception",
+   "Durlston is free to visit, but there's a charge for parking",
+   "Dogs are welcome on a lead or under close control"
+  ],
+  "greatFor": [
+   "Primary-age children",
+   "An Easter holiday walk",
+   "Families who like being outdoors"
+  ],
+  "id": "durlston-easter-trail-2027",
+  "img": "durlston",
+  "indoor": false,
+  "pick": false,
+  "price": "£3.50 per trail pack",
+  "range": {
+   "from": "2027-03-12",
+   "to": "2027-04-12"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Durlston Country Park",
+    "seen": "2026-12-31",
+    "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf"
+   },
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2026-12-31",
+    "url": "https://www.visit-dorset.com/listing/durlston-country-park-national-nature-reserve/14020301/"
+   }
+  ],
+  "src": "Durlston Country Park",
+  "tier": "low",
+  "time": "Collect your pack 10am – 3pm daily",
+  "title": "Easter children's trail at Durlston",
+  "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf",
+  "venue": "Durlston Castle reception, Durlston Country Park"
+ },
+ {
   "about": "Glass engraving isn't something many children get to try. Rob Page, from the South West Guild of Glass Engravers, demonstrates how it's done and then teaches the basics, so you can have a go yourselves.\n\nNobody needs any experience, and children of 8 and over can take part alongside the adults, which makes it a good session to do together. It's held in the Learning Centre at Durlston, so you can carry on to the castle or the cliff paths afterwards.",
   "ageBands": [
    "5to11",
@@ -5593,7 +5581,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100"
@@ -5658,53 +5646,5 @@
   "title": "Glass engraving workshop at Durlston",
   "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100",
   "venue": "Learning Centre, Durlston Country Park, Swanage"
- },
- {
-  "about": "Durlston puts on a trail for children each season, and the spring one has an Easter theme. You collect a pack, follow the trail around the park together and there may be a prize for the children when you've finished.\n\nIt starts from the reception in Durlston Castle, which is free to go into and has a visitor centre and a café with sea views. Children who still have energy left can try the Wild Play trail elsewhere in the park.",
-  "ageBands": [
-   "5to11"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "desc": "Durlston's Easter trail for children leads you round the park, with the chance of a prize. It runs right through the Easter holidays.",
-  "goodToKnow": [
-   "Pick up a trail pack from Castle Reception",
-   "Durlston is free to visit, but there's a charge for parking",
-   "Dogs are welcome on a lead or under close control"
-  ],
-  "greatFor": [
-   "Primary-age children",
-   "An Easter holiday walk",
-   "Families who like being outdoors"
-  ],
-  "id": "durlston-easter-trail-2027",
-  "img": "durlston",
-  "indoor": false,
-  "pick": false,
-  "price": "£3.50 per trail pack",
-  "range": {
-   "from": "2027-03-12",
-   "to": "2027-04-12"
-  },
-  "sources": [
-   {
-    "kind": "organiser",
-    "name": "Durlston Country Park",
-    "seen": "2026-12-31",
-    "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf"
-   },
-   {
-    "kind": "listing",
-    "name": "Visit Dorset",
-    "seen": "2026-12-31",
-    "url": "https://www.visit-dorset.com/listing/durlston-country-park-national-nature-reserve/14020301/"
-   }
-  ],
-  "src": "Durlston Country Park",
-  "tier": "low",
-  "time": "Collect your pack 10am – 3pm daily",
-  "title": "Easter children's trail at Durlston",
-  "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf",
-  "venue": "Durlston Castle reception, Durlston Country Park"
  }
 ]
