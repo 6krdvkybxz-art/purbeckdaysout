@@ -640,6 +640,16 @@
   "id": "durlston-wild-wednesdays-easter-2027",
   "last": "2027-04-07"
  },
+ "emporium-speed-build-lego-2027": {
+  "title": "Speed Build Saturdays: free LEGO competition",
+  "venue": "Swanage Emporium Café, 52 High Street, Swanage (BH19 2NX)",
+  "area": "swanage",
+  "cat": "shows",
+  "desc": "A free LEGO building race at a High Street café, with a different age group each month and prizes for the builders.",
+  "tier": "free",
+  "id": "emporium-speed-build-lego-2027",
+  "last": "2027-03-13"
+ },
  "etches-collection": {
   "title": "The Etches Collection fossil museum",
   "venue": "The Etches Collection, Kimmeridge",
@@ -706,6 +716,26 @@
   "tier": "unknown",
   "id": "fp-grandparents-weekend-2027",
   "last": "2027-10-03"
+ },
+ "fp-halloween-2027": {
+  "title": "Halloween half term at Farmer Palmer's",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A maize maze, spooky disco, pumpkin-pushing and a water-pistol tractor ride for October half term.",
+  "tier": "unknown",
+  "id": "fp-halloween-2027",
+  "last": "2027-10-31"
+ },
+ "fp-may-half-term-2027": {
+  "title": "May half term at Farmer Palmer's",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Foam parties and a water-pistol tractor ride join the usual animal timetable at the farm park.",
+  "tier": "unknown",
+  "id": "fp-may-half-term-2027",
+  "last": "2027-06-06"
  },
  "fp-mothers-day-2027": {
   "title": "Mother's Day weekend at Farmer Palmer's",
@@ -1188,7 +1218,7 @@
   "cat": "trains",
   "img": "swanage-railway",
   "desc": "Model railway layouts on show at stations along the line and in the Purbeck Mining Museum, with the real steam trains running alongside.",
-  "tier": "unknown",
+  "tier": "high",
   "id": "railway-model-weekend",
   "last": "2027-04-18",
   "start": "2027-04-17",
@@ -1205,7 +1235,7 @@
   "id": "railway-roads-to-rail",
   "last": "2027-06-27",
   "start": "2027-06-25",
-  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, which last year included alpacas and circus skills. It raises money for the railway."
+  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, including alpacas and circus skills. It raises money for the railway."
  },
  "railway-winter-warmup": {
   "title": "Swanage Railway Winter Warm-Up",
@@ -1377,6 +1407,17 @@
   "id": "studland-nature-tots-dec",
   "last": "2026-12-07"
  },
+ "studland-nature-tots-spring-2027": {
+  "title": "Nature Tots at Studland",
+  "venue": "Discovery Centre, Knoll Beach, Studland",
+  "area": "studland",
+  "cat": "outdoors",
+  "img": "studland",
+  "desc": "A free outdoor toddler group on the beach, in the dunes or in the woods at Studland, led by National Trust volunteers.",
+  "tier": "free",
+  "id": "studland-nature-tots-spring-2027",
+  "last": "2027-03-15"
+ },
  "studland-quiz": {
   "title": "Quizmas Trail at Studland",
   "venue": "Studland Bay (National Trust)",
@@ -1489,6 +1530,17 @@
   "tier": "free",
   "id": "swanage-lookout-tea-cake",
   "last": "2027-01-01"
+ },
+ "swanage-pirate-festival-2027": {
+  "title": "Swanage Pirate Festival",
+  "venue": "Sandpit Field and Swanage seafront",
+  "area": "swanage",
+  "cat": "outdoors",
+  "img": "swanage-bay",
+  "desc": "Pirates take over Swanage for a free weekend of parades, mock battles and living history by the sea.",
+  "tier": "free",
+  "id": "swanage-pirate-festival-2027",
+  "last": "2027-05-30"
  },
  "swanage-school-hadestown": {
   "title": "Hadestown: Teen Edition",

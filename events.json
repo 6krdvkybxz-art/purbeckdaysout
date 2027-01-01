@@ -812,8 +812,24 @@
  },
  {
   "about": "Model railway layouts are set up at stations along the Swanage Railway and in the Purbeck Mining Museum at Norden, while the real steam trains run alongside. You can hop between stations and see a different layout at each.\n\nIdeal for children who like trains at any scale.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
   "area": "swanage",
+  "availability": {
+   "checked": "2027-01-01",
+   "from": "Swanage Railway",
+   "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
+   "default": "onsale"
+  },
+  "booking": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
   "cat": "trains",
+  "dateLinks": {
+   "2027-04-17": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate17/apr/27",
+   "2027-04-18": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate18/apr/27"
+  },
   "desc": "Model railway layouts on show at stations along the line and in the Purbeck Mining Museum, with the real steam trains running alongside.",
   "goodToKnow": [
    "Tickets through Swanage Railway",
@@ -827,7 +843,7 @@
   "img": "swanage-railway",
   "indoor": true,
   "pick": false,
-  "price": "See listing",
+  "price": "Day Rover: adults £30, children £15 · under-5s free",
   "range": {
    "from": "2027-04-17",
    "to": "2027-04-18"
@@ -848,27 +864,11 @@
    }
   ],
   "src": "Swanage Events",
-  "tier": "unknown",
+  "tier": "high",
   "time": "See listing",
   "title": "Swanage Railway Model Railway Weekend",
   "url": "https://www.swanage.events/swanage-railway-model-railway-weekend/",
-  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "availability": {
-   "checked": "2027-01-01",
-   "from": "Swanage Railway",
-   "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
-   "default": "onsale"
-  },
-  "booking": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
-  "dateLinks": {
-   "2027-04-17": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate17/apr/27",
-   "2027-04-18": "https://buy.myonlinebooking.co.uk/swanagerailway/buy.aspx?tid=295&cdate18/apr/27"
-  }
+  "venue": "Swanage, Harman's Cross, Corfe Castle and Norden stations"
  },
  {
   "area": "swanage",
@@ -2617,7 +2617,12 @@
   ]
  },
  {
-  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, which last year included alpacas and circus skills. It raises money for the railway.",
+  "about": "Swanage Railway's summer steam rally fills a field next to Norden station with full-size and miniature steam engines, tractors, classic cars, motorbikes and military vehicles, all puffing and rumbling away. Trains run between Norden, Corfe Castle and Swanage, and there are brake-van rides straight from the event field.\n\nAlongside the machinery there's a traditional funfair, live music, food stalls and family activities, including alpacas and circus skills. It raises money for the railway.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
   "area": "corfe",
   "cat": "trains",
   "dates": [
@@ -2627,9 +2632,8 @@
   ],
   "desc": "A steam rally beside Norden station with traction engines, vintage vehicles, a funfair and extra steam trains on the Swanage Railway.",
   "goodToKnow": [
-   "The event field is by Norden Station, which has parking",
-   "Combine it with a steam train trip to Corfe Castle or Swanage",
-   "Ground is grass, so pushchairs may struggle if it's wet"
+   "The event field is by Norden Station, on a larger area that used to be the car park",
+   "Combine it with a steam train trip to Corfe Castle or Swanage"
   ],
   "greatFor": [
    "Children who love engines of any kind",
@@ -2649,24 +2653,18 @@
     "url": "https://www.swanagerailway.co.uk/events/view/roads-to-rail"
    },
    {
-    "name": "Visit Dorset",
-    "url": "https://www.visit-dorset.com/event/roads-to-rail-steam-rally/330115301/",
     "kind": "listing",
-    "seen": "2026-12-17"
+    "name": "Visit Dorset",
+    "seen": "2026-12-17",
+    "url": "https://www.visit-dorset.com/event/roads-to-rail-steam-rally/330115301/"
    }
   ],
   "src": "Swanage Railway",
-  "tbc": true,
   "tier": "unknown",
   "time": "See listing",
   "title": "Roads to Rail Steam Rally",
   "url": "https://www.swanagerailway.co.uk/events/view/roads-to-rail",
-  "venue": "Event field by Norden Station, near Corfe Castle",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ]
+  "venue": "Event field by Norden Station, near Corfe Castle"
  },
  {
   "about": "This late-summer festival takes over a farm in the valley between Corfe Castle and Swanage, with music on five stages from Thursday evening to Sunday. Alongside national and international folk and roots acts there's Purbeck Rising for new local talent, and two ceilidhs where everyone joins in.\n\nChildren have their own activities and craft workshops, from candle-making and origami to tutu-making, and families can try instruments at the have-a-go sessions or the busk station. The festival's beard competition even has categories for girls and kids.",
@@ -5646,5 +5644,249 @@
   "title": "Glass engraving workshop at Durlston",
   "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100",
   "venue": "Learning Centre, Durlston Country Park, Swanage"
+ },
+ {
+  "about": "Nature Tots is a toddler group that happens outdoors. Volunteers lead the activities, and you and your little one might be down on the beach, up in the dunes or in among the trees, depending on the day.\n\nThere are crafts, stories, walks and time to play, and what you do follows the seasons. Afterwards the café is only at the bottom of the driveway, which is handy when small hands need warming up.",
+  "ageBands": [
+   "under5"
+  ],
+  "ages": "5 and under",
+  "area": "studland",
+  "cat": "outdoors",
+  "dates": [
+   "2027-01-18",
+   "2027-02-01",
+   "2027-03-01",
+   "2027-03-15"
+  ],
+  "desc": "A free outdoor toddler group on the beach, in the dunes or in the woods at Studland, led by National Trust volunteers.",
+  "goodToKnow": [
+   "No need to book; meet outside the Discovery Centre, first left as you come down the Knoll Beach driveway",
+   "Parents and carers stay with their children, and the group is not suitable for childminders with groups",
+   "All outdoors, so wear clothes that can get mucky",
+   "Pay and display parking, free for National Trust members and blue badge holders"
+  ],
+  "greatFor": [
+   "Toddlers and pre-schoolers",
+   "Parents who like being outdoors",
+   "A Monday morning out"
+  ],
+  "id": "studland-nature-tots-spring-2027",
+  "img": "studland",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "site": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/6b6e37e6-f70d-4a8f-b7b2-f758b9e89081",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2027-01-01",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45842/nature-tots-5-and-under"
+   },
+   {
+    "kind": "organiser",
+    "name": "National Trust",
+    "seen": "2027-01-01",
+    "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/6b6e37e6-f70d-4a8f-b7b2-f758b9e89081"
+   }
+  ],
+  "src": "Virtual Swanage",
+  "tier": "free",
+  "time": "10am – 11:30am",
+  "title": "Nature Tots at Studland",
+  "url": "https://www.virtual-swanage.co.uk/whats-on/45842/nature-tots-5-and-under",
+  "venue": "Discovery Centre, Knoll Beach, Studland"
+ },
+ {
+  "about": "Two messy extras join the daily timetable for half term. On the Wet the Western ride you climb into the tractor trailer, get handed a water pistol and take aim as you go round. At the foam parties children dance and slide about in the bubbles on the lawn by the pig racing track.\n\nThe everyday things carry on around them: feeding the sheep and goats, grooming ponies, holding a guinea pig and watching a cow being milked.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "desc": "Foam parties and a water-pistol tractor ride join the usual animal timetable at the farm park.",
+  "goodToKnow": [
+   "Foam parties are on the Wednesday and Friday and are included in admission",
+   "The Wet the Western ride runs Monday to Friday",
+   "Bring towels and a change of clothes",
+   "Book admission online in advance"
+  ],
+  "greatFor": [
+   "Toddlers and young children",
+   "Children who like getting wet",
+   "A full half-term day"
+  ],
+  "id": "fp-may-half-term-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Farm admission · tractor ride £2.50 each",
+  "range": {
+   "from": "2027-05-29",
+   "to": "2027-06-06"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2027-01-01",
+    "url": "https://www.farmerpalmers.co.uk/events/may-half-term/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "See listing for opening times",
+  "title": "May half term at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/may-half-term/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "Farmer Palmer's goes in for Halloween with silliness rather than scares. Children can wander the maize maze, load up a little orange wheelbarrow for the new Pumpkin Push, and dance with Snotbags at the afternoon disco.\n\nThe Soak-a-Spook tractor ride hands everyone water pistols, and there's a candy dash in the afternoons with golden pumpkins to look out for. There's a Halloween quiz to do on the way round as well.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "desc": "A maize maze, spooky disco, pumpkin-pushing and a water-pistol tractor ride for October half term.",
+  "goodToKnow": [
+   "The maze, disco and Pumpkin Push are included in admission",
+   "Soak-a-Spook ride £2.50 each; candy dash £1 each, which you can add when booking online",
+   "Face painting is planned at an extra charge, for ages 3 and over"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Halloween without the frights",
+   "October half term"
+  ],
+  "id": "fp-halloween-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Farm admission · some activities cost extra",
+  "range": {
+   "from": "2027-10-25",
+   "to": "2027-10-31"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2027-01-01",
+    "url": "https://www.farmerpalmers.co.uk/events/halloween/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "Maize maze open from 9:30am",
+  "title": "Halloween half term at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/halloween/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "For one weekend Swanage fills up with pirates, mermaids and anyone else who fancies dressing up. There's a parade through town, re-enactments, living history camps and stalls, and an area for children.\n\nLast year's programme had a battle on the beach, cannon and musket firing, sea shanties and sword training, spread through both days. Plenty of families come in costume, so dig out the eye patches.",
+  "ageBands": [
+   "under5",
+   "5to11",
+   "12plus"
+  ],
+  "area": "swanage",
+  "cat": "outdoors",
+  "desc": "Pirates take over Swanage for a free weekend of parades, mock battles and living history by the sea.",
+  "goodToKnow": [
+   "Free entry",
+   "Cannon fire is very loud, so keep small children and dogs back if noise upsets them",
+   "The festival posts its timetable on its Facebook page"
+  ],
+  "greatFor": [
+   "Children who love dressing up",
+   "A free half-term day out",
+   "Watching the parade"
+  ],
+  "id": "swanage-pirate-festival-2027",
+  "img": "swanage-bay",
+  "indoor": false,
+  "pick": false,
+  "price": "Free",
+  "range": {
+   "from": "2027-05-29",
+   "to": "2027-05-30"
+  },
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Visit Dorset",
+    "seen": "2027-01-01",
+    "url": "https://www.visit-dorset.com/event/swanage-pirate-festival/243885301/"
+   },
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2027-01-01",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/festival/swanagepiratefestival"
+   }
+  ],
+  "src": "Visit Dorset",
+  "tbc": true,
+  "tier": "free",
+  "time": "See listing",
+  "title": "Swanage Pirate Festival",
+  "url": "https://www.visit-dorset.com/event/swanage-pirate-festival/243885301/",
+  "venue": "Sandpit Field and Swanage seafront"
+ },
+ {
+  "about": "Four children race each other to build with LEGO at the Emporium Café on Swanage's High Street. The places are drawn by free raffle, so anyone in the right age group can put their name in, and the four whose tickets come out compete on the day.\n\nThere's a prize for the winner and consolation prizes for the others. It's held on the second Saturday of the month, and each one is for a different age group, starting with the youngest in January.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "7–10 in January, 11–13 in February, 14–16 in March",
+  "area": "swanage",
+  "cat": "shows",
+  "dateInfo": {
+   "2027-01-09": "Ages 7–10, 2pm – 3pm; arrive by 1:45pm",
+   "2027-02-13": "Ages 11–13",
+   "2027-03-13": "Ages 14–16"
+  },
+  "dates": [
+   "2027-01-09",
+   "2027-02-13",
+   "2027-03-13"
+  ],
+  "desc": "A free LEGO building race at a High Street café, with a different age group each month and prizes for the builders.",
+  "goodToKnow": [
+   "Places are by raffle: four winning tickets are drawn for each competition",
+   "For 9 January, pick up a free raffle ticket from the café till by Saturday 2 January",
+   "January competitors should arrive by 1:45pm"
+  ],
+  "greatFor": [
+   "LEGO fans",
+   "Competitive builders",
+   "A winter Saturday indoors"
+  ],
+  "id": "emporium-speed-build-lego-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2027-01-01",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition"
+   }
+  ],
+  "src": "Virtual Swanage",
+  "tbc": true,
+  "tier": "free",
+  "time": "2pm – 3pm on 9 January · see listing for later dates",
+  "title": "Speed Build Saturdays: free LEGO competition",
+  "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition",
+  "venue": "Swanage Emporium Café, 52 High Street, Swanage (BH19 2NX)"
  }
 ]
