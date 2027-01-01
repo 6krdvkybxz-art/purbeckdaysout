@@ -197,7 +197,7 @@ def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
-TOWNS = ("Swanage", "Wareham", "Corfe Castle", "Studland", "Kimmeridge", "Kingston", "Langton Matravers", "Worth Matravers")
+TOWNS = ("Swanage", "Wareham", "Corfe Castle", "Studland", "Kimmeridge", "Kingston", "Langton Matravers", "Worth Matravers", "Bere Regis", "Upton")
 
 
 def short(text, limit, seps=(" · ", "; ", ", ")):

@@ -291,7 +291,7 @@ if places:
     if acts:  # hires, boat trips and things to book (tools/activities.py, from tools/activities.json)
         page = activities_tool.home(page, once, acts, today)
 
-TOWNS = ["Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
+TOWNS = ["Brownsea Island", "Bere Regis", "Upton", "Corfe Castle", "Langton Matravers", "Worth Matravers", "Harman's Cross", "Church Knowle", "East Lulworth",
          "Swanage", "Wareham", "Studland", "Kimmeridge", "Kingston", "Tyneham", "Steeple", "Organford", "Furzebrook",
          "Ulwell", "Herston", "Bovington", "Wool", "Lulworth", "Arne", "Norden"]
 AREA_TOWN = {"swanage": "Swanage", "corfe": "Corfe Castle", "kimmeridge": "Kimmeridge", "studland": "Studland",
