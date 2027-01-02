@@ -484,6 +484,101 @@
     "Under-4s need to stay within arm's reach of an adult"
    ],
    "url": "https://www.awayresorts.co.uk/parks/dorset/swanage-bay/facilities/"
+  },
+  {
+   "id": "brownsea-island",
+   "q": "Brownsea Island Ferries, Poole Quay",
+   "cat": "outdoors",
+   "match": "brownsea",
+   "tags": [],
+   "season": "Reopens 13 March",
+   "seasonTo": "2027-03-13",
+   "whenAfter": "Open from 13 March 2027. In 2026 it was open daily from 10am to 5pm until 1 November, so check this year's times before you go.",
+   "name": "Brownsea Island",
+   "area": "Poole Harbour",
+   "desc": "A car-free island of woods and wildlife, reached by ferry, with red squirrels and a natural play area.",
+   "about": "Catch the ferry from Poole Quay and spend the day exploring the woods, looking out for red squirrels and watching the birds on the lagoon from the hides. There are free family trails to pick up when you arrive, and a natural play area about 20 minutes' walk from the Outdoor Centre. Scouting began here, with an experimental camp over 100 years ago.",
+   "when": "Closed for the winter. It reopens on Saturday 13 March 2027. In 2026 it was open daily from 10am to 5pm until 1 November.",
+   "tips": [
+    "Island entry in 2026: adults £12, children (5 to 17) £6, under-5s free, National Trust members free",
+    "The ferry costs extra, even for members: £14.50 for adults and £6 for children (5 to 16)",
+    "The crossing takes about 20 minutes, and you don't need to book",
+    "No dogs, apart from assistance dogs, and no bikes on the ferry",
+    "There's a café, and toilets near the landing and at the Outdoor Centre"
+   ],
+   "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island",
+   "photo": {
+    "thumb": "img/brownsea-island.webp",
+    "large": "img/brownsea-island-lg.webp",
+    "credit": "Peter Trimming",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brownsea_Island_-_geograph.org.uk_-_4440169.jpg"
+   }
+  },
+  {
+   "id": "upton-country-park",
+   "q": "Upton Country Park, Poole BH17 7BJ",
+   "cat": "outdoors",
+   "match": "upton (country park|house)",
+   "tags": [
+    "under5"
+   ],
+   "name": "Upton Country Park",
+   "area": "Upton, near Poole",
+   "desc": "Free parkland beside Poole Harbour, with a timber adventure playground, walled garden and tea rooms.",
+   "about": "Woodland and shoreline paths spread out around Upton House, with a big front lawn for ball games. Spurrier's Play Park is a natural timber adventure trail through the trees, and there's a hide for watching the birds on Holes Bay. In the warmer months there's a splash fountain in the walled garden.",
+   "when": "Open every day. The gates open at 8am and close at 6pm from October to March, or 9pm from April to September. The tea rooms open at 9:30am.",
+   "tips": [
+    "Free to get in, but you pay to park",
+    "The splash fountain runs from April to September, 11am to 1pm and 2pm to 4pm",
+    "The walled garden sometimes closes for private events",
+    "Three short orienteering courses, from 0.6km to 2.2km",
+    "Dogs are welcome, with signs showing where they can go off the lead"
+   ],
+   "url": "https://uptoncountrypark.com/",
+   "photo": {
+    "thumb": "img/upton-country-park.webp",
+    "large": "img/upton-country-park-lg.webp",
+    "credit": "Stalinvlad",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Upton_House_Poole.jpg"
+   }
+  },
+  {
+   "id": "wild-woodbury",
+   "q": "Wild Woodbury, Southbrook, Bere Regis",
+   "cat": "outdoors",
+   "match": "wild woodbury",
+   "tags": [],
+   "name": "Wild Woodbury",
+   "area": "Bere Regis",
+   "desc": "Old farmland being handed back to nature, with waymarked trails to explore.",
+   "about": "Dorset Wildlife Trust is letting this former farm on the edge of Bere Regis turn wild again. Follow the waymarked trails and information boards, and see what has moved in. Part of the site is open for wandering, with accessible paths.",
+   "when": "The paths are open to everyone. Guided walks run on set dates and fill up quickly.",
+   "tips": [
+    "There's a car park at the main entrance on Southbrook",
+    "The website doesn't mention toilets or a café, so plan ahead"
+   ],
+   "url": "https://www.dorsetwildlifetrust.org.uk/what-we-do/conservation-work-land/wild-woodbury"
+  },
+  {
+   "id": "bere-regis",
+   "q": "St John the Baptist Church, Bere Regis",
+   "cat": "heritage",
+   "match": "st john.*bere regis|bere regis.*church",
+   "tags": [],
+   "name": "Bere Regis church and village walks",
+   "area": "Bere Regis",
+   "desc": "A church with twelve life-sized carved figures looking down from its painted roof, and waymarked walks from the village.",
+   "about": "Look up inside St John the Baptist church and twelve life-sized apostles lean out from a brightly painted roof made in the 1400s. There's a mirror so you can see them without craning your neck. Afterwards, follow one of the colour-coded walks: a gentle loop around the village, a stream-side walk with a boardwalk, or a climb up to the heath on Black Hill.",
+   "when": "The church is open daily, but no times are given online. The walks are open all year.",
+   "tips": [
+    "Free to visit",
+    "The green village walk is mostly on pavements, so it's the easiest with little ones",
+    "The blue and red walks go uphill and off the road",
+    "Dogs are welcome in the church, and need a short lead near farm animals on the walks"
+   ],
+   "url": "https://www.nationalchurchestrust.org/node/222"
   }
  ]
 }
