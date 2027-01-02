@@ -285,6 +285,8 @@ menu = tool("menu")  # the menu bar every page shares
 activities_tool = tool("activities")
 acts = activities_tool.load(os.path.dirname(os.path.abspath(__file__)), today) if places else []
 menu.ACTIVITIES = bool(acts)
+# Pick of the day: the owner's approved pick for today (tools/picks.py, from picks.json)
+page = tool("picks").home(page, once, site_dir, places, acts, today)
 if places:
     page = places_tool.home(page, once, places, listed, today, menu)
     page = clubs_tool.home(page, once, places_tool, clubs)

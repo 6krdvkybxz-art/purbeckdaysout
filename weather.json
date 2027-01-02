@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T10:58+00:00",
+ "updated": "2027-01-02T11:36+00:00",
  "days": {
   "2027-01-02": {
-   "label": "Sunny spells",
-   "icon": "part",
-   "temp": 6,
+   "label": "Dry, cloudy",
+   "icon": "cloud",
+   "temp": 5,
    "favour": "out"
   },
   "2027-01-03": {
@@ -26,16 +26,16 @@
    "favour": ""
   },
   "2027-01-06": {
-   "label": "Chance of rain",
+   "label": "Dry, cloudy",
    "icon": "cloud",
    "temp": 9,
-   "favour": ""
+   "favour": "out"
   },
   "2027-01-07": {
-   "label": "Sunny",
-   "icon": "sun",
+   "label": "Chance of rain",
+   "icon": "cloud",
    "temp": 8,
-   "favour": "out"
+   "favour": ""
   },
   "2027-01-08": {
    "label": "Sunny",

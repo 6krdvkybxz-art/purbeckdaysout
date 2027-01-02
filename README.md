@@ -12,6 +12,7 @@ The guide is kept up to date in a private claude.ai artifact (the back office, w
 | `sitemap.xml`, `robots.txt` | For search engines; rebuilt with the page |
 | `events.json`, `holidays.json`, `images.json` | Listings, school holidays and photo credits |
 | `weather.json` | The week's forecast (Open-Meteo), fetched by `tools/weather.py` on every build; it orders each day's events, indoor first when wet and outdoor first when dry |
+| `picks.json` | The pick of the day for each date, approved by the owner on the private guide. `tools/picks.py` adds approved picks and draws the card; a date with no pick shows no card |
 | `holiday-clubs/` | Holiday clubs by school holiday, built by `tools/clubs.py` from the clubs in `events.json` (recognised by their wording, or `"club": true`/`false`) |
 | `tools/yearly.json` | Events that come back every year. Once finished, their page stays in search engines and says the next date isn't confirmed; when a listing matching `match` is added, that address shows it. `id` is the lasting address, `first` the edition listed before it existed, `name`/`desc` the wording between years |
 | `tools/menu.py` | The menu bar at the top of every page, home page included |
