@@ -17,20 +17,24 @@ CSS = '''
 .topnav a.nav-email { margin-left: auto; font-family: var(--font-display); font-size: 15px; line-height: 1.2; padding: 6px 9px 3px; border: 1px solid rgba(255,255,255,.8); border-radius: 1px; }
 .topnav a.nav-email:hover { background: #fff; color: var(--sea); }
 .topnav .short { display: none; }
-@media (max-width: 679px) { .topnav .long { display: none; } .topnav .short { display: inline; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
-@media (max-width: 374px) { .topnav .wrap { column-gap: 9px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
-@media (max-width: 339px) { .topnav .wrap { column-gap: 7px; } .topnav a { font-size: 13px; } }
+@media (max-width: 739px) { .topnav .long { display: none; } .topnav .short { display: inline; } .topnav .w { text-transform: uppercase; } .topnav .wrap { column-gap: 12px; } .topnav a { font-size: 15px; } }
+/* Six items: smaller steps so they stay on one line down to 320px */
+@media (max-width: 439px) { .topnav .wrap { column-gap: 9px; padding-left: 14px; padding-right: 14px; } .topnav a { font-size: 14px; } .topnav a.nav-email { font-size: 13px; padding: 6px 6px 3px; } }
+@media (max-width: 379px) { .topnav .wrap { column-gap: 8px; padding-left: 12px; padding-right: 12px; } .topnav a { font-size: 13.5px; } .topnav a.nav-email { font-size: 12.5px; } }
+@media (max-width: 344px) { .topnav .wrap { column-gap: 6px; padding-left: 10px; padding-right: 10px; } .topnav a { font-size: 12.5px; } .topnav a.nav-email { font-size: 11.5px; padding: 6px 5px 3px; } }
 '''
 
 
 ACTIVITIES = False  # set by build_public.py once there are activities to show (tools/activities.py)
+WALKS = False  # the same, for walks (tools/walks.py)
 
 
 def nav(section="", home=False):
-    """section: the one to underline ("events", "places", "activities" or "clubs"); none for pages outside them."""
+    """section: the one to underline ("events", "places", "activities", "walks" or "clubs"); none for pages outside them."""
     here = lambda k: f' aria-current="{"page" if home else "true"}"' if k == section else ""
     return (f'<nav class="topnav" aria-label="Main"><div class="wrap"><a href="/"{here("events")}>What’s on</a>'
             f'<a href="/places/"{here("places")} aria-label="Places to visit">Places<span class="long"> to visit</span></a>'
             + (f'<a href="/activities/"{here("activities")}>Activities</a>' if ACTIVITIES else "")
+            + (f'<a href="/walks/"{here("walks")}>Walks</a>' if WALKS else "")
             + f'<a href="/holiday-clubs/"{here("clubs")} aria-label="Holiday clubs"><span class="long">Holiday </span><span class="w">c</span>lubs</a>'
             f'<a class="nav-email" href="{"" if home else "/"}#newsletter"><span class="long">Get the weekly email</span><span class="short">Subscribe</span></a></div></nav>')
