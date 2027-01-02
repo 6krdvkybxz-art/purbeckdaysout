@@ -311,6 +311,17 @@
   "id": "corfe-feast-quest",
   "last": "2027-01-03"
  },
+ "corfe-heritage-fridays-2027": {
+  "title": "Heritage Fridays at Corfe Castle",
+  "venue": "Corfe Castle (National Trust)",
+  "area": "corfe",
+  "cat": "heritage",
+  "img": "corfe-castle",
+  "desc": "Have a go at carrying a yoke, handle medieval pottery and meet the volunteer stonemasons among the castle ruins.",
+  "tier": "unknown",
+  "id": "corfe-heritage-fridays-2027",
+  "last": "2027-12-31"
+ },
  "corfe-lights": {
   "title": "Winter Lights at Corfe Castle",
   "venue": "Corfe Castle (National Trust)",

@@ -6188,11 +6188,62 @@
    }
   ],
   "src": "Visit Dorset",
-  "tbc": true,
   "tier": "free",
   "time": "See listing",
   "title": "Swanage Pirate Festival",
   "url": "https://www.visit-dorset.com/event/swanage-pirate-festival/243885301/",
   "venue": "Sandpit Field and Swanage seafront"
+ },
+ {
+  "about": "On most Fridays volunteers set up in the castle's Outer Bailey to show what daily life was like here in the Middle Ages. Children can try carrying a yoke, the wooden beam used for hauling water from the well, and pick up pieces from a handling collection to learn about medieval pottery and the food people ate.\n\nVolunteer stonemasons are there too, talking about how stone was carved by traditional methods. There's someone on hand to answer questions, and the rest of the ruins are there to explore afterwards.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "corfe",
+  "cat": "heritage",
+  "desc": "Have a go at carrying a yoke, handle medieval pottery and meet the volunteer stonemasons among the castle ruins.",
+  "goodToKnow": [
+   "Depends on volunteers, so call the castle on 01929 481294 to check before a special trip",
+   "No need to book the activity, but you need a ticket to enter the castle",
+   "The Outer Bailey is fairly level; the path up to the Keep is steep",
+   "Dress for the weather, as it's outdoors"
+  ],
+  "greatFor": [
+   "Children learning about castles",
+   "Home-educating families",
+   "School holiday Fridays"
+  ],
+  "id": "corfe-heritage-fridays-2027",
+  "img": "corfe-castle",
+  "indoor": false,
+  "pick": false,
+  "price": "Included with castle admission · National Trust members free",
+  "site": "https://www.nationaltrust.org.uk/visit/dorset/corfe-castle/events",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2027-01-02",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45840/heritage-fridays"
+   },
+   {
+    "kind": "organiser",
+    "name": "National Trust",
+    "seen": "2027-01-02",
+    "url": "https://www.nationaltrust.org.uk/visit/dorset/corfe-castle/events"
+   }
+  ],
+  "src": "Virtual Swanage",
+  "tier": "unknown",
+  "time": "Most Fridays, 11am – 3pm",
+  "title": "Heritage Fridays at Corfe Castle",
+  "url": "https://www.virtual-swanage.co.uk/whats-on/45840/heritage-fridays",
+  "venue": "Corfe Castle (National Trust)",
+  "weekly": {
+   "day": 5,
+   "from": "2027-01-08",
+   "to": "2027-12-31"
+  }
  }
 ]
