@@ -157,6 +157,26 @@
   "id": "brenscombe-wild-ropes",
   "last": "2027-02-15"
  },
+ "brownsea-handlebards-2027": {
+  "title": "The HandleBards: As You Like It on Brownsea Island",
+  "venue": "Brownsea Island, Poole Harbour (boat from Poole Quay)",
+  "area": "studland",
+  "cat": "shows",
+  "desc": "A lively, musical take on Shakespeare's comedy, outdoors on the island, with the boat trip included.",
+  "tier": "high",
+  "id": "brownsea-handlebards-2027",
+  "last": "2027-08-06"
+ },
+ "brownsea-open-air-theatre-2027": {
+  "title": "A Midsummer Night's Dream on Brownsea Island",
+  "venue": "Brownsea Open Air Theatre, Brownsea Island, Poole Harbour",
+  "area": "studland",
+  "cat": "shows",
+  "desc": "Shakespeare's comedy of fairies and mixed-up lovers, outdoors on Brownsea Island.",
+  "tier": "unknown",
+  "id": "brownsea-open-air-theatre-2027",
+  "last": "2027-08-14"
+ },
  "budapest-cafe-orchestra": {
   "title": "The Budapest Café Orchestra",
   "venue": "Corfe Castle village hall",
@@ -1812,6 +1832,56 @@
   "last": "2027-01-03",
   "start": "2026-12-19",
   "about": "Tyneham is the Purbeck village whose residents left in 1943, when the Army needed the valley for training. They never moved back, and today the village is a peaceful, slightly haunting place. You can step into the restored schoolroom, where the children's names are still above the coat pegs, look round the church and its displays about the families who lived here, and wander the roofless cottages.\n\nFrom the village, a path follows the valley about a mile down to Worbarrow Bay. It's one of the most beautiful walks in Purbeck."
+ },
+ "upton-african-food-heritage-festival-2027": {
+  "title": "Poole African Food & Heritage Festival",
+  "venue": "Walled Garden, Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "area": "wareham",
+  "cat": "markets",
+  "desc": "A free festival of African food, music and storytelling in the walled garden at Upton.",
+  "tier": "free",
+  "id": "upton-african-food-heritage-festival-2027",
+  "last": "2027-07-17"
+ },
+ "upton-food-music-festival-2027": {
+  "title": "Upton House Food and Music Festival",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "area": "wareham",
+  "cat": "markets",
+  "desc": "Three days of street food, live bands and a children's stage in the grounds of Upton House.",
+  "tier": "low",
+  "id": "upton-food-music-festival-2027",
+  "last": "2027-06-13"
+ },
+ "upton-junior-parkrun": {
+  "title": "Junior parkrun at Upton Country Park",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A free 2k run around the country park just for children aged 4 to 14.",
+  "tier": "free",
+  "id": "upton-junior-parkrun",
+  "last": "2027-03-28"
+ },
+ "upton-muddy-dog-dash-2027": {
+  "title": "Muddy Dog Dash",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A muddy charity fun run with obstacles for dogs and their owners, plus a doggy disco and dog show.",
+  "tier": "unknown",
+  "id": "upton-muddy-dog-dash-2027",
+  "last": "2027-03-20"
+ },
+ "upton-parkrun": {
+  "title": "parkrun at Upton Country Park",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Free, timed 5k around the parkland at Upton. Walk, jog or run it.",
+  "tier": "free",
+  "id": "upton-parkrun",
+  "last": "2027-03-27"
  },
  "urc-festive-fayre": {
   "title": "Festive Fayre by Candlelight",

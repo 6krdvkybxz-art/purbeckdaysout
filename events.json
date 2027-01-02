@@ -297,6 +297,12 @@
     "url": "https://www.visit-dorset.com/listing/corfe-castle/13042301/",
     "kind": "listing",
     "seen": "2026-12-25"
+   },
+   {
+    "name": "National Trust",
+    "url": "https://www.nationaltrust.org.uk/visit/dorset/corfe-castle/events/e811063b-d899-4840-9555-2309456785c4",
+    "kind": "organiser",
+    "seen": "2027-01-02"
    }
   ],
   "img": "corfe-castle",
@@ -363,6 +369,12 @@
     "url": "https://www.virtual-swanage.co.uk/whats-on/45733/quizmas-trail",
     "kind": "listing",
     "seen": "2026-12-26"
+   },
+   {
+    "name": "National Trust",
+    "url": "https://www.nationaltrust.org.uk/visit/dorset/studland-bay/events/e09386ac-6f21-4e5d-b9df-f8ec411785b2",
+    "kind": "organiser",
+    "seen": "2027-01-02"
    }
   ],
   "img": "studland",
@@ -380,7 +392,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Rex",
    "url": "https://www.therex.co.uk/whatson"
@@ -598,7 +610,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Swanage Railway",
    "onSale": [
@@ -725,7 +737,7 @@
   "about": "Through the darkest weeks of the new year, the Blue Pool lights up its woodland paths in the evenings with a multi-coloured light display. It's a gentle walk through the trees, finishing at the tea room, where there's a fire pit for toasting marshmallows.\n\nA nice way to brighten a January evening once Christmas is packed away.",
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Blue Pool (Beyonk booking site)",
    "url": "https://shop.beyonk.com/og_pzce3mx8g499chwd/experiences/ex_1talwnz94qvlv0a9",
    "onSale": [
@@ -819,10 +831,10 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "default": "onsale",
    "from": "Swanage Railway",
-   "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
-   "default": "onsale"
+   "url": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend"
   },
   "booking": "https://www.swanagerailway.co.uk/events/view/model-railway-weekend",
   "cat": "trains",
@@ -940,7 +952,7 @@
    "2027-01-23": "2pm matinée and 7:30pm"
   },
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/robinson-crusoe/",
    "default": "onsale",
@@ -1006,7 +1018,7 @@
    "2027-02-26": "https://themowlem.com/book/?instance=25202ARQMPJNTJRKCMTBCKCJPMRQJMJCC"
   },
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/hadestown-teen-edition/",
    "default": "onsale",
@@ -1193,7 +1205,7 @@
   ],
   "img": "mowlem",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/twinkle-twinkle/",
    "default": "onsale",
@@ -1251,7 +1263,7 @@
   "url": "https://www.swanage.events/top-secret-the-magic-of-science-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/top-secret-the-magic-of-science/",
    "default": "onsale"
@@ -1302,7 +1314,7 @@
    }
   ],
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/stargazing-at-the-secret-garden-wednesday-10th-february-2027",
    "default": "onsale"
@@ -1404,7 +1416,7 @@
   "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
   "venue": "Careys Secret Garden, near Wareham (BH20 7PG)",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027",
    "default": "onsale"
@@ -1417,7 +1429,8 @@
    "under5",
    "5to11",
    "12plus"
-  ]
+  ],
+  "booking": "https://www.careyssecretgarden.co.uk/products/horse-logging-experience-fri-22nd-january-2027"
  },
  {
   "about": "The evening starts with live music in the barn and a traditional play by the local Mummers. Then everyone heads out in a torch-lit procession to the orchards, where the trees are blessed for a good harvest and pots and pans are banged to scare off evil spirits.\n\nAfterwards it's back to the barn for more music. Older children usually love the procession and the noise-making, and it's a good way to see an old Dorset tradition up close.",
@@ -1476,7 +1489,7 @@
   "url": "https://www.swanage.events/dorset-cider-farm-wassail/",
   "venue": "Dorset Cider Farm, Lower Bushey Farm, near Corfe Castle",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "Dorset Cider Farm",
    "url": "https://purbeckcidercompany.co.uk/pages/whats-on",
    "default": "onsale"
@@ -1530,7 +1543,7 @@
   "url": "https://www.swanage.events/swanage-musical-theatre-company-presents-our-house-at-the-mowlem/",
   "venue": "The Mowlem, Swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/our-house/",
    "default": "onsale"
@@ -1600,7 +1613,7 @@
   "ages": "All ages",
   "area": "villages",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1665,7 +1678,7 @@
   "ages": "Ages 6–10",
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1717,7 +1730,7 @@
   "ages": "Age 8+",
   "area": "corfe",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1771,7 +1784,7 @@
   "ages": "Ages 4–11",
   "area": "studland",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -1826,7 +1839,7 @@
   "ages": "All ages, with parents",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Eventbrite",
    "limited": [],
@@ -1879,7 +1892,7 @@
   "ages": "All ages",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "soldout",
    "from": "Eventbrite",
    "limited": [],
@@ -2046,7 +2059,7 @@
   "ages": "8–12 with a parent or guardian",
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Careys Secret Garden",
    "url": "https://www.careyssecretgarden.co.uk/products/early-morning-bird-ringing-demonstration-sat-23rd-may-2026-copy"
@@ -2283,7 +2296,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Camp Bestival",
    "url": "https://dorset.campbestival.net/weekend-tickets/"
@@ -2503,7 +2516,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Tank Museum",
    "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel.",
@@ -2730,7 +2743,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "Purbeck Valley Folk Festival",
    "url": "https://www.purbeckvalleyfolkfestival.co.uk/shop/tickets/",
    "default": "onsale"
@@ -2859,7 +2872,7 @@
    "12plus"
   ],
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "Swanage Folk Festival",
    "url": "https://swanagefolkfestival.com/",
    "default": "onsale",
@@ -3092,7 +3105,7 @@
   "ages": "14+",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/artsreach-presents-the-complete-works-of-jane-austen-abridged/"
@@ -3143,7 +3156,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/scissors-nt-connections-by-the-swanage-school/"
@@ -3196,7 +3209,7 @@
   "ages": "Rated 12A (under-12s with an adult)",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Mowlem",
    "url": "https://themowlem.com/events/jumanji-open-world/"
@@ -3383,55 +3396,13 @@
   "url": "https://tankmuseum.org/events/feb-half-term",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#calendar_20270213",
    "default": "onsale",
    "note": "The museum is closed for repairs until further notice; tickets are on sale, but check it has reopened before you travel."
   },
   "booking": "https://tickets.tankmuseum.org/#category_2"
- },
- {
-  "about": "Swanage Coastwatch volunteers put on tea and cake every New Year's Day. You walk the coast paths around Peveril Point and the Downs, taking in the views along the coast, then stop for a hot drink and a choice of cakes.\n\nThe promise of cake is a handy way to get children out for the first walk of the year, and it's close enough to town for short legs. There are vegan and gluten-free cakes too.",
-  "ageBands": [
-   "under5",
-   "5to11",
-   "12plus"
-  ],
-  "area": "swanage",
-  "cat": "outdoors",
-  "dates": [
-   "2027-01-01"
-  ],
-  "desc": "Swanage Coastwatch serves hot drinks and cake on New Year's Day, a good halfway stop on a walk round Peveril Point.",
-  "goodToKnow": [
-   "Donations welcomed",
-   "Vegan and gluten-free options available",
-   "The Lookout is reached on foot, so allow time for the walk"
-  ],
-  "greatFor": [
-   "A New Year's Day leg-stretch",
-   "Children who walk better with cake ahead",
-   "Grandparents"
-  ],
-  "id": "swanage-lookout-tea-cake",
-  "indoor": false,
-  "pick": false,
-  "price": "Donations welcomed",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Swanage Events",
-    "seen": "2026-12-22",
-    "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/"
-   }
-  ],
-  "src": "Swanage Events",
-  "tier": "free",
-  "time": "10:30am – 3pm",
-  "title": "New Year's Day tea and cake at the Lookout",
-  "url": "https://www.swanage.events/tea-and-cake-at-the-lookout/",
-  "venue": "Swanage Coastwatch Lookout, Peveril Point"
  },
  {
   "about": "Matthew Myerscough is a civil engineer from Cardiff who took up fossil hunting after surviving an avalanche, and went on to become an expert collector. He talks about searching the beaches of South Wales, Somerset and Dorset for the bones of ichthyosaurs and plesiosaurs, and lets on how he made some of his best finds.\n\nThere's practical advice for anyone wanting to start looking themselves, and time for questions afterwards. Book the ticket with museum entry and you can see Kimmeridge's own sea monsters on the same visit.",
@@ -3483,7 +3454,7 @@
   "url": "https://www.theetchescollection.org/in-search-of-sea-dragons-talk",
   "venue": "The Etches Collection, Kimmeridge",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Etches Collection",
    "url": "https://www.theetchescollectionshop.org/collections/experiences/products/in-search-of-sea-dragons-a-fossil-hunter-s-odyssey-with-matthew-myerscough",
    "default": "onsale"
@@ -3540,7 +3511,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-autumn"
@@ -3594,7 +3565,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tiger-day-spring"
@@ -3648,7 +3619,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "The Tank Museum",
    "url": "https://tankmuseum.org/events/tankfest/tickets-and-prices-2027"
@@ -3747,7 +3718,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/dinosaur-discovery-kids-activity-08-04-2027-1430"
@@ -3796,7 +3767,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/lets-go-fly-a-kite-kids-activity-01-04-2027-1030"
@@ -3892,7 +3863,7 @@
   "ages": "Children, with an adult",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/nature-scrapbooking-kids-activity--18-02-2027-1030"
@@ -4045,7 +4016,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/family-scrub-bash-16-02-2027-1000"
@@ -4406,7 +4377,7 @@
   ],
   "area": "wareham",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "#WillDoes",
    "url": "https://www.willdoes.co.uk/events/lulworth-trail-run-2027"
@@ -4625,7 +4596,7 @@
   "url": "https://tankmuseum.org/events/sleepover",
   "venue": "The Tank Museum, Bovington",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "from": "The Tank Museum",
    "url": "https://tickets.tankmuseum.org/#eventcalendar_64",
    "default": "onsale"
@@ -4639,7 +4610,7 @@
   ],
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/guided-walkies-04-04-2027-1030"
@@ -4689,7 +4660,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/art-workshop-with-madelaine-devenay-27-03-2027-1100"
@@ -5579,7 +5550,7 @@
   "ages": "8+",
   "area": "swanage",
   "availability": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "default": "onsale",
    "from": "Durlston Country Park",
    "url": "https://www.durlston.co.uk/event/glass-engraving-workshop-14-02-2027-1100"
@@ -5646,6 +5617,231 @@
   "venue": "Learning Centre, Durlston Country Park, Swanage"
  },
  {
+  "about": "The boat leaves Poole Quay at 6pm and takes you over to the island for an open-air show. Rosalind is banished from court, disguises herself as a young man and heads for the forest, where everyone falls for the wrong person.\n\nThe HandleBards play it fast and funny, with songs and plenty of joining in. You're back at the quay by 9:30pm.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "Ages 7 and over",
+  "area": "studland",
+  "cat": "shows",
+  "dates": [
+   "2027-08-05",
+   "2027-08-06"
+  ],
+  "desc": "A lively, musical take on Shakespeare's comedy, outdoors on the island, with the boat trip included.",
+  "goodToKnow": [
+   "Book ahead; the ticket covers the boat, island entry and the show",
+   "Meet at Greenslade's orange kiosk on Poole Quay, and allow time to park",
+   "Bring a picnic, a blanket or camping chairs, warm clothes and insect repellent",
+   "There's no wheelchair access on the boat"
+  ],
+  "greatFor": [
+   "Children of 7 and over",
+   "A first taste of Shakespeare",
+   "A summer evening out"
+  ],
+  "id": "brownsea-handlebards-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "Adults £38.50, children £34.50, including the boat and island entry",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "National Trust",
+    "seen": "2027-01-01",
+    "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/d39da418-eef0-4b49-bd58-8b8cc9c72fc0"
+   }
+  ],
+  "src": "National Trust",
+  "tier": "high",
+  "time": "6pm – 9:30pm, including the boat",
+  "title": "The HandleBards: As You Like It on Brownsea Island",
+  "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/d39da418-eef0-4b49-bd58-8b8cc9c72fc0",
+  "venue": "Brownsea Island, Poole Harbour (boat from Poole Quay)"
+ },
+ {
+  "about": "Brownsea Open Air Theatre puts on a play on the island each summer, and for 2027 it's Shakespeare's comedy of fairies, mischief and muddled lovers.\n\nYou travel over by boat from Poole Quay, and plenty of people bring a picnic to eat before the show.",
+  "ageBands": [
+   "12plus"
+  ],
+  "area": "studland",
+  "cat": "shows",
+  "desc": "Shakespeare's comedy of fairies and mixed-up lovers, outdoors on Brownsea Island.",
+  "goodToKnow": [
+   "Tickets go on sale in March 2027",
+   "Boats to the theatre leave from Poole Quay only",
+   "Bring a picnic and warm layers"
+  ],
+  "greatFor": [
+   "Older children who enjoy theatre",
+   "A summer evening out"
+  ],
+  "id": "brownsea-open-air-theatre-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "range": {
+   "from": "2027-08-02",
+   "to": "2027-08-14"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Brownsea Open Air Theatre",
+    "seen": "2027-01-01",
+    "url": "https://www.brownsea-theatre.co.uk/"
+   }
+  ],
+  "src": "Brownsea Open Air Theatre",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "Evenings, times to follow",
+  "title": "A Midsummer Night's Dream on Brownsea Island",
+  "url": "http://brownsea-theatre.co.uk/tickets/",
+  "venue": "Brownsea Open Air Theatre, Brownsea Island, Poole Harbour"
+ },
+ {
+  "about": "Four children race each other to build with LEGO at the Emporium Café on Swanage's High Street. The places are drawn by free raffle, so anyone in the right age group can put their name in, and the four whose tickets come out compete on the day.\n\nThere's a prize for the winner and consolation prizes for the others. It's held on the second Saturday of the month, and each one is for a different age group, starting with the youngest in January.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "ages": "7–10 in January, 11–13 in February, 14–16 in March",
+  "area": "swanage",
+  "cat": "shows",
+  "dateInfo": {
+   "2027-01-09": "Ages 7–10, 2pm – 3pm; arrive by 1:45pm",
+   "2027-02-13": "Ages 11–13",
+   "2027-03-13": "Ages 14–16"
+  },
+  "dates": [
+   "2027-01-09",
+   "2027-02-13",
+   "2027-03-13"
+  ],
+  "desc": "A free LEGO building race at a High Street café, with a different age group each month and prizes for the builders.",
+  "goodToKnow": [
+   "Places are by raffle: four winning tickets are drawn for each competition",
+   "For 9 January, pick up a free raffle ticket from the café till by Saturday 2 January",
+   "January competitors should arrive by 1:45pm"
+  ],
+  "greatFor": [
+   "LEGO fans",
+   "Competitive builders",
+   "A winter Saturday indoors"
+  ],
+  "id": "emporium-speed-build-lego-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Free",
+  "sources": [
+   {
+    "kind": "listing",
+    "name": "Virtual Swanage",
+    "seen": "2027-01-01",
+    "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition"
+   }
+  ],
+  "src": "Virtual Swanage",
+  "tbc": true,
+  "tier": "free",
+  "time": "2pm – 3pm on 9 January · see listing for later dates",
+  "title": "Speed Build Saturdays: free LEGO competition",
+  "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition",
+  "venue": "Swanage Emporium Café, 52 High Street, Swanage (BH19 2NX)"
+ },
+ {
+  "about": "Farmer Palmer's goes in for Halloween with silliness rather than scares. Children can wander the maize maze, load up a little orange wheelbarrow for the new Pumpkin Push, and dance with Snotbags at the afternoon disco.\n\nThe Soak-a-Spook tractor ride hands everyone water pistols, and there's a candy dash in the afternoons with golden pumpkins to look out for. There's a Halloween quiz to do on the way round as well.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "desc": "A maize maze, spooky disco, pumpkin-pushing and a water-pistol tractor ride for October half term.",
+  "goodToKnow": [
+   "The maze, disco and Pumpkin Push are included in admission",
+   "Soak-a-Spook ride £2.50 each; candy dash £1 each, which you can add when booking online",
+   "Face painting is planned at an extra charge, for ages 3 and over"
+  ],
+  "greatFor": [
+   "Younger children",
+   "Halloween without the frights",
+   "October half term"
+  ],
+  "id": "fp-halloween-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Farm admission · some activities cost extra",
+  "range": {
+   "from": "2027-10-25",
+   "to": "2027-10-31"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2027-01-01",
+    "url": "https://www.farmerpalmers.co.uk/events/halloween/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tier": "unknown",
+  "time": "Maize maze open from 9:30am",
+  "title": "Halloween half term at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/halloween/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
+  "about": "Two messy extras join the daily timetable for half term. On the Wet the Western ride you climb into the tractor trailer, get handed a water pistol and take aim as you go round. At the foam parties children dance and slide about in the bubbles on the lawn by the pig racing track.\n\nThe everyday things carry on around them: feeding the sheep and goats, grooming ponies, holding a guinea pig and watching a cow being milked.",
+  "ageBands": [
+   "under5",
+   "5to11"
+  ],
+  "ages": "Best for under-8s",
+  "area": "wareham",
+  "booking": "https://bookings.farmerpalmers.co.uk/",
+  "cat": "outdoors",
+  "desc": "Foam parties and a water-pistol tractor ride join the usual animal timetable at the farm park.",
+  "goodToKnow": [
+   "Foam parties are on the Wednesday and Friday and are included in admission",
+   "The Wet the Western ride runs Monday to Friday",
+   "Bring towels and a change of clothes",
+   "Book admission online in advance"
+  ],
+  "greatFor": [
+   "Toddlers and young children",
+   "Children who like getting wet",
+   "A full half-term day"
+  ],
+  "id": "fp-may-half-term-2027",
+  "indoor": true,
+  "pick": false,
+  "price": "Farm admission · tractor ride £2.50 each",
+  "range": {
+   "from": "2027-05-29",
+   "to": "2027-06-06"
+  },
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Farmer Palmer's",
+    "seen": "2027-01-01",
+    "url": "https://www.farmerpalmers.co.uk/events/may-half-term/"
+   }
+  ],
+  "src": "Farmer Palmer's",
+  "tbc": true,
+  "tier": "unknown",
+  "time": "See listing for opening times",
+  "title": "May half term at Farmer Palmer's",
+  "url": "https://www.farmerpalmers.co.uk/events/may-half-term/",
+  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+ },
+ {
   "about": "Nature Tots is a toddler group that happens outdoors. Volunteers lead the activities, and you and your little one might be down on the beach, up in the dunes or in among the trees, depending on the day.\n\nThere are crafts, stories, walks and time to play, and what you do follows the seasons. Afterwards the café is only at the bottom of the driveway, which is handy when small hands need warming up.",
   "ageBands": [
    "under5"
@@ -5699,94 +5895,254 @@
   "venue": "Discovery Centre, Knoll Beach, Studland"
  },
  {
-  "about": "Two messy extras join the daily timetable for half term. On the Wet the Western ride you climb into the tractor trailer, get handed a water pistol and take aim as you go round. At the foam parties children dance and slide about in the bubbles on the lawn by the pig racing track.\n\nThe everyday things carry on around them: feeding the sheep and goats, grooming ponies, holding a guinea pig and watching a cow being milked.",
+  "about": "Food from across Africa, heritage drinks, drumming demonstrations, the kora and storytelling, all in the walled garden. The music is acoustic, and there's no alcohol.\n\nIt also remembers Andrew Bogle, a man of African descent who lived on the Upton estate in the 1830s.",
   "ageBands": [
    "under5",
-   "5to11"
+   "5to11",
+   "12plus"
   ],
-  "ages": "Best for under-8s",
   "area": "wareham",
-  "booking": "https://bookings.farmerpalmers.co.uk/",
-  "cat": "outdoors",
-  "desc": "Foam parties and a water-pistol tractor ride join the usual animal timetable at the farm park.",
+  "booking": "https://www.eventbrite.com/e/poole-african-food-heritage-festival-2027-tickets-1988748637711",
+  "cat": "markets",
+  "dates": [
+   "2027-07-17"
+  ],
+  "desc": "A free festival of African food, music and storytelling in the walled garden at Upton.",
   "goodToKnow": [
-   "Foam parties are on the Wednesday and Friday and are included in admission",
-   "The Wet the Western ride runs Monday to Friday",
-   "Bring towels and a change of clothes",
-   "Book admission online in advance"
+   "Free, but register for a ticket as space in the garden is limited",
+   "Parking at the country park is charged"
   ],
   "greatFor": [
-   "Toddlers and young children",
-   "Children who like getting wet",
-   "A full half-term day"
+   "Families who love food",
+   "Children who like music and stories",
+   "A free day out"
   ],
-  "id": "fp-may-half-term-2027",
-  "indoor": true,
+  "id": "upton-african-food-heritage-festival-2027",
+  "indoor": false,
   "pick": false,
-  "price": "Farm admission · tractor ride £2.50 each",
-  "range": {
-   "from": "2027-05-29",
-   "to": "2027-06-06"
-  },
+  "price": "Free · register for a ticket",
   "sources": [
    {
     "kind": "organiser",
-    "name": "Farmer Palmer's",
+    "name": "Arts for Survival on Eventbrite",
     "seen": "2027-01-01",
-    "url": "https://www.farmerpalmers.co.uk/events/may-half-term/"
+    "url": "https://www.eventbrite.com/e/poole-african-food-heritage-festival-2027-tickets-1988748637711"
    }
   ],
-  "src": "Farmer Palmer's",
-  "tbc": true,
-  "tier": "unknown",
-  "time": "See listing for opening times",
-  "title": "May half term at Farmer Palmer's",
-  "url": "https://www.farmerpalmers.co.uk/events/may-half-term/",
-  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+  "src": "Arts for Survival CIC (Eventbrite)",
+  "tier": "free",
+  "time": "10am – 8pm",
+  "title": "Poole African Food & Heritage Festival",
+  "url": "https://www.eventbrite.com/e/poole-african-food-heritage-festival-2027-tickets-1988748637711",
+  "venue": "Walled Garden, Upton Country Park, Poole Road, Upton (BH17 7BJ)"
  },
  {
-  "about": "Farmer Palmer's goes in for Halloween with silliness rather than scares. Children can wander the maize maze, load up a little orange wheelbarrow for the new Pumpkin Push, and dance with Snotbags at the afternoon disco.\n\nThe Soak-a-Spook tractor ride hands everyone water pistols, and there's a candy dash in the afternoons with golden pumpkins to look out for. There's a Halloween quiz to do on the way round as well.",
+  "about": "Street food from around the world, local craft and produce stalls, and a weekend of tribute acts and local bands on the lawns at Upton House.\n\nThe Kids Stage has entertainers on all three days, and there are funfair rides too.",
   "ageBands": [
    "under5",
-   "5to11"
+   "5to11",
+   "12plus"
   ],
-  "ages": "Best for under-8s",
   "area": "wareham",
-  "booking": "https://bookings.farmerpalmers.co.uk/",
-  "cat": "outdoors",
-  "desc": "A maize maze, spooky disco, pumpkin-pushing and a water-pistol tractor ride for October half term.",
+  "booking": "https://tickets.uptonhousefoodandmusicfestival.com/events/uptonhousefoodandmusicfestival/2114955",
+  "cat": "markets",
+  "dateInfo": {
+   "2027-06-11": "5pm – 11pm",
+   "2027-06-12": "Daytime session 11am – 4:30pm, evening session 5pm – 11pm",
+   "2027-06-13": "11am – 6:30pm"
+  },
+  "desc": "Three days of street food, live bands and a children's stage in the grounds of Upton House.",
   "goodToKnow": [
-   "The maze, disco and Pumpkin Push are included in admission",
-   "Soak-a-Spook ride £2.50 each; candy dash £1 each, which you can add when booking online",
-   "Face painting is planned at an extra charge, for ages 3 and over"
+   "Under-18s need an adult with them",
+   "You can't bring your own food and drink",
+   "Most food stalls only take cards, but the funfair rides need cash",
+   "Book parking ahead, or pay by card when you arrive"
   ],
   "greatFor": [
+   "Families who love food",
    "Younger children",
-   "Halloween without the frights",
-   "October half term"
+   "A summer afternoon of music"
   ],
-  "id": "fp-halloween-2027",
-  "indoor": true,
+  "id": "upton-food-music-festival-2027",
+  "indoor": false,
   "pick": false,
-  "price": "Farm admission · some activities cost extra",
+  "price": "From £9 adults, £4 children (5 to 16), £22 family; under-5s free",
   "range": {
-   "from": "2027-10-25",
-   "to": "2027-10-31"
+   "from": "2027-06-11",
+   "to": "2027-06-13"
   },
   "sources": [
    {
     "kind": "organiser",
-    "name": "Farmer Palmer's",
+    "name": "Upton House Food and Music Festival",
     "seen": "2027-01-01",
-    "url": "https://www.farmerpalmers.co.uk/events/halloween/"
+    "url": "https://uptonhousefoodandmusicfestival.com/"
+   },
+   {
+    "kind": "listing",
+    "name": "Skiddle",
+    "seen": "2027-01-01",
+    "url": "https://www.skiddle.com/festivals/upton-house-food-and-music-festival/"
    }
   ],
-  "src": "Farmer Palmer's",
+  "src": "Upton House Food and Music Festival",
+  "tier": "low",
+  "time": "Times vary by day",
+  "title": "Upton House Food and Music Festival",
+  "url": "https://uptonhousefoodandmusicfestival.com/",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)"
+ },
+ {
+  "about": "Every Sunday morning around 100 children run, jog or walk 2k around Upton Country Park. It's run by volunteers, and nobody minds how fast you go.\n\nThe adventure playground and tea rooms are close by, so it's easy to make a morning of it.",
+  "ageBands": [
+   "5to11",
+   "12plus",
+   "under5"
+  ],
+  "ages": "Ages 4 to 14",
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "A free 2k run around the country park just for children aged 4 to 14.",
+  "goodToKnow": [
+   "Free, but register once on the parkrun website before your first run",
+   "Parking at the country park is charged"
+  ],
+  "greatFor": [
+   "Children who like to run",
+   "Burning off energy",
+   "A free Sunday morning"
+  ],
+  "id": "upton-junior-parkrun",
+  "indoor": false,
+  "pick": false,
+  "price": "Free (register first)",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "parkrun",
+    "seen": "2027-01-01",
+    "url": "https://www.parkrun.org.uk/uptonhouse-juniors/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Upton Country Park",
+    "seen": "2027-01-01",
+    "url": "https://uptoncountrypark.com/events/"
+   }
+  ],
+  "src": "parkrun",
+  "tier": "free",
+  "time": "Sundays, 9am",
+  "title": "Junior parkrun at Upton Country Park",
+  "url": "https://www.parkrun.org.uk/uptonhouse-juniors/",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "weekly": {
+   "day": 0,
+   "from": "2027-01-03",
+   "to": "2027-03-28"
+  }
+ },
+ {
+  "about": "Run or walk 2.5k or 5k around the country park with your dog, through muddy ditches, tunnels, wiggle poles and tyre runs. You can enter without a dog too.\n\nThere's a doggy disco, a dog show, music and stalls alongside. It raises money for Lewis-Manning Hospice Care.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "booking": "https://www.eventbrite.co.uk/e/lewis-manning-hospice-cares-muddy-dog-dash-upton-country-park-tickets-1990414103163",
+  "cat": "outdoors",
+  "dates": [
+   "2027-03-20"
+  ],
+  "desc": "A muddy charity fun run with obstacles for dogs and their owners, plus a doggy disco and dog show.",
+  "goodToKnow": [
+   "Book on Eventbrite; tickets can't be refunded",
+   "Check the age rules before booking for children",
+   "Parking at the country park is charged"
+  ],
+  "greatFor": [
+   "Families with a dog",
+   "Getting gloriously muddy"
+  ],
+  "id": "upton-muddy-dog-dash-2027",
+  "indoor": false,
+  "pick": false,
+  "price": "See listing",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "Lewis-Manning Hospice Care on Eventbrite",
+    "seen": "2027-01-01",
+    "url": "https://www.eventbrite.co.uk/e/lewis-manning-hospice-cares-muddy-dog-dash-upton-country-park-tickets-1990414103163"
+   },
+   {
+    "kind": "listing",
+    "name": "Total Guide to Dorset",
+    "seen": "2027-01-01",
+    "url": "https://www.totalguidetodorset.com/entertainment/best-dorset-events/"
+   }
+  ],
+  "src": "Lewis-Manning Hospice Care (Eventbrite)",
   "tier": "unknown",
-  "time": "Maize maze open from 9:30am",
-  "title": "Halloween half term at Farmer Palmer's",
-  "url": "https://www.farmerpalmers.co.uk/events/halloween/",
-  "venue": "Farmer Palmer's Farm Park, Organford, near Wareham (BH16 6EU)"
+  "time": "12pm – 3pm",
+  "title": "Muddy Dog Dash",
+  "url": "https://www.eventbrite.co.uk/e/lewis-manning-hospice-cares-muddy-dog-dash-upton-country-park-tickets-1990414103163",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "availability": {
+   "checked": "2027-01-02",
+   "from": "Eventbrite",
+   "url": "https://www.eventbrite.co.uk/e/lewis-manning-hospice-cares-muddy-dog-dash-upton-country-park-tickets-1990414103163",
+   "default": "onsale"
+  }
+ },
+ {
+  "about": "A free, timed 5k every Saturday morning at Upton Country Park, run by volunteers. Walk, jog or run it at whatever pace suits you.\n\nPeople tend to gather at the tea rooms for a coffee afterwards, and the adventure playground is there for anyone with energy left.",
+  "ageBands": [
+   "5to11",
+   "12plus"
+  ],
+  "area": "wareham",
+  "cat": "outdoors",
+  "desc": "Free, timed 5k around the parkland at Upton. Walk, jog or run it.",
+  "goodToKnow": [
+   "Free: register once with parkrun and bring your barcode",
+   "Under-11s stay with an adult",
+   "Parking at the country park is charged"
+  ],
+  "greatFor": [
+   "Active families",
+   "Older children who like a challenge",
+   "Walkers as well as runners"
+  ],
+  "id": "upton-parkrun",
+  "indoor": false,
+  "pick": false,
+  "price": "Free (register first)",
+  "sources": [
+   {
+    "kind": "organiser",
+    "name": "parkrun",
+    "seen": "2027-01-01",
+    "url": "https://www.parkrun.org.uk/uptonhouse/"
+   },
+   {
+    "kind": "organiser",
+    "name": "Upton Country Park",
+    "seen": "2027-01-01",
+    "url": "https://uptoncountrypark.com/events/"
+   }
+  ],
+  "src": "parkrun",
+  "tier": "free",
+  "time": "Saturdays, 9am",
+  "title": "parkrun at Upton Country Park",
+  "url": "https://www.parkrun.org.uk/uptonhouse/",
+  "venue": "Upton Country Park, Poole Road, Upton (BH17 7BJ)",
+  "weekly": {
+   "day": 6,
+   "from": "2027-01-09",
+   "to": "2027-03-27"
+  }
  },
  {
   "about": "For one weekend Swanage fills up with pirates, mermaids and anyone else who fancies dressing up. There's a parade through town, re-enactments, living history camps and stalls, and an area for children.\n\nLast year's programme had a battle on the beach, cannon and musket firing, sea shanties and sword training, spread through both days. Plenty of families come in costume, so dig out the eye patches.",
@@ -5838,55 +6194,5 @@
   "title": "Swanage Pirate Festival",
   "url": "https://www.visit-dorset.com/event/swanage-pirate-festival/243885301/",
   "venue": "Sandpit Field and Swanage seafront"
- },
- {
-  "about": "Four children race each other to build with LEGO at the Emporium Café on Swanage's High Street. The places are drawn by free raffle, so anyone in the right age group can put their name in, and the four whose tickets come out compete on the day.\n\nThere's a prize for the winner and consolation prizes for the others. It's held on the second Saturday of the month, and each one is for a different age group, starting with the youngest in January.",
-  "ageBands": [
-   "5to11",
-   "12plus"
-  ],
-  "ages": "7–10 in January, 11–13 in February, 14–16 in March",
-  "area": "swanage",
-  "cat": "shows",
-  "dateInfo": {
-   "2027-01-09": "Ages 7–10, 2pm – 3pm; arrive by 1:45pm",
-   "2027-02-13": "Ages 11–13",
-   "2027-03-13": "Ages 14–16"
-  },
-  "dates": [
-   "2027-01-09",
-   "2027-02-13",
-   "2027-03-13"
-  ],
-  "desc": "A free LEGO building race at a High Street café, with a different age group each month and prizes for the builders.",
-  "goodToKnow": [
-   "Places are by raffle: four winning tickets are drawn for each competition",
-   "For 9 January, pick up a free raffle ticket from the café till by Saturday 2 January",
-   "January competitors should arrive by 1:45pm"
-  ],
-  "greatFor": [
-   "LEGO fans",
-   "Competitive builders",
-   "A winter Saturday indoors"
-  ],
-  "id": "emporium-speed-build-lego-2027",
-  "indoor": true,
-  "pick": false,
-  "price": "Free",
-  "sources": [
-   {
-    "kind": "listing",
-    "name": "Virtual Swanage",
-    "seen": "2027-01-01",
-    "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition"
-   }
-  ],
-  "src": "Virtual Swanage",
-  "tbc": true,
-  "tier": "free",
-  "time": "2pm – 3pm on 9 January · see listing for later dates",
-  "title": "Speed Build Saturdays: free LEGO competition",
-  "url": "https://www.virtual-swanage.co.uk/whats-on/45806/speed-build-saturdays-free-lego-competition",
-  "venue": "Swanage Emporium Café, 52 High Street, Swanage (BH19 2NX)"
  }
 ]

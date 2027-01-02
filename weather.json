@@ -1,47 +1,47 @@
 {
- "updated": "2027-01-01T10:57+00:00",
+ "updated": "2027-01-02T07:42+00:00",
  "days": {
-  "2027-01-01": {
-   "label": "Chance of rain",
-   "icon": "cloud",
-   "temp": 8,
-   "favour": ""
-  },
   "2027-01-02": {
-   "label": "Sunny",
-   "icon": "sun",
+   "label": "Sunny spells",
+   "icon": "part",
    "temp": 6,
    "favour": "out"
   },
   "2027-01-03": {
-   "label": "Light rain",
-   "icon": "rain",
-   "temp": 6,
-   "favour": "in"
+   "label": "Chance of rain",
+   "icon": "cloud",
+   "temp": 7,
+   "favour": ""
   },
   "2027-01-04": {
-   "label": "Sunny spells",
-   "icon": "part",
+   "label": "Dry, cloudy",
+   "icon": "cloud",
    "temp": 5,
    "favour": "out"
   },
   "2027-01-05": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 10,
+   "temp": 9,
    "favour": ""
   },
   "2027-01-06": {
    "label": "Chance of rain",
    "icon": "cloud",
-   "temp": 8,
+   "temp": 10,
    "favour": ""
   },
   "2027-01-07": {
-   "label": "Chance of rain",
+   "label": "Sunny",
+   "icon": "sun",
+   "temp": 9,
+   "favour": "out"
+  },
+  "2027-01-08": {
+   "label": "Dry, cloudy",
    "icon": "cloud",
-   "temp": 8,
-   "favour": ""
+   "temp": 6,
+   "favour": "out"
   }
  }
 }
