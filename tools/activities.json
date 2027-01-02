@@ -52,7 +52,14 @@
     "Prices are on their website"
    ],
    "url": "https://www.pierheadwatersports.com/pricing",
-   "timesUnknown": true
+   "timesUnknown": true,
+   "photo": {
+    "thumb": "img/pierhead-watersports.webp",
+    "large": "img/pierhead-watersports-lg.webp",
+    "credit": "Colin Park",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_-_boat_storage_^_Swanage_Pier_-_geograph.org.uk_-_7034622.jpg"
+   }
   },
   {
    "id": "studland-watersports",
@@ -74,7 +81,14 @@
     "Buoyancy aids are free, and there's no need to book"
    ],
    "url": "https://studlandwatersports.co.uk/equipment-hire-price-list/",
-   "timesUnknown": true
+   "timesUnknown": true,
+   "photo": {
+    "thumb": "img/studland-watersports.webp",
+    "large": "img/studland-watersports-lg.webp",
+    "credit": "David Martin",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaks_at_Knoll_Beach_-_geograph.org.uk_-_6063440.jpg"
+   }
   },
   {
    "id": "fore-adventure",
@@ -117,7 +131,14 @@
     "Ask about prices and age limits when you call"
    ],
    "phone": "07721 938949",
-   "timesUnknown": true
+   "timesUnknown": true,
+   "photo": {
+    "thumb": "img/ocean-bay-watersports.webp",
+    "large": "img/ocean-bay-watersports-lg.webp",
+    "credit": "Nilfanion",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_beach_(2660).jpg"
+   }
   },
   {
    "id": "swanage-beach-hire",
@@ -135,10 +156,11 @@
     "Have another plan in case nothing is running that day"
    ],
    "photo": {
-    "thumb": "img/swanage-bay.webp",
-    "credit": "David Dixon",
+    "thumb": "img/swanage-beach-hire.webp",
+    "large": "img/swanage-beach-hire-lg.webp",
+    "credit": "Peter S",
     "license": "CC BY-SA 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Swanage_Bay_and_Beach_-_geograph.org.uk_-_2024392.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_beach_and_town_-_geograph.org.uk_-_6394743.jpg"
    },
    "timesUnknown": true
   },
@@ -164,10 +186,11 @@
    ],
    "url": "https://www.warehamriverboathire.co.uk/",
    "photo": {
-    "thumb": "img/wareham.webp",
-    "credit": "Colin Park",
+    "thumb": "img/wareham-boat-hire.webp",
+    "large": "img/wareham-boat-hire-lg.webp",
+    "credit": "Eirian Evans",
     "license": "CC BY-SA 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Wareham_Quay_and_the_River_Frome_-_geograph.org.uk_-_6441022.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaks_moored_on_the_River_Frome_at_Wareham_-_geograph.org.uk_-_8274063.jpg"
    }
   },
   {
@@ -236,7 +259,14 @@
     "Under-10s need an adult with them, riding or on foot",
     "The weight limit is 14 stone"
    ],
-   "url": "https://www.studlandstables.com/riding/"
+   "url": "https://www.studlandstables.com/riding/",
+   "photo": {
+    "thumb": "img/studland-stables.webp",
+    "large": "img/studland-stables-lg.webp",
+    "credit": "Eirian Evans",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dark_horses,_white_horses_-_geograph.org.uk_-_8293055.jpg"
+   }
   },
   {
    "id": "burngate-stone-carving",
@@ -275,7 +305,242 @@
     "Ask about age limits for the other activities",
     "They also run holiday clubs"
    ],
-   "url": "https://www.cumulusoutdoors.com/activity/coasteering/"
+   "url": "https://www.cumulusoutdoors.com/activity/coasteering/",
+   "photo": {
+    "thumb": "img/cumulus.webp",
+    "large": "img/cumulus-lg.webp",
+    "credit": "ITookSomePhotos",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coasteering_at_Dancing_Ledge,_Dorset,_England_(2).jpg"
+   }
+  },
+  {
+   "id": "beach-gardens",
+   "name": "Beach Gardens",
+   "area": "Swanage",
+   "q": "Beach Gardens, De Moulham Road, Swanage BH19 1PQ",
+   "icon": "golf",
+   "tags": [
+    "land",
+    "under5"
+   ],
+   "season": [
+    "04-01",
+    "09-30",
+    "Putting runs April to September"
+   ],
+   "desc": "Putting, tennis, table tennis and basketball near the beach.",
+   "about": "The town council's sports gardens have an 18-hole putting green, six tennis courts, an outdoor table tennis table and a basketball court. You can hire rackets, bats and balls, and there's a kiosk for ice creams and drinks.",
+   "when": "April to the end of September: 10am to 5:30pm Monday to Thursday and 9am to 5:30pm Friday to Sunday. Last putting is at 4:30pm. It may close in bad weather.",
+   "tips": [
+    "Putting: adults £5, under-16s £3, under-5s free, or £13 for a family of four",
+    "Tennis courts: £11 an hour, or £5 for under-16s. Rackets £3 and balls £1 to hire",
+    "Basketball and table tennis are free with your own kit, or hire a basketball for £3 or table tennis bats and a ball for £2",
+    "Tennis in winter needs a £10 key deposit, which you get back",
+    "Prices are for 2026/27. Call 01929 424339 to check it's open"
+   ],
+   "url": "https://www.swanage.gov.uk/BeachGardensTea"
+  },
+  {
+   "id": "create-upton",
+   "q": "Create, Upton Country Park, Poole BH17 7BJ",
+   "icon": "pot",
+   "tags": [
+    "land"
+   ],
+   "name": "Create @ Upton Country Park",
+   "area": "Upton Country Park, near Poole",
+   "desc": "Pottery painting and crafts for ages 4 and up, in a barn by the tea rooms.",
+   "about": "Pick something to make or paint at your own pace in the Courtyard Barn, opposite the tea rooms. Paints, glazing and firing are included in the price of pottery, and there's no extra studio fee.",
+   "when": "Friday to Sunday in term time and every day in the school holidays. Sessions are 10am to 12pm, 12:30pm to 2:30pm and 3pm to 5pm.",
+   "tips": [
+    "For children aged 4 and over, and adults",
+    "Book a table ahead",
+    "Parking at the country park is charged"
+   ],
+   "url": "https://createatuptoncountrypark.com/"
+  },
+  {
+   "id": "divers-down",
+   "name": "Try diving under Swanage Pier",
+   "by": "Divers Down",
+   "area": "Swanage",
+   "q": "Divers Down, Swanage Pier, Swanage BH19 2AR",
+   "icon": "dive",
+   "tags": [
+    "water"
+   ],
+   "season": [
+    "03-01",
+    "10-31",
+    "Runs March to October"
+   ],
+   "desc": "A first taste of scuba diving under the pier, from age 12.",
+   "about": "Divers Down has been teaching people to dive from Swanage Pier since 1958. The three-hour Discover Scuba session is for complete beginners and takes place under the pier.",
+   "when": "In the diving season, usually March to October. Call 01929 423565 to book, or 07977 142661 in winter.",
+   "tips": [
+    "For ages 12 and over",
+    "£95 each"
+   ],
+   "url": "https://www.diversdownswanage.co.uk/default.aspx?p=courses"
+  },
+  {
+   "id": "land-and-wave",
+   "name": "Land & Wave paddleboarding",
+   "area": "Swanage",
+   "q": "North Beach Car Park, Swanage",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "timesUnknown": true,
+   "desc": "Private two-hour paddleboarding lessons for your family or group.",
+   "about": "An instructor takes just your group out and sets the pace to suit you, so it works well for a family trying paddleboarding for the first time. Sessions meet at North Beach car park in Swanage.",
+   "when": "Sessions run 10:30am to 12:30pm or 1:30pm to 3:30pm. Check the website for dates.",
+   "tips": [
+    "For confident swimmers aged 8 and over",
+    "£172 for up to 4 people, or £39 each for 5 or more"
+   ],
+   "url": "https://landandwave.co.uk/paddle-boarding-in-dorset/"
+  },
+  {
+   "id": "lulworth-activities",
+   "name": "Lulworth Activities",
+   "area": "Lulworth Cove",
+   "q": "Lulworth Cove, West Lulworth BH20 5RQ",
+   "icon": "kayak",
+   "tags": [
+    "water"
+   ],
+   "timesUnknown": true,
+   "desc": "Kayak and paddleboard hire on the sheltered water of Lulworth Cove.",
+   "about": "Hire a single or two-person kayak and paddle around the cove. The water inside is sheltered, but paddling out towards Durdle Door needs experience and settled weather.",
+   "when": "Opening dates aren't clear online, so check the website before you go.",
+   "tips": [
+    "Single kayaks £25 an hour, two-person kayaks £35",
+    "Paddles and buoyancy aids are included",
+    "Ask about age limits when you book"
+   ],
+   "url": "https://lulworth-activities.co.uk/",
+   "photo": {
+    "thumb": "img/lulworth-activities.webp",
+    "large": "img/lulworth-activities-lg.webp",
+    "credit": "Ian Capper",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaks_at_Lulworth_Cove_-_geograph.org.uk_-_5194009.jpg"
+   }
+  },
+  {
+   "id": "lulworth-equestrian",
+   "name": "Lulworth Equestrian Centre",
+   "area": "Coombe Keynes, near Wool",
+   "q": "Lulworth Equestrian Centre, Coombe Keynes BH20 5QR",
+   "icon": "horse",
+   "tags": [
+    "land",
+    "under5"
+   ],
+   "timesUnknown": true,
+   "desc": "Riding lessons and countryside hacks for children from age 4.",
+   "about": "A riding centre approved by the British Horse Society, with lessons and hacks through the Dorset countryside. Beginners and nervous riders are especially welcome.",
+   "when": "By booking. Call 01929 400396 to arrange a lesson or ride.",
+   "tips": [
+    "From age 4",
+    "Hacks use very little road"
+   ],
+   "url": "https://www.lulworthequestriancentre.com/"
+  },
+  {
+   "id": "marshs-boats",
+   "name": "Marsh's Boats",
+   "area": "Stone Quay, Swanage",
+   "q": "Stone Quay, Swanage",
+   "icon": "boat",
+   "tags": [
+    "water"
+   ],
+   "timesUnknown": true,
+   "desc": "Short boat trips to Old Harry Rocks and along the coast.",
+   "about": "The two 45-minute trips are a good length for children. One goes to the chalk stacks at Old Harry Rocks, and the other passes Durlston Bay and Anvil Point lighthouse. A 90-minute trip goes to Dancing Ledge, where seabirds nest in spring.",
+   "when": "Trips only run when the sea and weather allow. Call 07807 735486 for times and prices.",
+   "tips": [
+    "Ask about life jackets and age limits when you call"
+   ],
+   "url": "https://www.marshsboats.co.uk/"
+  },
+  {
+   "id": "swanage-boat-hire",
+   "name": "Swanage Boat Hire",
+   "area": "Swanage seafront",
+   "q": "Stone Quay, Swanage",
+   "icon": "boat",
+   "tags": [
+    "water"
+   ],
+   "timesUnknown": true,
+   "desc": "Self-drive motor boats for exploring Swanage Bay.",
+   "about": "Hire a small motor boat and take the wheel yourself. The same business runs a water taxi, and dogs are welcome on the boats.",
+   "when": "No prices or times are available online, so call 07817 334909 before you go.",
+   "tips": [
+    "Ask about age limits and life jackets when you call"
+   ],
+   "url": "https://swanageboathire.wixsite.com/mysite-1",
+   "photo": {
+    "thumb": "img/swanage-boat-hire.webp",
+    "large": "img/swanage-boat-hire-lg.webp",
+    "credit": "Derek Harper",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swanage_Boat_Hire_-_geograph.org.uk_-_6264187.jpg"
+   }
+  },
+  {
+   "id": "swanage-golf-games",
+   "name": "Swanage Golf Games",
+   "area": "Kirkwood Park, Swanage",
+   "q": "Kirkwood Park, Victoria Avenue, Swanage BH19 1AR",
+   "icon": "golf",
+   "tags": [
+    "land"
+   ],
+   "season": [
+    "03-29",
+    "10-05",
+    "Open late March to early October"
+   ],
+   "desc": "Pitch and putt, football golf and frisbee golf on the edge of town.",
+   "about": "Three games share one course at Kirkwood Park, about 600 metres from the station and seafront. Play 18 holes of pitch and putt, footgolf or frisbee golf, or mix nine holes of one with nine of another.",
+   "when": "In 2026 it was open every day from 29 March to 5 October, 9:30am until dusk. Dates for 2027 aren't online yet, so call 01929 426809.",
+   "tips": [
+    "Clubs, balls and other kit are included",
+    "There are cut-down clubs for children from about 5"
+   ],
+   "url": "https://swanagegolfgames.com/"
+  },
+  {
+   "id": "swanage-sea-fishing",
+   "name": "Swanage Sea Fishing",
+   "area": "Stone Quay, Swanage",
+   "q": "Stone Quay, Swanage",
+   "icon": "boat",
+   "tags": [
+    "water"
+   ],
+   "timesUnknown": true,
+   "desc": "Mackerel fishing trips for beginners, from the quay in the middle of town.",
+   "about": "The 90-minute mackerel trip is the one they suggest for younger children and first-timers. For older children there are two and four-hour trips closer to shore, with rods, reels and tackle included.",
+   "when": "Trips depend on the weather, tides and time of year, so check the website for dates.",
+   "tips": [
+    "Under-4s need to bring their own life jacket",
+    "There's a family discount if you book by phone or at the kiosk on the quay"
+   ],
+   "url": "https://www.swanageseafishing.co.uk/angling",
+   "photo": {
+    "thumb": "img/swanage-sea-fishing.webp",
+    "large": "img/swanage-sea-fishing-lg.webp",
+    "credit": "Steve Daniels",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boats_by_Swanage_Pier_-_geograph.org.uk_-_5010027.jpg"
+   }
   }
  ]
 }

@@ -18,6 +18,8 @@ ICONS = {"boat": '<path d="M3 13h18l-3 4.5H6z"/><path d="M12 13V3l6 7h-6"/>' + W
          "horse": '<path d="M7 21c0-5 2-6 2-9l-4 2-2-3 6-6 1-2 2 2c5 1 7 6 7 16"/><path d="M10 8h.01"/>',
          "golf": '<path d="M10 18V3l8 4-8 4"/><path d="M4 19c3-2 13-2 16 0-3 2-13 2-16 0z"/>',
          "carve": '<path d="M4 20l1-6 5-3 5 3 2 6z"/><path d="M11 10l4-4M13 4l5 5 2-2-5-5z"/>',
+         "dive": '<rect x="4" y="7" width="13" height="8" rx="3"/><path d="M9 15l1.5-2.5L12 15M17 11h3V3"/><path d="M6 19h.01M10 21h.01M14 19h.01"/>',
+         "pot": '<path d="M8 4h8M9 4c0 3-4 4.5-4 9 0 4 2 7 4 7h6c2 0 4-3 4-7 0-4.5-4-6-4-9"/><path d="M5.5 12c2-1.5 4 1.5 6.5 0s4.5 1.5 6.5 0"/>',
          "climb": '<path d="M3 21l6-15 4 6 2-3 6 12z"/><path d="M9 6V2l4 1.500-4 1.500"/>'}
 
 esc = lambda s: html.escape(str(s or ""), quote=True)
